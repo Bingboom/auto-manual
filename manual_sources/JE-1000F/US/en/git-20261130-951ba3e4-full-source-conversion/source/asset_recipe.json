@@ -1,0 +1,1046 @@
+{
+ "schema_version": "je1000f-us-asset-recipe/v1",
+ "source_sha256": "951ba3e4d234f2f39162e04df3baaa97a47ba59bf40e98f1f02d1eaa6798984d",
+ "panel_scale": 3,
+ "panels": [
+  {
+   "path": "assets/overview-front.png",
+   "physical_page": 7,
+   "bbox": [
+    26,
+    100,
+    345,
+    283
+   ],
+   "role": "complete front view with leader labels"
+  },
+  {
+   "path": "assets/overview-right.png",
+   "physical_page": 7,
+   "bbox": [
+    26,
+    336,
+    345,
+    486
+   ],
+   "role": "complete right side view with leader labels"
+  },
+  {
+   "path": "assets/lcd-map.png",
+   "physical_page": 8,
+   "bbox": [
+    40,
+    53,
+    313,
+    213
+   ],
+   "role": "numbered LCD map"
+  },
+  {
+   "path": "assets/power-on-off.png",
+   "physical_page": 10,
+   "bbox": [
+    27,
+    71,
+    342,
+    199
+   ],
+   "strip": [
+    [
+     150,
+     141,
+     331,
+     187
+    ]
+   ],
+   "role": "POWER panel; standby copy stripped"
+  },
+  {
+   "path": "assets/ac-output.png",
+   "physical_page": 10,
+   "bbox": [
+    26,
+    273,
+    342,
+    497
+   ],
+   "strip": [
+    [
+     30,
+     279,
+     168,
+     298
+    ]
+   ],
+   "role": "AC panel; prerequisite pill stripped"
+  },
+  {
+   "path": "assets/dc-usb-output.png",
+   "physical_page": 11,
+   "bbox": [
+    26,
+    43,
+    342,
+    228
+   ],
+   "strip": [
+    [
+     30,
+     49,
+     171,
+     68
+    ]
+   ],
+   "role": "DC/USB panel; prerequisite pill stripped"
+  },
+  {
+   "path": "assets/energy-saving.png",
+   "physical_page": 12,
+   "bbox": [
+    26,
+    35,
+    342,
+    207
+   ],
+   "strip": [
+    [
+     34,
+     42,
+     334,
+     96
+    ]
+   ],
+   "role": "ENERGY SAVING panel; disable copy stripped"
+  },
+  {
+   "path": "assets/led-light.png",
+   "physical_page": 12,
+   "bbox": [
+    26,
+    255,
+    342,
+    402
+   ],
+   "strip": [
+    [
+     36,
+     262,
+     322,
+     291
+    ],
+    [
+     250,
+     317,
+     334,
+     392
+    ]
+   ],
+   "role": "LED panel; mode line and step copy stripped"
+  },
+  {
+   "path": "assets/lcd-screen.png",
+   "physical_page": 13,
+   "bbox": [
+    25,
+    55,
+    170,
+    160
+   ],
+   "role": "LCD SCREEN button art"
+  },
+  {
+   "path": "assets/ups.png",
+   "physical_page": 14,
+   "bbox": [
+    26,
+    35,
+    342,
+    212
+   ],
+   "role": "UPS connection drawing"
+  },
+  {
+   "path": "assets/charging-ac.png",
+   "physical_page": 15,
+   "bbox": [
+    26,
+    51,
+    342,
+    153
+   ],
+   "strip": [
+    [
+     44,
+     137,
+     290,
+     149
+    ]
+   ],
+   "role": "AC charging drawing; caption stripped"
+  },
+  {
+   "path": "assets/charging-solar-2.png",
+   "physical_page": 15,
+   "bbox": [
+    24,
+    266,
+    340,
+    424
+   ],
+   "role": "solar charging drawing, SolarSaga 200 x 2"
+  },
+  {
+   "path": "assets/charging-solar.png",
+   "physical_page": 16,
+   "bbox": [
+    28,
+    34,
+    344,
+    182
+   ],
+   "role": "solar charging drawing, SolarSaga 100 Air x 4"
+  },
+  {
+   "path": "assets/charging-car.png",
+   "physical_page": 16,
+   "bbox": [
+    27,
+    356,
+    343,
+    493
+   ],
+   "role": "car charging drawing"
+  },
+  {
+   "path": "assets/inbox-unit.png",
+   "physical_page": 6,
+   "bbox": [
+    40,
+    330,
+    113,
+    386
+   ],
+   "role": "in-box unit"
+  },
+  {
+   "path": "assets/inbox-cable.png",
+   "physical_page": 6,
+   "bbox": [
+    163,
+    322,
+    200,
+    387
+   ],
+   "role": "in-box AC charging cable"
+  },
+  {
+   "path": "assets/inbox-documents.png",
+   "physical_page": 6,
+   "bbox": [
+    270,
+    333,
+    309,
+    384
+   ],
+   "role": "in-box documents"
+  },
+  {
+   "path": "assets/app-qr.png",
+   "physical_page": 20,
+   "bbox": [
+    200,
+    69,
+    250,
+    120
+   ],
+   "role": "App QR"
+  },
+  {
+   "path": "assets/app-add.png",
+   "physical_page": 20,
+   "bbox": [
+    90,
+    220,
+    270,
+    386
+   ],
+   "role": "App steps 2.1 and 2.2"
+  },
+  {
+   "path": "assets/app-panel.png",
+   "physical_page": 20,
+   "bbox": [
+    40,
+    389,
+    343,
+    457
+   ],
+   "role": "control panel with leader labels"
+  },
+  {
+   "path": "assets/app-results.png",
+   "physical_page": 21,
+   "bbox": [
+    45,
+    128,
+    322,
+    288
+   ],
+   "role": "App steps 2.3 to 2.5"
+  },
+  {
+   "path": "assets/source-grounding-frame.png",
+   "physical_page": 5,
+   "bbox": [
+    27,
+    27,
+    340,
+    63
+   ],
+   "strip": [
+    [
+     55,
+     29,
+     338,
+     61
+    ]
+   ],
+   "role": "Original grounding warning frame and glyph; native label and body",
+   "scale": 5
+  },
+  {
+   "path": "assets/source-danger-frame.png",
+   "physical_page": 5,
+   "bbox": [
+    27,
+    66,
+    340,
+    96
+   ],
+   "strip": [
+    [
+     55,
+     68,
+     338,
+     95
+    ]
+   ],
+   "role": "Original danger frame and glyph; native label and body",
+   "scale": 5
+  },
+  {
+   "path": "assets/source-signal-glyph.png",
+   "physical_page": 5,
+   "bbox": [
+    38.3,
+    195.5,
+    48.3,
+    204.5
+   ],
+   "role": "Original white warning glyph from own signal table; no generic Unicode glyph",
+   "scale": 5
+  },
+  {
+   "path": "assets/source-clock.png",
+   "physical_page": 13,
+   "bbox": [
+    158,
+    215,
+    170.5,
+    228
+   ],
+   "role": "Original duration clock from own key-combination table; no CSS drawing",
+   "scale": 5
+  },
+  {
+   "path": "assets/source-contact-frame.png",
+   "physical_page": 22,
+   "bbox": [
+    28,
+    460,
+    343,
+    498
+   ],
+   "strip": [
+    [
+     58,
+     468,
+     195,
+     492
+    ],
+    [
+     223,
+     468,
+     297,
+     479
+    ],
+    [
+     223,
+     479,
+     297,
+     491
+    ]
+   ],
+   "role": "Original contact frame, divider, phone/mail/web glyphs and QR; native contact strings",
+   "scale": 5
+  }
+ ],
+ "native_icons": [
+  {
+   "path": "assets/lcd-quiet-charging.svg",
+   "physical_page": 8,
+   "glyph_bbox": [
+    60.34,
+    273.91,
+    69.99,
+    283.6
+   ],
+   "drawing_indices": [
+    1862,
+    1863
+   ],
+   "reason": "no existing file within the fixed 2% comparison (nearest manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-quiet-charging.svg at 0.0261)"
+  },
+  {
+   "path": "assets/lcd-output-voltage-frequency.svg",
+   "physical_page": 9,
+   "glyph_bbox": [
+    50.07,
+    58.93,
+    82.29,
+    65.41
+   ],
+   "drawing_indices": [
+    2236,
+    2238,
+    2240,
+    2242,
+    2244
+   ],
+   "reason": "no existing file within the fixed 2% comparison (nearest manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-output-voltage-frequency.svg at 0.1172)",
+   "selection": "art: clip-filled rectangles of the 7-segment glyphs omitted; the clip paths are the visible glyphs"
+  },
+  {
+   "path": "assets/lcd-ac-wall-charging.svg",
+   "physical_page": 9,
+   "glyph_bbox": [
+    60.73,
+    114.93,
+    70.06,
+    125.63
+   ],
+   "drawing_indices": [
+    2248
+   ],
+   "reason": "no existing file within the fixed 2% comparison (nearest manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-ac-wall-charging.svg at 0.0235)"
+  }
+ ],
+ "symbols": [
+  {
+   "path": "assets/symbol-01.svg",
+   "shared_symbol_key": "warning/outline-triangle-tinted",
+   "shared_path": "native-v1/symbol_warning_triangle.svg",
+   "physical_page": 5,
+   "glyph_bbox": [
+    36.66,
+    313.38,
+    59.04,
+    333.26
+   ],
+   "caption_id": "sym.s1",
+   "caption_bbox": [
+    72.77,
+    314.25,
+    173.49,
+    334.06
+   ]
+  },
+  {
+   "path": "assets/symbol-02.svg",
+   "shared_symbol_key": "read-manual/book-information",
+   "shared_path": "native-v1/symbol_read_manual.svg",
+   "physical_page": 5,
+   "glyph_bbox": [
+    36.89,
+    346.82,
+    58.81,
+    363.48
+   ],
+   "caption_id": "sym.s2",
+   "caption_bbox": [
+    73.05,
+    351.98,
+    174.98,
+    357.79
+   ]
+  },
+  {
+   "path": "assets/symbol-03.svg",
+   "shared_symbol_key": "electric-shock/bolt-triangle-tinted",
+   "shared_path": "native-v1/symbol_electric_shock.svg",
+   "physical_page": 5,
+   "glyph_bbox": [
+    37.13,
+    375.19,
+    59.53,
+    395.09
+   ],
+   "caption_id": "sym.s3",
+   "caption_bbox": [
+    73.08,
+    383.36,
+    129.76,
+    388.46
+   ]
+  },
+  {
+   "path": "assets/symbol-04.svg",
+   "shared_symbol_key": "battery-charging/flame-battery-triangle-tinted",
+   "shared_path": "native-v1/symbol_battery_charging.svg",
+   "physical_page": 5,
+   "glyph_bbox": [
+    37.13,
+    405.95,
+    59.53,
+    425.85
+   ],
+   "caption_id": "sym.s4",
+   "caption_bbox": [
+    73.08,
+    413.0,
+    118.86,
+    419.09
+   ]
+  },
+  {
+   "path": "assets/symbol-05.svg",
+   "shared_symbol_key": "explosive-material/burst-triangle-tinted",
+   "shared_path": "native-v1/symbol_explosive_material.svg",
+   "physical_page": 5,
+   "glyph_bbox": [
+    36.96,
+    436.02,
+    60.02,
+    456.11
+   ],
+   "caption_id": "sym.s5",
+   "caption_bbox": [
+    73.08,
+    443.75,
+    122.17,
+    449.93
+   ]
+  },
+  {
+   "path": "assets/symbol-06.svg",
+   "shared_symbol_key": "heavy-object/person-load-triangle-tinted",
+   "shared_path": "native-v1/symbol_heavy_object.svg",
+   "physical_page": 5,
+   "glyph_bbox": [
+    36.09,
+    468.21,
+    59.15,
+    488.3
+   ],
+   "caption_id": "sym.s6",
+   "caption_bbox": [
+    73.08,
+    477.49,
+    109.79,
+    483.63
+   ]
+  },
+  {
+   "path": "assets/symbol-07.svg",
+   "shared_symbol_key": "do-not-dismantle/screwdriver-prohibited",
+   "shared_path": "native-v1/symbol_do_not_dismantle.svg",
+   "physical_page": 5,
+   "glyph_bbox": [
+    194.4,
+    313.97,
+    214.28,
+    333.84
+   ],
+   "caption_id": "sym.s7",
+   "caption_bbox": [
+    228.52,
+    319.63,
+    305.35,
+    325.44
+   ]
+  },
+  {
+   "path": "assets/symbol-08.svg",
+   "shared_symbol_key": "no-open-flame/fire-match-prohibited",
+   "shared_path": "native-v1/symbol_no_open_flame.svg",
+   "physical_page": 5,
+   "glyph_bbox": [
+    194.4,
+    344.24,
+    214.27,
+    364.1
+   ],
+   "caption_id": "sym.s8",
+   "caption_bbox": [
+    228.97,
+    352.23,
+    312.38,
+    358.03
+   ]
+  },
+  {
+   "path": "assets/symbol-09.svg",
+   "shared_symbol_key": "keep-away-from-children/adult-child-prohibited",
+   "shared_path": "native-v1/symbol_keep_away_from_children.svg",
+   "physical_page": 5,
+   "glyph_bbox": [
+    194.41,
+    375.38,
+    214.27,
+    395.24
+   ],
+   "caption_id": "sym.s9",
+   "caption_bbox": [
+    228.97,
+    382.81,
+    293.14,
+    388.66
+   ]
+  },
+  {
+   "path": "assets/symbol-10.svg",
+   "shared_symbol_key": "li-ion/recycle-li-ion-native-dark",
+   "shared_path": "native-v1/symbol_li_ion_dark.svg",
+   "physical_page": 5,
+   "glyph_bbox": [
+    194.76,
+    405.72,
+    213.44,
+    426.74
+   ],
+   "caption_id": "sym.s10",
+   "caption_bbox": [
+    224.95,
+    406.77,
+    334.58,
+    426.61
+   ]
+  },
+  {
+   "path": "assets/symbol-11.png",
+   "shared_symbol_key": "weee/crossed-bin-bar",
+   "shared_path": "native-v1/symbol_weee.png",
+   "physical_page": 5,
+   "glyph_bbox": [
+    196.38,
+    449.82,
+    212.41,
+    473.2
+   ],
+   "caption_id": "sym.s11",
+   "caption_bbox": [
+    224.95,
+    434.15,
+    335.6,
+    494.4
+   ]
+  }
+ ],
+ "reused": [
+  {
+   "path": "assets/lcd-wifi.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-wifi.svg",
+   "sha256": "025d98167b1d82c46378737406d51e7e8914c540d866b95aff23c6c6f95eada2",
+   "max_mean_channel_error": 0.0041,
+   "physical_page": 8,
+   "glyph_bbox": [
+    59.85,
+    224.59,
+    70.48,
+    232.28
+   ]
+  },
+  {
+   "path": "assets/lcd-bluetooth.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-bluetooth.svg",
+   "sha256": "d91583fcbb705f49a1931c4c4340f77bd090db2939cb097fdd59531c9471103c",
+   "max_mean_channel_error": 0.0068,
+   "physical_page": 8,
+   "glyph_bbox": [
+    60.6,
+    243.33,
+    69.74,
+    253.97
+   ]
+  },
+  {
+   "path": "assets/lcd-charging-plan.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-charging-plan.svg",
+   "sha256": "ee3e513df75e5c962001fc8fc83477a6eff9602a019bb4c9aba61325abc596d7",
+   "max_mean_channel_error": 0.0073,
+   "physical_page": 8,
+   "glyph_bbox": [
+    60.16,
+    315.74,
+    70.17,
+    326.26
+   ]
+  },
+  {
+   "path": "assets/lcd-self-powered.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-self-powered.svg",
+   "sha256": "4a2467cc1e741ec3c947ebdf9d2ebe776a3248effa54e1919219ed67df1370f1",
+   "max_mean_channel_error": 0.0137,
+   "physical_page": 8,
+   "glyph_bbox": [
+    59.46,
+    358.05,
+    70.87,
+    368.57
+   ]
+  },
+  {
+   "path": "assets/lcd-tou.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-tou.svg",
+   "sha256": "3e109b30c2752883cb0d8c2f3925d690a49eaa71a102ebc34157b3d505d4fbe6",
+   "max_mean_channel_error": 0.0182,
+   "physical_page": 8,
+   "glyph_bbox": [
+    57.89,
+    412.23,
+    73.01,
+    422.33
+   ]
+  },
+  {
+   "path": "assets/lcd-ups.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-ups.svg",
+   "sha256": "cbf71a47a1f900e63e2ff4e3a772af6f135b9d9f6223297598bb378263ae9b9e",
+   "max_mean_channel_error": 0.0053,
+   "physical_page": 8,
+   "glyph_bbox": [
+    59.4,
+    469.01,
+    73.78,
+    478.62
+   ]
+  },
+  {
+   "path": "assets/lcd-ac-power.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-ac-power.svg",
+   "sha256": "7cd383960a42799d6bcd4f537e4f77ee69a6e0fe8fbc70b7a8cb2cbfd35213a3",
+   "max_mean_channel_error": 0.0066,
+   "physical_page": 9,
+   "glyph_bbox": [
+    59.73,
+    36.24,
+    73.95,
+    47.98
+   ]
+  },
+  {
+   "path": "assets/lcd-input-power.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-input-power.svg",
+   "sha256": "30441e8c3690c5ff96ea18c58e05b6f224697783d63e04052cf4a8dbfa4c3660",
+   "max_mean_channel_error": 0.0118,
+   "physical_page": 9,
+   "glyph_bbox": [
+    52.34,
+    77.32,
+    79.28,
+    91.02
+   ]
+  },
+  {
+   "path": "assets/lcd-remaining-charge-time.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-remaining-charge-time.svg",
+   "sha256": "65a7ad2a1b4bfb353872fc4ed429c86b206337928bc55166424eb186260a15dd",
+   "max_mean_channel_error": 0.0143,
+   "physical_page": 9,
+   "glyph_bbox": [
+    55.23,
+    97.92,
+    76.39,
+    107.54
+   ]
+  },
+  {
+   "path": "assets/lcd-car-charging.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-car-charging.svg",
+   "sha256": "7a720e75d1430cf07f269ab8db29dad0192ce31440f0d804051913c96acd2e47",
+   "max_mean_channel_error": 0.0082,
+   "physical_page": 9,
+   "glyph_bbox": [
+    61.46,
+    133.87,
+    70.06,
+    144.66
+   ]
+  },
+  {
+   "path": "assets/lcd-solar-charging.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-solar-charging.svg",
+   "sha256": "a73f5be85d5d7b12e7025064db34ffe6f55622dd7bb0c49d7172ba55929124a0",
+   "max_mean_channel_error": 0.0188,
+   "physical_page": 9,
+   "glyph_bbox": [
+    60.9,
+    151.54,
+    71.37,
+    161.92
+   ]
+  },
+  {
+   "path": "assets/lcd-battery-saving.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-battery-saving.svg",
+   "sha256": "bb303c07618a58406921e437c1e8c8dc95120570e331a5a25862c5506fde8466",
+   "max_mean_channel_error": 0.0149,
+   "physical_page": 9,
+   "glyph_bbox": [
+    62.0,
+    184.75,
+    71.38,
+    195.03
+   ]
+  },
+  {
+   "path": "assets/lcd-charging-power-limit.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-charging-power-limit.svg",
+   "sha256": "c87ba48c6fe71374039cfeff6beaedfea341f201bcbc365f8c4366795ba5ab22",
+   "max_mean_channel_error": 0.0138,
+   "physical_page": 9,
+   "glyph_bbox": [
+    61.15,
+    222.07,
+    71.5,
+    231.93
+   ]
+  },
+  {
+   "path": "assets/lcd-battery-power.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-battery-power.svg",
+   "sha256": "463a1423db307feeb0045dbe94a9844b65ffcde9977db8de1c5993c046469aa4",
+   "max_mean_channel_error": 0.0067,
+   "physical_page": 9,
+   "glyph_bbox": [
+    56.84,
+    239.84,
+    74.78,
+    257.78
+   ]
+  },
+  {
+   "path": "assets/lcd-low-battery.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-low-battery.svg",
+   "sha256": "78125119f55459a2604f9eba335c8aff512add4f620f0965029ad1110f60423c",
+   "max_mean_channel_error": 0.0053,
+   "physical_page": 9,
+   "glyph_bbox": [
+    61.02,
+    269.98,
+    73.34,
+    276.72
+   ]
+  },
+  {
+   "path": "assets/lcd-remaining-battery-percentage.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-remaining-battery-percentage.svg",
+   "sha256": "4c193d86cf13bc2f9b41a3da4a1dee9af7427976c5039115a2641aa3b7c283d7",
+   "max_mean_channel_error": 0.0121,
+   "physical_page": 9,
+   "glyph_bbox": [
+    55.39,
+    288.96,
+    81.56,
+    301.85
+   ]
+  },
+  {
+   "path": "assets/lcd-discharge-timer.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-discharge-timer.svg",
+   "sha256": "88fd2e5b31ea1a49bfd11583fe951379a7c0056ce5d14f9624aa4b1d98da558d",
+   "max_mean_channel_error": 0.0036,
+   "physical_page": 9,
+   "glyph_bbox": [
+    60.31,
+    313.68,
+    72.05,
+    327.05
+   ]
+  },
+  {
+   "path": "assets/lcd-energy-saving.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-energy-saving.svg",
+   "sha256": "c4610562ac824c0353f3279259d4bb26db71175f6c2bb1131fba18b76cbb2b2b",
+   "max_mean_channel_error": 0.0162,
+   "physical_page": 9,
+   "glyph_bbox": [
+    58.71,
+    349.15,
+    72.31,
+    357.94
+   ]
+  },
+  {
+   "path": "assets/lcd-high-temperature.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-high-temperature.svg",
+   "sha256": "2f543c83564dfaf9bb9cd50c9a6934714956581c665c368553822bc77e5d3023",
+   "max_mean_channel_error": 0.0109,
+   "physical_page": 9,
+   "glyph_bbox": [
+    63.18,
+    376.84,
+    69.78,
+    386.99
+   ]
+  },
+  {
+   "path": "assets/lcd-low-temperature.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-low-temperature.svg",
+   "sha256": "38286db833db9ba67b7a9a33702e00f8b66143c0c6200ae7ec060e0b409cd2f8",
+   "max_mean_channel_error": 0.0091,
+   "physical_page": 9,
+   "glyph_bbox": [
+    63.07,
+    401.95,
+    69.67,
+    412.1
+   ]
+  },
+  {
+   "path": "assets/lcd-fault-code.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-fault-code.svg",
+   "sha256": "b58e86eb709aabaa5509a967f1b7acee6add39c13888157b7fcc921740a88633",
+   "max_mean_channel_error": 0.0172,
+   "physical_page": 9,
+   "glyph_bbox": [
+    57.81,
+    424.06,
+    73.91,
+    438.83
+   ]
+  },
+  {
+   "path": "assets/lcd-output-power.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-output-power.svg",
+   "sha256": "d7610ab6fac80a2cfc25560f23a0f7e991dc80c9d7b8be8d995f379a69c23e9e",
+   "max_mean_channel_error": 0.0029,
+   "physical_page": 9,
+   "glyph_bbox": [
+    52.21,
+    453.02,
+    82.97,
+    468.62
+   ]
+  },
+  {
+   "path": "assets/lcd-remaining-discharge-time.svg",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/lcd-remaining-discharge-time.svg",
+   "sha256": "24f44a724c11c7d63aeb242b56e9ccf9e62b584046cd3f1f63d06bd4ae2e5e9e",
+   "max_mean_channel_error": 0.0101,
+   "physical_page": 9,
+   "glyph_bbox": [
+    52.61,
+    480.18,
+    82.56,
+    490.49
+   ]
+  },
+  {
+   "path": "assets/button-power.svg",
+   "from": "docs/renderers/web/assets/shared/buttons/power.svg",
+   "sha256": "457285c35d6deb52a01bf2e86a430cdbbd1553299a6eac652a372427bfa6c2ed",
+   "max_mean_channel_error": 0.0092,
+   "physical_page": 13,
+   "glyph_bbox": [
+    45.43,
+    209.31,
+    68.11,
+    232.03
+   ],
+   "checked_rows": [
+    "btn-power",
+    "btn-power-r2",
+    "btn-power-r4"
+   ]
+  },
+  {
+   "path": "assets/button-ac.svg",
+   "from": "docs/renderers/web/assets/shared/buttons/ac.svg",
+   "sha256": "74bcd0bb2a825ff4d7831dbdb368f4d13cdf5cf1d741e349f8bc649ee1898839",
+   "max_mean_channel_error": 0.0124,
+   "physical_page": 13,
+   "glyph_bbox": [
+    106.69,
+    209.32,
+    129.37,
+    232.02
+   ],
+   "checked_rows": [
+    "btn-ac",
+    "btn-ac-r3"
+   ]
+  },
+  {
+   "path": "assets/button-dc-usb.svg",
+   "from": "docs/renderers/web/assets/shared/buttons/dc_usb.svg",
+   "sha256": "3355388bad2221362a63dfad0c04fb9c15f521866166144cd3a644bde14e5864",
+   "max_mean_channel_error": 0.0102,
+   "physical_page": 13,
+   "glyph_bbox": [
+    106.66,
+    244.78,
+    129.34,
+    267.49
+   ],
+   "checked_rows": [
+    "btn-dcusb",
+    "btn-dcusb-r3"
+   ]
+  },
+  {
+   "path": "assets/button-light.svg",
+   "from": "docs/renderers/web/assets/shared/buttons/led.svg",
+   "sha256": "9bfcc75dae807c470b6a6647de0112a986804e82abfede0c93cc2b100dcd3268",
+   "max_mean_channel_error": 0.01,
+   "physical_page": 13,
+   "glyph_bbox": [
+    106.66,
+    314.51,
+    129.34,
+    337.21
+   ]
+  },
+  {
+   "path": "assets/fcc-mark.svg",
+   "from": "docs/renderers/web/assets/shared/symbols/native-v1/fcc_mark.svg",
+   "sha256": "eeb4731c3bf989a31adc56b161f96690332624f7c8649f16a0d17a1d7eb743fe",
+   "shared_symbol_key": "fcc/nested-c-native-dark",
+   "max_mean_channel_error": 0.0184,
+   "physical_page": 6,
+   "glyph_bbox": [
+    30,
+    36,
+    76,
+    69
+   ]
+  },
+  {
+   "path": "assets/app-store.png",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/app-store.png",
+   "sha256": "1c7bfea9e26bbb00aff9c48d34a7742cd15ff3f0d998f32486c7248a19c9b84d"
+  },
+  {
+   "path": "assets/source-risk-frame.png",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/source-risk-frame.png",
+   "sha256": "93c7893f5734289e06bafa9c0b5485f3e167389f7d95b24eb7de72265dcdf8ef",
+   "identity": "byte-identical to this PDF physical page 4 rendered at 5x with the same bbox and strip"
+  },
+  {
+   "path": "assets/source-warning-card.png",
+   "from": "manual_sources/JHP-1000A/US/en/git-20261103-cb256e64-full-source-alignment-release/assets/source-warning-card.png",
+   "sha256": "4c795cff36eb7a14ad0035c8ce01e2215ae66cb0f7d57b97b2f92646ff4ddcb1",
+   "identity": "byte-identical to this PDF physical page 4 rendered at 5x with the same bbox and strip"
+  }
+ ]
+}
