@@ -12176,6 +12176,11 @@
       "registered": "2026-11-10",
       "known_drift": {}
     },
+    "manual_sources/JHP-2000A/US/en/git-20261130-ca2e2a73-m000427-release": {
+      "approval": "operator chat 2026-11-30 (MA row to be added by coordinator)",
+      "registered": "2026-11-30",
+      "known_drift": {}
+    },
     "manual_sources/JHP-3000D/US/en/git-20261103-34fedc15-source-alignment-release": {
       "approval": "MA-381: current single-language full source/content/layout review plus independent coordinator strict/cold/art/approval verification; old full-PASS superseded.",
       "registered": "2026-11-03",
