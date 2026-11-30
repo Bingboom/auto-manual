@@ -1,0 +1,41 @@
+{
+  "target": {
+    "model": "JBP-1000B-SIL",
+    "region": "US",
+    "languages": [
+      "en"
+    ],
+    "technical_version": "git-20261130-7afcb2a1-en-note-removed",
+    "printed_manual_version": null
+  },
+  "source_sha256": "7afcb2a1e9e7b2011ddbfbe3ed81aa6c5ec5d196e4d9ad008208195fa06b6137",
+  "authority_date": "2026-11-30",
+  "operator_quotes": [
+    "按最新 PDF 更新这几本网页",
+    "2 删+ 去掉"
+  ],
+  "authority_context": "Said by the operator in the coordinator session after a PDF-vs-Web audit of the US English Web manuals. The current Feishu vertical print PDF 16-0102-000421 has no POWER ON/OFF note on its English page; the 52-page authority PDF still prints it.",
+  "decisions": [
+    {
+      "id": "JBP1000BSIL-US-EN-P7-POWER-NOTE",
+      "item": "English POWER ON/OFF note (authority physical page 7, native block 2)",
+      "choice": "delete",
+      "effect": "The Web no longer shows the Note \"The product will automatically shut down if it is not charged or no loads are connected for 2 hours.\" The authority PDF is unchanged; the deletion is recorded as an operator-approved source erratum. French and Spanish are not changed."
+    }
+  ],
+  "comparison_source": {
+    "role": "Current Feishu vertical print edition used to identify the deletion; not the content authority of this package.",
+    "material_code": "16-0102-000421",
+    "file_name": "JBP-1000B-SIL_16-0102-000421.pdf",
+    "sha256": "9430c0c169281b65f89e9bb47ac8606b7f4eaafb050956956f2a2bc2f96f14fb",
+    "size_bytes": 5670824,
+    "physical_pages": 52,
+    "english_power_page": 7,
+    "feishu_table": "说明书转网页",
+    "feishu_record_id": "reczz28SlRGJj8nY"
+  },
+  "visual_acceptance": {
+    "status": "pending",
+    "basis": "The operator reviews the 1280/390 renders of the changed area before the Hello-Docs publish PR. On acceptance set status to \"accepted\" with the date and quote, then rerun derive_release.py and refresh_manifest.py."
+  }
+}
