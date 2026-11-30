@@ -1,0 +1,379 @@
+{
+  "schema_version": "stored-web-bundle-import/v1",
+  "repository": "Bingboom/Hello-Docs",
+  "hello_docs_commit": "8eb906d7288c9ff9bd38cc9c760f60fa257cda6a",
+  "last_changed_in": "8eac7bd2760e3b55ffe428d13d6fd19b24899efb",
+  "stored_root": "docs/publish/sources/web/JA-TS05A-INSTALL/US/en/md",
+  "route": "JA-TS05A-INSTALL/US/en/md",
+  "published_version": "git-20261118-c777011a-install-web-r2",
+  "published_git_ref": "03d7a8359c74e469cf624392251d1dfd70b7f238",
+  "published_git_ref_note": "Local-only source commit, not present in any remote (code-as-doc/reviews/single_language_web_batch_2026-11-18.md).",
+  "files": [
+    {
+      "path": "_static/source_geometry.css",
+      "size": 1694,
+      "sha256": "b62dc3cd3bbb123092d9b6853d51276bd0cf60bcc47facf94e92ea8cdcdcf513",
+      "copy": "base/_static/source_geometry.css.stored"
+    },
+    {
+      "path": "_static/web_manual.css",
+      "size": 126890,
+      "sha256": "5afdc1947b423c52850852eccc5bc0f398c820c45909690ff6e5cc7bb266dfdf",
+      "copy": "base/_static/web_manual.css.stored"
+    },
+    {
+      "path": "assets/app-add-device.png",
+      "size": 80793,
+      "sha256": "434743cff1827a90ff6b70c72912e31f11e3be8eebca10a4a18ca661f134afae",
+      "copy": "web/en/assets/app-add-device.png"
+    },
+    {
+      "path": "assets/app-backup-reserve.png",
+      "size": 291681,
+      "sha256": "2b668b789fca9dff873d2125f30033c1de7b8632850128437bef8a56ad33af86",
+      "copy": "web/en/assets/app-backup-reserve.png"
+    },
+    {
+      "path": "assets/app-download-qr.png",
+      "size": 97143,
+      "sha256": "622395eff48f62daadea5a65f6c41e39068c65d5a57b6fa94e45f0926c9fd7a6",
+      "copy": "web/en/assets/app-download-qr.png"
+    },
+    {
+      "path": "assets/app-iot-button.png",
+      "size": 164211,
+      "sha256": "9906b4278312f1336199617bcee74387dd0ae46163e0457e1b9497d5db57198f",
+      "copy": "web/en/assets/app-iot-button.png"
+    },
+    {
+      "path": "assets/app-pairing.png",
+      "size": 243379,
+      "sha256": "f283fb97724960cd56091146bfae80acc6d24fd817efaec0b608c1249c064e80",
+      "copy": "web/en/assets/app-pairing.png"
+    },
+    {
+      "path": "assets/app-store-badges.png",
+      "size": 70807,
+      "sha256": "cd9bbaae9cca42acaa0743aff5f02cf7bf21e74497113223ee9973d8952ac995",
+      "copy": "web/en/assets/app-store-badges.png"
+    },
+    {
+      "path": "assets/app-storm-countdown.png",
+      "size": 253580,
+      "sha256": "ce640d114c2a43d8040a6a55079e420934bd79b6e0c734ed45dd990a841943a3",
+      "copy": "web/en/assets/app-storm-countdown.png"
+    },
+    {
+      "path": "assets/app-storm-location.png",
+      "size": 441457,
+      "sha256": "8a86f97e5eff9c7d27a0d0104ee415fdc84036748f24630da1cb558755da7e5f",
+      "copy": "web/en/assets/app-storm-location.png"
+    },
+    {
+      "path": "assets/app-ups.png",
+      "size": 278728,
+      "sha256": "cc0782d6abc3d9046fee6551cabebe0c1eb795fb74a42ff9fe1558fff21658c5",
+      "copy": "web/en/assets/app-ups.png"
+    },
+    {
+      "path": "assets/app-working-modes.png",
+      "size": 435708,
+      "sha256": "4b877d3bd4fc274c55064053cd35f54e747b1cd8412dab2519a8891d5134fbbd",
+      "copy": "web/en/assets/app-working-modes.png"
+    },
+    {
+      "path": "assets/ats.png",
+      "size": 17000,
+      "sha256": "d4b0c8520d453b857c36a108e97914d5d2ad4f5e54c5cb41fbbbe5464ae9b1ee",
+      "copy": "web/en/assets/ats.png"
+    },
+    {
+      "path": "assets/backup-distribution-lugs.png",
+      "size": 69139,
+      "sha256": "3e4de22e96392f41cc97a1d5a058bfdf1f5b440c77f663ed8c560e51df295cd0",
+      "copy": "web/en/assets/backup-distribution-lugs.png"
+    },
+    {
+      "path": "assets/backup-plug-lugs.png",
+      "size": 59767,
+      "sha256": "940623e790b313d11c4e44f6c9c1ef51664c484669aaffb70ae6f3857a19996d",
+      "copy": "web/en/assets/backup-plug-lugs.png"
+    },
+    {
+      "path": "assets/commissioning-breaker.png",
+      "size": 469692,
+      "sha256": "414b6518e7ab92879d73f467a77a5fb3119c1805d7eb9d75ada865a58548dce4",
+      "copy": "web/en/assets/commissioning-breaker.png"
+    },
+    {
+      "path": "assets/components.png",
+      "size": 270612,
+      "sha256": "92ef0ed23b62727db349655f92693736691bc73ff85f8688694cd090c0b5c6cc",
+      "copy": "web/en/assets/components.png"
+    },
+    {
+      "path": "assets/conduit-holes.png",
+      "size": 136700,
+      "sha256": "8c94657d7596f106e7a22f333cf89502130e71ae0448f8091a77617193e79f10",
+      "copy": "web/en/assets/conduit-holes.png"
+    },
+    {
+      "path": "assets/conduit-route.png",
+      "size": 178944,
+      "sha256": "7e563e2be852588b763155cdd6db303a5d61c4e84da152e02fd65a131539a343",
+      "copy": "web/en/assets/conduit-route.png"
+    },
+    {
+      "path": "assets/dead-front-removed.png",
+      "size": 281413,
+      "sha256": "dcb863f10bf883cf262a929b19e301902e9a13e078fbede9be42cacb047387e4",
+      "copy": "web/en/assets/dead-front-removed.png"
+    },
+    {
+      "path": "assets/dimensions.png",
+      "size": 181705,
+      "sha256": "56d3be87cf076d8629693920a071879347cd71b4935af291675b8995ecbe5b3f",
+      "copy": "web/en/assets/dimensions.png"
+    },
+    {
+      "path": "assets/emergency-stop.png",
+      "size": 263746,
+      "sha256": "a443b0dbf192500bb3aa2bb8c14e8400fdf682b4dbaf178ed71d4990b71a136f",
+      "copy": "web/en/assets/emergency-stop.png"
+    },
+    {
+      "path": "assets/fcc-mark.svg",
+      "size": 1927,
+      "sha256": "eeb4731c3bf989a31adc56b161f96690332624f7c8649f16a0d17a1d7eb743fe",
+      "copy": "web/en/assets/fcc-mark.svg"
+    },
+    {
+      "path": "assets/gland.png",
+      "size": 1363,
+      "sha256": "17764661f009821a873f6b96d90c9f9aaed659e62325a616de19c946916656a4",
+      "copy": "web/en/assets/gland.png"
+    },
+    {
+      "path": "assets/grid-connections.png",
+      "size": 308312,
+      "sha256": "0d99e6ba1c777217810447c5c892ad64c08a60a8b52b7382b22bb0509f65498b",
+      "copy": "web/en/assets/grid-connections.png"
+    },
+    {
+      "path": "assets/grid-lugs.png",
+      "size": 74476,
+      "sha256": "9a2c8bee3bf26e6283ca057dac8a706eb85a5b510691dfb492bedff533791b03",
+      "copy": "web/en/assets/grid-lugs.png"
+    },
+    {
+      "path": "assets/inbox-installation-manual.png",
+      "size": 13651,
+      "sha256": "7c274a05160cdb47d53dbfebdf6516faa85c7fffa1427af65f0dc3282439f016",
+      "copy": "web/en/assets/inbox-installation-manual.png"
+    },
+    {
+      "path": "assets/inbox-owner-manual.png",
+      "size": 12844,
+      "sha256": "061deb20b606774373ae4ccae1588eb8b41861363a78744528bce1f2091449bc",
+      "copy": "web/en/assets/inbox-owner-manual.png"
+    },
+    {
+      "path": "assets/inbox-quick-start.png",
+      "size": 6948,
+      "sha256": "2705269df933ecc6c6d8a43a0d099ed182473a09b4e387f73fa4d5a9108bb6ba",
+      "copy": "web/en/assets/inbox-quick-start.png"
+    },
+    {
+      "path": "assets/installation-clearances.png",
+      "size": 269298,
+      "sha256": "dc6816b1571a4b85e29f475f71af6a4c54aefc6c63a8f8f71171453ac5bad46a",
+      "copy": "web/en/assets/installation-clearances.png"
+    },
+    {
+      "path": "assets/installation-layouts.png",
+      "size": 319246,
+      "sha256": "54acc1a93b4d959c3682b3e3789b81585057a3d6aa5d1534e3473b3ccfe4499a",
+      "copy": "web/en/assets/installation-layouts.png"
+    },
+    {
+      "path": "assets/jumper.png",
+      "size": 2513,
+      "sha256": "247740c71cda195f02994f84c1f4071745dc9e7786000372b2c7888106e3517b",
+      "copy": "web/en/assets/jumper.png"
+    },
+    {
+      "path": "assets/led-panel.png",
+      "size": 33479,
+      "sha256": "fd26bc983c4b2b55789415d6e45305ed12587b1783598657b18d202de2ae7400",
+      "copy": "web/en/assets/led-panel.png"
+    },
+    {
+      "path": "assets/load-output-lugs.png",
+      "size": 66177,
+      "sha256": "c4cf52d81eefe9d95b00d922ab7259bf9267dae92bc488725917ddcd767f3a0a",
+      "copy": "web/en/assets/load-output-lugs.png"
+    },
+    {
+      "path": "assets/lock-distribution-box.png",
+      "size": 121353,
+      "sha256": "a3715f606345dc3f4da301aaea66a45d1f55bfd3581456adca3923277cfd58d5",
+      "copy": "web/en/assets/lock-distribution-box.png"
+    },
+    {
+      "path": "assets/mark-template.png",
+      "size": 294629,
+      "sha256": "97b64592c2967258876454b78bdd7369d9a20911782a0d77e699c365c8aafafb",
+      "copy": "web/en/assets/mark-template.png"
+    },
+    {
+      "path": "assets/mount-product.png",
+      "size": 380957,
+      "sha256": "53fab036e11fd293365a04afb0dc2e0773c9b7eae748d2353bad5c48334bdd52",
+      "copy": "web/en/assets/mount-product.png"
+    },
+    {
+      "path": "assets/mount-studs.png",
+      "size": 96358,
+      "sha256": "ff61b895c6ba0ceeae43375ff27af15f880c90389145345563cac53ebac300c3",
+      "copy": "web/en/assets/mount-studs.png"
+    },
+    {
+      "path": "assets/mount-wall.png",
+      "size": 34845,
+      "sha256": "e7cb418ad833131ac089f95bf40317bd51ef87876cd3ea6727ada796207ba09d",
+      "copy": "web/en/assets/mount-wall.png"
+    },
+    {
+      "path": "assets/neutral_wire.png",
+      "size": 506,
+      "sha256": "3c0b2ffecf95738354bbf7c5050dbefde0ee5d896b96f55e1241808d479a7fa8",
+      "copy": "web/en/assets/neutral_wire.png"
+    },
+    {
+      "path": "assets/plug-box-separation.png",
+      "size": 349020,
+      "sha256": "0b7bf726f7ea8bd2691a08567336a44f9b013da7c2474104f7464807350c9903",
+      "copy": "web/en/assets/plug-box-separation.png"
+    },
+    {
+      "path": "assets/power-station-connections.png",
+      "size": 375543,
+      "sha256": "1b1fa70be7ef57e85ea24718ace4e515799344b7ce9ba650e184772884f21ab2",
+      "copy": "web/en/assets/power-station-connections.png"
+    },
+    {
+      "path": "assets/power_cable.png",
+      "size": 17507,
+      "sha256": "815fe005bfdcc05e07270558a6650a53631b01d04b7995fe2809ab882e905f16",
+      "copy": "web/en/assets/power_cable.png"
+    },
+    {
+      "path": "assets/pull-wires.png",
+      "size": 314088,
+      "sha256": "02ec895476e40a40a9cd4aa7d0d0d8b375e23e2e9671b9da7b64a85aa2be01ef",
+      "copy": "web/en/assets/pull-wires.png"
+    },
+    {
+      "path": "assets/remove-cover.png",
+      "size": 309812,
+      "sha256": "58d60bce5d228e2c7a24cd401f13cc6fe374babb5c69523ab9122336d39edf89",
+      "copy": "web/en/assets/remove-cover.png"
+    },
+    {
+      "path": "assets/replace-cover-door.png",
+      "size": 395363,
+      "sha256": "3144283061969c3cf5521783ce40d860a63f237891c38280a4a657cd5a82981f",
+      "copy": "web/en/assets/replace-cover-door.png"
+    },
+    {
+      "path": "assets/subpanel-connection.png",
+      "size": 214274,
+      "sha256": "f8b1bbf8bf2d4b6ec63802496db677946c908c99711bd5cbfbcf5a9b9fbdab17",
+      "copy": "web/en/assets/subpanel-connection.png"
+    },
+    {
+      "path": "assets/symbol-danger.svg",
+      "size": 2344,
+      "sha256": "d5068b08ba9ab33ccb06254e19e242bbffb432e9d463fa25bf475f5aa98d6957",
+      "copy": "web/en/assets/symbol-danger.svg"
+    },
+    {
+      "path": "assets/symbol-electric-shock.svg",
+      "size": 4992,
+      "sha256": "a76bd208ea017906cdcb5624307cdf4b4bb092816d45ef3943a4b3367c837d3f",
+      "copy": "web/en/assets/symbol-electric-shock.svg"
+    },
+    {
+      "path": "assets/symbol-protective-ground.svg",
+      "size": 1420,
+      "sha256": "09fd8ebd72b333fca815548d116746b3d4d8f96e7652a7e3ecf9e45c1758d50e",
+      "copy": "web/en/assets/symbol-protective-ground.svg"
+    },
+    {
+      "path": "assets/symbol-read-instructions.svg",
+      "size": 4961,
+      "sha256": "1d2087064f92538d3b0762607056ac268f1d1c24e8f446c66626ac35c4e43584",
+      "copy": "web/en/assets/symbol-read-instructions.svg"
+    },
+    {
+      "path": "assets/system-main-panel.png",
+      "size": 240999,
+      "sha256": "82e1f0b560be00220726c15ea849ccb2ac4ce3b1817be169d3347f1ed21f04d2",
+      "copy": "web/en/assets/system-main-panel.png"
+    },
+    {
+      "path": "assets/system-subpanel.png",
+      "size": 256484,
+      "sha256": "78a520dd74b1300eeba6a44434f945739ba918310e996923edb999fe2d572dda",
+      "copy": "web/en/assets/system-subpanel.png"
+    },
+    {
+      "path": "assets/template.png",
+      "size": 12221,
+      "sha256": "7393bdf6e7ad9575e3240d88b1d5954970344a23bd91d1221d47381524c84dce",
+      "copy": "web/en/assets/template.png"
+    },
+    {
+      "path": "conf.py",
+      "size": 853,
+      "sha256": "ce762a327d6c1e6892b9118dddb0f59343de27fcf426f51496f6a36da0a656ca",
+      "copy": "base/conf.py.stored"
+    },
+    {
+      "path": "evidence/frozen_source_manifest.json",
+      "size": 69782,
+      "sha256": "9c2a191a5de0bdb7c92d5f133b58cf6bba554b4c7ff81152ea308460f9ee71e0",
+      "copy": "base/evidence/frozen_source_manifest.json.stored"
+    },
+    {
+      "path": "evidence/language_projection_receipt.json",
+      "size": 25216,
+      "sha256": "255e32e71f249a4ee3a2a1c418ddfedc1bde3c9a2819b57c9bbc99caeb65cd2a",
+      "copy": "base/evidence/language_projection_receipt.json.stored"
+    },
+    {
+      "path": "index.md",
+      "size": 120,
+      "sha256": "a034576b506e1533b57aa9e37787883f80529de07fc2501e6f11295a55ede3c4",
+      "copy": "base/index.md.stored"
+    },
+    {
+      "path": "manual.ir.json",
+      "size": 667421,
+      "sha256": "fa6e0b2300e6a37069e344cf24c23dc0970a7d15ed29cc881409c8b8d6b9d2c0",
+      "copy": "base/manual.ir.json.stored"
+    },
+    {
+      "path": "manual_jats05ainstall_us_en.md",
+      "size": 76344,
+      "sha256": "9a154b3feb62e5457e46c58d56c05df09cf4267608da334f1c3ce9fcd51bd804",
+      "copy": "base/manual_jats05ainstall_us_en.md.stored"
+    },
+    {
+      "path": "publish_meta.json",
+      "size": 725,
+      "sha256": "2e5fd4112ebc2b72d79df029ebfc76f572dd69934f1026a5fd4d50a1d41c677a",
+      "copy": "base/publish_meta.json.stored"
+    }
+  ]
+}

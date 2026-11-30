@@ -1,0 +1,19 @@
+{
+  "schema_version": "auto-manual-web-publish-target/v2",
+  "model": "JA-TS05A-INSTALL",
+  "region": "US",
+  "lang": "en",
+  "version": "git-20261118-c777011a-install-web-r2",
+  "built_at": "2026-11-18T11:03:15.314435+00:00",
+  "git_ref": "03d7a8359c74e469cf624392251d1dfd70b7f238",
+  "route": "JA-TS05A-INSTALL/US/en/md",
+  "manual": "manual_jats05ainstall_us_en.md",
+  "language_scope": "single",
+  "language_projection_evidence_path": "evidence/language_projection_receipt.json",
+  "language_projection_evidence_sha256": "255e32e71f249a4ee3a2a1c418ddfedc1bde3c9a2819b57c9bbc99caeb65cd2a",
+  "legacy_default": true,
+  "legacy_route": "JA-TS05A-INSTALL/US/md",
+  "legacy_aliases": [
+    "manual_jats05ainstall_us_en"
+  ]
+}

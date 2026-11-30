@@ -1,0 +1,13 @@
+/* Geometry only: source badges, QR, individual phones and lug details. Complete multi-phone and complex wiring panels retain their shared layout. */
+figure.hb-reference-figure[data-reference-id="led-panel"] { width: 100%; max-width: 28rem; min-width: 0; margin: 0 auto; }
+figure.hb-reference-figure[data-reference-id="grid-lugs"] { width: 100%; max-width: 24rem; min-width: 0; margin: 0 auto; }
+figure.hb-reference-figure[data-reference-id="backup-distribution-lugs"] { width: 100%; max-width: 22rem; min-width: 0; margin: 0 auto; }
+figure.hb-reference-figure[data-reference-id="backup-plug-lugs"] { width: 100%; max-width: 22rem; min-width: 0; margin: 0 auto; }
+figure.hb-reference-figure[data-reference-id="load-output-lugs"] { width: 100%; max-width: 24rem; min-width: 0; margin: 0 auto; }
+figure.hb-reference-figure[data-reference-id="app-store-badges"] { width: 100%; max-width: 14rem; min-width: 0; margin: 0 auto; }
+figure.hb-reference-figure[data-reference-id="app-download-qr"] { width: 100%; max-width: 9rem; min-width: 0; margin: 0 auto; }
+figure.hb-reference-figure[data-reference-id="app-iot-button"] { width: 100%; max-width: 24rem; min-width: 0; margin: 0 auto; }
+figure.hb-reference-figure[data-reference-id="app-add-device"] { width: 100%; max-width: 16rem; min-width: 0; margin: 0 auto; }
+figure.hb-reference-figure[data-reference-id="app-backup-reserve"] { width: 100%; max-width: 36rem; min-width: 0; margin: 0 auto; }
+figure.hb-reference-figure[data-reference-id="app-ups"] { width: 100%; max-width: 36rem; min-width: 0; margin: 0 auto; }
+figure.hb-reference-figure[data-reference-id="app-storm-countdown"] { width: 100%; max-width: 32rem; min-width: 0; margin: 0 auto; }
