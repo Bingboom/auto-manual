@@ -1,0 +1,579 @@
+{
+ "schema_version": "je1000esil-asset-decisions/v1",
+ "source_pdf_sha256": "0f03a8a32c0b57aa77bf202e255f21a346c364ee55b3da9bc29313f1586e91e5",
+ "reuse_order": "docs/renderers/contracts/STYLE_DEFINITION/web-artwork-reuse.md: inventory -> identity check -> direct reuse -> crop only on proven gap",
+ "inventory": [
+  "Published page bundle Hello-Docs docs/publish/sources/web/JE-1000E-SIL/US/en/md (git-20261104-9d3b811e), 62 files",
+  "docs/renderers/web/je1000e_sil_us_en_illustrations.json + docs/renderers/web/assets/je1000e_sil_us_en/",
+  "data/asset_recipes/manual_je1000e_sil_us_en_web.json",
+  "shared symbol catalog docs/renderers/web/assets/shared/symbols/manifest.json"
+ ],
+ "assets": [
+  {
+   "asset_ref": "assets/overview.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/overview.png",
+   "sha256": "a8894d25f8881a6ffaa7ce754e39d7703cb3365f0cb5da1015395e545770fcc4",
+   "physical_page": 6,
+   "use": "PRODUCT OVERVIEW panel (labels printed in the art)",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_map.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_map.png",
+   "sha256": "4535df8d94feca1f95bb5579cf54f5735aee61a2f4c3c1a9feaf2fed959e462d",
+   "physical_page": 7,
+   "use": "LCD SCREEN callout map",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_01.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_01.png",
+   "sha256": "bee1babea1dcbb8c2909321a1ffb3c62c1bdafe0fdedb0de7408dfb52f473f45",
+   "physical_page": 7,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_02.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_02.png",
+   "sha256": "06d5896b50c25c550c67d7973d8d0f4b39073a6f695222d9e719f93c26f5a360",
+   "physical_page": 7,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_03.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_03.png",
+   "sha256": "7366462997a1595ef44c1ea5924c07875d4410e55581219dbd53eaa3f3d43e14",
+   "physical_page": 7,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_04.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_04.png",
+   "sha256": "c85dd72ce7ae308c57e93a1ba56d185d68a42e69e4a392a411ec5ad5140e95ea",
+   "physical_page": 7,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_05.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_05.png",
+   "sha256": "222b992bf98c5a697dd311d74fa96e698054e5657378dfb11fdace6059b0d4ff",
+   "physical_page": 7,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_06.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_06.png",
+   "sha256": "94d277844c20b5997ccd46ea3e5d921568f177e2c05b31f9d7f77e0c138be5b4",
+   "physical_page": 7,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_07.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_07.png",
+   "sha256": "74e2d219427d3155588c28188dcc6b3b870a79f3a7fe8743b89764042b4510f5",
+   "physical_page": 8,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_08.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_08.png",
+   "sha256": "906d00d4a8b2609eaf7a5193c233e199c6f1642cae07e46e3ae47f67949905dc",
+   "physical_page": 8,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_09.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_09.png",
+   "sha256": "9ff96281355a0ff074cfffee4278d35223fba66e8d33e30dbe98bdeabc17a7d2",
+   "physical_page": 8,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_10.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_10.png",
+   "sha256": "7774684b5ddddb775baf4af7d7a9debccf2d618c3b97dbc914efd41ec441aed5",
+   "physical_page": 8,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_11.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_11.png",
+   "sha256": "07f13253f240494b2e9f6420312f39ecbf0a96b3dd2144d627165dc2682e41da",
+   "physical_page": 8,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_12.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_12.png",
+   "sha256": "b13b5c340ef67bf420c7ed2c62273180f70832e3607b648460dbfa0e19d1bb11",
+   "physical_page": 8,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_13.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_13.png",
+   "sha256": "0a6e904e69e110c2fcd2f26d43ea1c7e97aa5240282fda4aafb5e136db0a5c98",
+   "physical_page": 8,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_14.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_14.png",
+   "sha256": "b21ed34d174954cc1abb977753da0b0f7d081875f672d469cc736869d2232c3a",
+   "physical_page": 8,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_icon_15.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_icon_15.png",
+   "sha256": "2894a3ae3d0c7852c085b34276b9ed7a0d73375f7877b56ab6e131c5ad516b92",
+   "physical_page": 8,
+   "use": "LCD icon table row",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/power_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/power_art.png",
+   "sha256": "cc4a6c69ae614c0c80317f85d0f6b7e0e41efe8fd383bc4f8ff1eb18a093239f",
+   "physical_page": 9,
+   "use": "POWER ON/OFF operation art (live labels)",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/lcd_mode.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/lcd_mode.png",
+   "sha256": "e4d9be8aab4ba8beee23c037d3c0c59edf7c849289e31948be6b75879483d7c8",
+   "physical_page": 9,
+   "use": "LCD SCREEN ON/OFF art",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/ups_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/ups_art.png",
+   "sha256": "30ece347e4e314b835c7b558faf4c4b82eb7f1dfca8f209ee084ddc51a3dd97d",
+   "physical_page": 10,
+   "use": "UPS connection art (live Step labels)",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/stand_prepare_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/stand_prepare_art.png",
+   "sha256": "249e291b0c6cf8f9faac1251d4efec0750f68a99f6bd081b3630ea42c104eb21",
+   "physical_page": 11,
+   "use": "Vertical stand preparation",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/stand_1_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/stand_1_art.png",
+   "sha256": "3d700619b6f0a2e9bfacfabdf51da7d8cb5072b6d37af10c162e4e6317da9ca1",
+   "physical_page": 11,
+   "use": "Vertical stand step 1",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/stand_2_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/stand_2_art.png",
+   "sha256": "9e7e01c816912104755cbb7e9d22380fb644f2f863bdc10b95901421e1242c4b",
+   "physical_page": 11,
+   "use": "Vertical stand step 2",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/stand_3_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/stand_3_art.png",
+   "sha256": "fd4927f5e7638076c1a0320b16ada12a513931f4ba1a8fd1a47678c0a53fcc9b",
+   "physical_page": 12,
+   "use": "Vertical stand step 3",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/wood_prepare_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/wood_prepare_art.png",
+   "sha256": "047da5e3737625ada189066eac35143ed0c3186dba2c9a2db242ebeefe715fdf",
+   "physical_page": 12,
+   "use": "Wooden wall preparation",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/wood_1_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/wood_1_art.png",
+   "sha256": "3bcc5bdd18c39ad8c8638b24567b060adec52154ff52a4bc8f35cfe28b368a56",
+   "physical_page": 12,
+   "use": "Wooden wall step 1",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/wood_2_3_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/wood_2_3_art.png",
+   "sha256": "23c9c3de17ae0137f8c9036b653f6ea06d92a5aed55c6065640ae080ed1f9d4f",
+   "physical_page": 13,
+   "use": "Wooden wall steps 2-3",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/wood_4_5_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/wood_4_5_art.png",
+   "sha256": "a73b9a922273a9bf788cf4013611b9bc196adab598dfb96d54c50fc7496c6f7b",
+   "physical_page": 13,
+   "use": "Wooden wall steps 4-5",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/wood_6_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/wood_6_art.png",
+   "sha256": "b3bc37532b4a6a48d53fdea7b7ab2f1ac6ad712ac8835fda42824b567a7ea3eb",
+   "physical_page": 13,
+   "use": "Wooden wall step 6",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/concrete_prepare_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/concrete_prepare_art.png",
+   "sha256": "931d991c33743651d014185db6b8477c349c31c6bb6a36bd0d11edfe19aa2c33",
+   "physical_page": 14,
+   "use": "Concrete wall preparation and result",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/concrete_1_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/concrete_1_art.png",
+   "sha256": "e18ba7aeb190f1d8778a08347799e374427994348075a63136669b9e728561cf",
+   "physical_page": 14,
+   "use": "Concrete step 1",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/concrete_2_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/concrete_2_art.png",
+   "sha256": "2e5c885fec9e09dfc2538fe6dbabb35e4024b9e634a71bd979ccf861e2ee06a7",
+   "physical_page": 14,
+   "use": "Concrete step 2",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/concrete_3_4_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/concrete_3_4_art.png",
+   "sha256": "8ba43b495c38e0af28a7c91d4a354dbdbd9c494db88adcd09e2b0bc630e60152",
+   "physical_page": 15,
+   "use": "Concrete steps 3-4",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/concrete_5_6_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/concrete_5_6_art.png",
+   "sha256": "dd90de301d86dcc03e6a7925136aab0cdab91b3a799334be7ea6adb98e784f67",
+   "physical_page": 15,
+   "use": "Concrete steps 5-6",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/concrete_7_8_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/concrete_7_8_art.png",
+   "sha256": "d7ef4dd0b138e1cbd8c3f4caa0a508658759c2f5faf4be479b1e2eb01f906e07",
+   "physical_page": 16,
+   "use": "Concrete steps 7-8",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/battery.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/battery.png",
+   "sha256": "bbfb0afc92e1f28f010aaeaa51bd2a2d1e251e8c632c2c6b74e838ba81f6a47b",
+   "physical_page": 16,
+   "use": "Battery pack connection",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/maintenance.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/maintenance.png",
+   "sha256": "ebb3727d071d4609f21724a23274737ae0c22bdddeea4dd53a08ab843cbab94e",
+   "physical_page": 17,
+   "use": "Filter cleaning (label \"filter\" printed in the art)",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/ac.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/ac.png",
+   "sha256": "beb200b53803e5e75e975ec565f78c12ecff816737feff43565a6610f624bb32",
+   "physical_page": 17,
+   "use": "AC wall charging",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/solar_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/solar_art.png",
+   "sha256": "bac101b77b69b40aef000d82fe7c58fda8faba9197b091d34169504842384729",
+   "physical_page": 18,
+   "use": "Solar charging (live captions)",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/car_art.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/car_art.png",
+   "sha256": "0c1cb6b315a0c2d02a8a9affba466d118b23d67311272e1725c6973bf292839f",
+   "physical_page": 18,
+   "use": "Car charging (live captions)",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/inbox_unit.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/inbox_unit.png",
+   "sha256": "63631662f44f19a79667e3b4b739357c093fc3a1522cbd5ba1a37ab9c0198f56",
+   "physical_page": 6,
+   "use": "Inbox card 1",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/inbox_cable.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/inbox_cable.png",
+   "sha256": "326b82ea1e21956d2b93fd9b2897eead39f7b2516488dc8514b6011c329b35e1",
+   "physical_page": 6,
+   "use": "Inbox card 2",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/inbox_stand.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/inbox_stand.png",
+   "sha256": "edb1cf577172c8adcb06b89297b2d09fe8c5dd9b93e10eee0e8b463aeadc65a6",
+   "physical_page": 6,
+   "use": "Inbox card 4",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/app_qr.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/app_qr.png",
+   "sha256": "52d91cbea37c6c3dc07dda2a9348ceec8f624cea62825282f5777dc753e5ad87",
+   "physical_page": 22,
+   "use": "App download QR",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/app_1_2.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/app_1_2.png",
+   "sha256": "fd01914391750f698b74a7ec7ca13a92fce6ac047ffe0185596dadc3513861bd",
+   "physical_page": 22,
+   "use": "App screenshots 2.1/2.2 (complete phone frames)",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/app_power.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/app_power.png",
+   "sha256": "22c61d36b1311304bffb43272e6b10c48f1015a37831ed8f0768b42728a6f869",
+   "physical_page": 22,
+   "use": "App main power button panel",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/app_3_5.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/web/assets/je1000e_sil_us_en/app_3_5.png",
+   "sha256": "fe5e13572998f2fb9203c6e927e48357fe7de3b71adaffc06d50c72e0b9a01a7",
+   "physical_page": 23,
+   "use": "App screenshots 2.3-2.5 (complete phone frames)",
+   "reason": "Admitted artwork of the published page git-20261104-9d3b811e (docs/renderers/web/je1000e_sil_us_en_illustrations.json); printed art unchanged in the new PDF, bytes reused unchanged."
+  },
+  {
+   "asset_ref": "assets/inbox_documents.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/templates/word_template/common_assets/in_the_box/manual_icon1.png",
+   "sha256": "87ac44e52863324b761a672089e6b0497e40fdf48432f698fccf30508060c60a",
+   "physical_page": 6,
+   "use": "Inbox card 3 (Documents)",
+   "reason": "Shared documents icon used by the published page; same pictogram as printed."
+  },
+  {
+   "asset_ref": "assets/app_store_badges.png",
+   "decision": "reuse-unchanged",
+   "from": "docs/renderers/contracts/assets/app/app_store_badges.png",
+   "sha256": "1c7bfea9e26bbb00aff9c48d34a7742cd15ff3f0d998f32486c7248a19c9b84d",
+   "physical_page": 22,
+   "use": "App Store / Google Play badges",
+   "reason": "Shared App store badges used by the published page."
+  },
+  {
+   "asset_ref": "assets/symbol-1.svg",
+   "decision": "reuse-shared-symbol",
+   "shared_symbol_key": "warning/outline-triangle-tinted",
+   "from": "docs/renderers/web/assets/shared/symbols/native-v1/symbol_warning_triangle.svg",
+   "sha256": "0f41fe5ea49fb7a830cab90d2a5473587dd8a0c04db775b42953f58dbea3fb0a",
+   "physical_page": 5,
+   "use": "MEANING OF SYMBOLS row 1",
+   "reason": "Same FridgeGuard-family glyph as the JBP-1000B-SIL US symbol table, which bound it to this shared variant; replaces the published page's raster crops."
+  },
+  {
+   "asset_ref": "assets/symbol-2.svg",
+   "decision": "reuse-shared-symbol",
+   "shared_symbol_key": "read-manual/person-reading-circle",
+   "from": "docs/renderers/web/assets/shared/symbols/native-v1/symbol_read_manual_person.svg",
+   "sha256": "ccadc4dc7305913805f0023f27924c3a995cb236b8da71c9d65f58496123bf8c",
+   "physical_page": 5,
+   "use": "MEANING OF SYMBOLS row 2",
+   "reason": "Same FridgeGuard-family glyph as the JBP-1000B-SIL US symbol table, which bound it to this shared variant; replaces the published page's raster crops."
+  },
+  {
+   "asset_ref": "assets/symbol-3.svg",
+   "decision": "reuse-shared-symbol",
+   "shared_symbol_key": "do-not-dismantle/screwdriver-prohibited-native-dark",
+   "from": "docs/renderers/web/assets/shared/symbols/native-v1/symbol_do_not_dismantle_dark.svg",
+   "sha256": "6b24c36910b2df208f154b87ac72049d49e3f6d5b91de82ab954134c8fc8f8c8",
+   "physical_page": 5,
+   "use": "MEANING OF SYMBOLS row 3",
+   "reason": "Same FridgeGuard-family glyph as the JBP-1000B-SIL US symbol table, which bound it to this shared variant; replaces the published page's raster crops."
+  },
+  {
+   "asset_ref": "assets/symbol-4.svg",
+   "decision": "reuse-shared-symbol",
+   "shared_symbol_key": "no-open-flame/crossed-flame",
+   "from": "docs/renderers/web/assets/shared/symbols/native-v1/symbol_no_open_flame_crossed.svg",
+   "sha256": "07bbf02d3adfc960851f7bb220abf7268ca9adc6a868abf91c4571e34ee66c22",
+   "physical_page": 5,
+   "use": "MEANING OF SYMBOLS row 4",
+   "reason": "Same FridgeGuard-family glyph as the JBP-1000B-SIL US symbol table, which bound it to this shared variant; replaces the published page's raster crops."
+  },
+  {
+   "asset_ref": "assets/symbol-5.svg",
+   "decision": "reuse-shared-symbol",
+   "shared_symbol_key": "keep-away-from-children/adult-child-panel",
+   "from": "docs/renderers/web/assets/shared/symbols/native-v1/symbol_keep_away_from_children_panel.svg",
+   "sha256": "c1b6f3f1dfd75146e51ec42dc964a75c667aaffc69919969bbc7adb955fe11fd",
+   "physical_page": 5,
+   "use": "MEANING OF SYMBOLS row 5",
+   "reason": "Same FridgeGuard-family glyph as the JBP-1000B-SIL US symbol table, which bound it to this shared variant; replaces the published page's raster crops."
+  },
+  {
+   "asset_ref": "assets/symbol-6.svg",
+   "decision": "reuse-shared-symbol",
+   "shared_symbol_key": "li-ion/recycle-li-ion-native-dark",
+   "from": "docs/renderers/web/assets/shared/symbols/native-v1/symbol_li_ion_dark.svg",
+   "sha256": "00ce194f2bd6b45d8b61766ee0e15d21b51a49992b4c0e3165953c8c779a79b1",
+   "physical_page": 5,
+   "use": "MEANING OF SYMBOLS row 6",
+   "reason": "Same FridgeGuard-family glyph as the JBP-1000B-SIL US symbol table, which bound it to this shared variant; replaces the published page's raster crops."
+  },
+  {
+   "asset_ref": "assets/symbol-7.png",
+   "decision": "reuse-shared-symbol",
+   "shared_symbol_key": "weee/crossed-bin-bar",
+   "from": "docs/renderers/web/assets/shared/symbols/native-v1/symbol_weee.png",
+   "sha256": "6883f899f43ac0642f43b8f9cf4118a394c1382ee409f4498544f90ba37b56a5",
+   "physical_page": 5,
+   "use": "MEANING OF SYMBOLS row 7",
+   "reason": "Same FridgeGuard-family glyph as the JBP-1000B-SIL US symbol table, which bound it to this shared variant; replaces the published page's raster crops."
+  },
+  {
+   "asset_ref": "assets/fcc-mark.svg",
+   "decision": "reuse-shared-symbol",
+   "shared_symbol_key": "fcc/nested-c-native-dark",
+   "from": "docs/renderers/web/assets/shared/symbols/native-v1/fcc_mark.svg",
+   "sha256": "eeb4731c3bf989a31adc56b161f96690332624f7c8649f16a0d17a1d7eb743fe",
+   "physical_page": 5,
+   "use": "FCC mark",
+   "reason": "Shared transparent FCC mark (JBP-1000B-SIL precedent) instead of the published page raster."
+  },
+  {
+   "asset_ref": "assets/stand_result.png",
+   "decision": "pdf-raster-crop",
+   "physical_page": 11,
+   "crop_px": [
+    1045,
+    500,
+    1330,
+    1000
+   ],
+   "raster": "embedded page image, 300 dpi",
+   "use": "Vertical stand result picture",
+   "reason": "Proven gap: Vertical stand result picture (p11 right). Not on the published page; no admitted asset exists. Complete native panel, no recrop of reused art.",
+   "sha256": "6c92c701ff622b69e835d8d1baa87d405a75fb406b9877ef9ce588c873d9ccba"
+  },
+  {
+   "asset_ref": "assets/wood_result.png",
+   "decision": "pdf-raster-crop",
+   "physical_page": 12,
+   "crop_px": [
+    1030,
+    770,
+    1400,
+    1565
+   ],
+   "raster": "embedded page image, 300 dpi",
+   "use": "Wall-mounted result with \"wood stud\" label",
+   "reason": "Proven gap: Wall-mounted result with \"wood stud\" label (p12 right). Not on the published page; no admitted asset exists. Complete native panel, no recrop of reused art.",
+   "sha256": "f8b8c7a58351bbffd58e57729023f48342f3881b4df353c5cbe485eee845a791"
+  },
+  {
+   "asset_ref": "assets/contact_qr.png",
+   "decision": "pdf-raster-crop",
+   "physical_page": 24,
+   "crop_px": [
+    1262,
+    1900,
+    1430,
+    2070
+   ],
+   "raster": "embedded page image, 300 dpi",
+   "use": "Back-cover contact QR code",
+   "reason": "Proven gap: Back-cover contact QR code (p24). The published page had no contact chapter. Complete native panel, no recrop of reused art.",
+   "sha256": "06d20db858d2d328da5e1b92f07fd6d13e9a2894510202dfe12958c84795aa36"
+  }
+ ]
+}

@@ -1,0 +1,739 @@
+{
+  "schema_version": "auto-manual-frozen-web-source/v1",
+  "target": {
+    "model": "JE-1000E-SIL",
+    "region": "US",
+    "languages": [
+      "en"
+    ],
+    "technical_version": "git-20261130-0f03a8a3-source-conversion",
+    "printed_manual_version": "unknown"
+  },
+  "published_route": {
+    "route": "JE-1000E-SIL/US/en/md",
+    "manual": "manual_je1000esil_us.md",
+    "legacy_route": "JE-1000E-SIL/US/md",
+    "legacy_aliases": [
+      "manual_je1000esil_us"
+    ],
+    "replaces_version": "git-20261104-9d3b811e"
+  },
+  "original_source": {
+    "filename": "16-0102-000422_Jackery_FridgeGuard_EN.pdf",
+    "sha256": "0f03a8a32c0b57aa77bf202e255f21a346c364ee55b3da9bc29313f1586e91e5",
+    "size": 7578966,
+    "physical_page_count": 24,
+    "page_size_pt": [
+      364.94,
+      521.18
+    ],
+    "text_layer": "none: every page is one embedded 300 dpi raster (PDF subject 'English section extracted without translation from original US artwork')",
+    "printed_version": "unknown"
+  },
+  "feishu_record": {
+    "base": "WGVwb2HctauRi7sEiKqcIzTRn1c",
+    "table": "说明书转网页",
+    "record_id": "reczz28SPRx9psLO",
+    "child_material_code": "16-0102-000422",
+    "read_only": true,
+    "pending": "attachment table/record, field name and file_token for the source pointer"
+  },
+  "physical_page_map": {
+    "cover": 1,
+    "preface": 2,
+    "toc": 3,
+    "body": [
+      4,
+      23
+    ],
+    "printed_pages": {
+      "4": "01",
+      "5": "02",
+      "6": "03",
+      "7": "04",
+      "8": "05",
+      "9": "06",
+      "10": "07",
+      "11": "08",
+      "12": "09",
+      "13": "10",
+      "14": "11",
+      "15": "12",
+      "16": "13",
+      "17": "14",
+      "18": "15",
+      "19": "16",
+      "20": "17",
+      "21": "18",
+      "22": "19",
+      "23": "20"
+    },
+    "back_cover_contact": 24
+  },
+  "web_roots": {
+    "en": "web/en"
+  },
+  "source_authority": "Operator-designated PDF 16-0102-000422_Jackery_FridgeGuard_EN.pdf (Feishu 说明书转网页 record reczz28SPRx9psLO). source/transcription.json is the line-by-line transcription, checked on the embedded 300 dpi page rasters and against tesseract OCR. The published page (git-20261104-9d3b811e, .ai master 9d3b811e) supplies reused artwork and ComponentSpec layout templates only.",
+  "operator_instruction": "2026-11-30 「按最新 PDF 更新这几本网页」「按最新 PDF 重新转换」",
+  "reference_editions": [
+    "Hello-Docs docs/publish/sources/web/JE-1000E-SIL/US/en/md (git-20261104-9d3b811e)",
+    "data/manual_sources/JBP-1000B-SIL/US/git-20261008-7afcb2a1"
+  ],
+  "live_bitable_dependency": false,
+  "phase2_enrolled": false,
+  "publication_status": "operator-authorized-git-only-release",
+  "publication_eligible": true,
+  "build_boundary": "JE-1000E-SIL US leaves the phase2 projection. collect_assets.py reuses admitted artwork; build_content.py binds the transcription to shared ComponentSpecs; rebuild.py replays them through manual-ir/v2 and the shared Web/MyST pipeline with the prepared-document shared-style gate and symbol admission; validate_source.py checks every transcription line against the HTML.",
+  "repo_inputs": [],
+  "web_exclusions": [
+    "print cover (physical 1)",
+    "paper TABLE OF CONTENTS (physical 3)",
+    "printed page numbers"
+  ],
+  "source_concerns": [
+    {
+      "physical_page": 10,
+      "text": "…connected directly to a wall outlet.Do not connect…",
+      "note": "No space after 'outlet.' as printed; kept."
+    },
+    {
+      "physical_page": 10,
+      "text": "…the unit may fail to switch over",
+      "note": "Last CAUTION item ends without punctuation and reads as cut off; kept as printed. (The OCR draft's 'Ronae power stations' is an OCR error: the render reads 'portable power stations'.)"
+    },
+    {
+      "physical_page": 18,
+      "text": "…poor contact, or device malfunction",
+      "note": "CAUTION sentence ends without a period; kept as printed."
+    },
+    {
+      "physical_page": 5,
+      "text": "outdoors， e.g.",
+      "note": "Full-width comma printed in the DANGER notice; kept."
+    },
+    {
+      "physical_page": 17,
+      "text": "Clean the filter regularly：",
+      "note": "Full-width colon printed; kept."
+    },
+    {
+      "physical_page": 22,
+      "text": "Alternatively, scan the QR code below…",
+      "note": "The QR code is printed above the sentence; wording kept."
+    }
+  ],
+  "symbol_asset_admission": {
+    "schema_version": "auto-manual-symbol-asset-admission/v1",
+    "locales": {
+      "en": [
+        {
+          "asset_ref": "assets/symbol-1.svg",
+          "physical_page": 5,
+          "drawing_indices": [],
+          "glyph_bbox": [
+            38.61,
+            261.75,
+            57.36,
+            278.34
+          ],
+          "caption_bbox": [
+            70.01,
+            259.11,
+            178.81,
+            281.0
+          ],
+          "row_bbox": [
+            29.19,
+            258.11,
+            180.81,
+            282.0
+          ],
+          "caption_text": "Warning and Caution Symbols. Must read to alert individuals to potential hazards or risks.",
+          "caption_sha256": "0c83c2fd1c9c42432f1a1d95e9080c157694d8c8aad4bb2971c73173ea261057",
+          "caption_mode": "raster-source-transcription",
+          "asset_sha256": "0f41fe5ea49fb7a830cab90d2a5473587dd8a0c04db775b42953f58dbea3fb0a",
+          "shared_symbol_key": "warning/outline-triangle-tinted",
+          "comparison": {
+            "max_mean_channel_error": 0.083047,
+            "method": "raster-source: grayscale, cell tint >200 flattened to white, ink boxes aligned, mean absolute difference; the authoritative PDF carries no vector glyphs, so tools.web.symbol_asset_admission PDF-mode reconstruction is not applicable"
+          }
+        },
+        {
+          "asset_ref": "assets/symbol-2.svg",
+          "physical_page": 5,
+          "drawing_indices": [],
+          "glyph_bbox": [
+            38.37,
+            284.06,
+            57.36,
+            303.06
+          ],
+          "caption_bbox": [
+            70.01,
+            283.0,
+            178.81,
+            303.56
+          ],
+          "row_bbox": [
+            29.19,
+            282.0,
+            180.81,
+            304.56
+          ],
+          "caption_text": "Read the user manual before operation.",
+          "caption_sha256": "58876b89f044c741a4a9ab682056d6793673480e3142e46a8bed52bda1570ef5",
+          "caption_mode": "raster-source-transcription",
+          "asset_sha256": "ccadc4dc7305913805f0023f27924c3a995cb236b8da71c9d65f58496123bf8c",
+          "shared_symbol_key": "read-manual/person-reading-circle",
+          "comparison": {
+            "max_mean_channel_error": 0.033131,
+            "method": "raster-source: grayscale, cell tint >200 flattened to white, ink boxes aligned, mean absolute difference; the authoritative PDF carries no vector glyphs, so tools.web.symbol_asset_admission PDF-mode reconstruction is not applicable"
+          }
+        },
+        {
+          "asset_ref": "assets/symbol-3.svg",
+          "physical_page": 5,
+          "drawing_indices": [],
+          "glyph_bbox": [
+            38.37,
+            307.58,
+            57.6,
+            326.81
+          ],
+          "caption_bbox": [
+            70.01,
+            305.56,
+            178.81,
+            327.44
+          ],
+          "row_bbox": [
+            29.19,
+            304.56,
+            180.81,
+            328.44
+          ],
+          "caption_text": "Do not dismantle the product.",
+          "caption_sha256": "817affb09db6f84c5abf83df9ee1bef703bfd39687af13a3da1cf392d122b9d7",
+          "caption_mode": "raster-source-transcription",
+          "asset_sha256": "6b24c36910b2df208f154b87ac72049d49e3f6d5b91de82ab954134c8fc8f8c8",
+          "shared_symbol_key": "do-not-dismantle/screwdriver-prohibited-native-dark",
+          "comparison": {
+            "max_mean_channel_error": 0.031481,
+            "method": "raster-source: grayscale, cell tint >200 flattened to white, ink boxes aligned, mean absolute difference; the authoritative PDF carries no vector glyphs, so tools.web.symbol_asset_admission PDF-mode reconstruction is not applicable"
+          }
+        },
+        {
+          "asset_ref": "assets/symbol-4.svg",
+          "physical_page": 5,
+          "drawing_indices": [],
+          "glyph_bbox": [
+            38.61,
+            331.57,
+            57.36,
+            349.13
+          ],
+          "caption_bbox": [
+            70.01,
+            329.44,
+            178.81,
+            351.33
+          ],
+          "row_bbox": [
+            29.19,
+            328.44,
+            180.81,
+            352.33
+          ],
+          "caption_text": "Keep the product away from fire.",
+          "caption_sha256": "00aa00563824d9758464598881a4155260f896078eb1d3491a1f531a6670bbd1",
+          "caption_mode": "raster-source-transcription",
+          "asset_sha256": "07bbf02d3adfc960851f7bb220abf7268ca9adc6a868abf91c4571e34ee66c22",
+          "shared_symbol_key": "no-open-flame/crossed-flame",
+          "comparison": {
+            "max_mean_channel_error": 0.030612,
+            "method": "raster-source: grayscale, cell tint >200 flattened to white, ink boxes aligned, mean absolute difference; the authoritative PDF carries no vector glyphs, so tools.web.symbol_asset_admission PDF-mode reconstruction is not applicable"
+          }
+        },
+        {
+          "asset_ref": "assets/symbol-5.svg",
+          "physical_page": 5,
+          "drawing_indices": [],
+          "glyph_bbox": [
+            39.57,
+            356.52,
+            56.16,
+            372.88
+          ],
+          "caption_bbox": [
+            70.01,
+            353.33,
+            178.81,
+            373.89
+          ],
+          "row_bbox": [
+            29.19,
+            352.33,
+            180.81,
+            374.89
+          ],
+          "caption_text": "Keep away from children.",
+          "caption_sha256": "ad2cebfedaa1efa0780857eeab0de31dc712bb16815c13b3f37187e5a00d20c8",
+          "caption_mode": "raster-source-transcription",
+          "asset_sha256": "c1b6f3f1dfd75146e51ec42dc964a75c667aaffc69919969bbc7adb955fe11fd",
+          "shared_symbol_key": "keep-away-from-children/adult-child-panel",
+          "comparison": {
+            "max_mean_channel_error": 0.050987,
+            "method": "raster-source: grayscale, cell tint >200 flattened to white, ink boxes aligned, mean absolute difference; the authoritative PDF carries no vector glyphs, so tools.web.symbol_asset_admission PDF-mode reconstruction is not applicable"
+          }
+        },
+        {
+          "asset_ref": "assets/symbol-6.svg",
+          "physical_page": 5,
+          "drawing_indices": [],
+          "glyph_bbox": [
+            196.49,
+            268.71,
+            212.12,
+            286.74
+          ],
+          "caption_bbox": [
+            224.28,
+            259.11,
+            337.06,
+            294.93
+          ],
+          "row_bbox": [
+            186.78,
+            258.11,
+            339.06,
+            295.93
+          ],
+          "caption_text": "This symbol indicates that a lithium-ion (Liion) battery is inside the product and should be disposed of or recycled properly.",
+          "caption_sha256": "ef9de78f56ebe0a0775dd26a6880adc4bf0b5f47e749eb4d76c9066af48f2e76",
+          "caption_mode": "raster-source-transcription",
+          "asset_sha256": "00ce194f2bd6b45d8b61766ee0e15d21b51a49992b4c0e3165953c8c779a79b1",
+          "shared_symbol_key": "li-ion/recycle-li-ion-native-dark",
+          "comparison": {
+            "max_mean_channel_error": 0.100835,
+            "method": "raster-source: grayscale, cell tint >200 flattened to white, ink boxes aligned, mean absolute difference; the authoritative PDF carries no vector glyphs, so tools.web.symbol_asset_admission PDF-mode reconstruction is not applicable"
+          }
+        },
+        {
+          "asset_ref": "assets/symbol-7.png",
+          "physical_page": 5,
+          "drawing_indices": [],
+          "glyph_bbox": [
+            196.49,
+            323.41,
+            212.84,
+            346.97
+          ],
+          "caption_bbox": [
+            224.28,
+            296.93,
+            337.06,
+            373.23
+          ],
+          "row_bbox": [
+            186.78,
+            295.93,
+            339.06,
+            374.23
+          ],
+          "caption_text": "This symbol indicates that the product shall not be disposed of as household waste, and should be delivered to a designated collection facility for recycling. Proper disposal and recycling can help protect the environment. For more information about the disposal and recycling of this product, contact your local community, disposal service, or dealer.",
+          "caption_sha256": "732155a426ea5df75b21243633f7782a67d6ec3683fc33a383ffc751ca962525",
+          "caption_mode": "raster-source-transcription",
+          "asset_sha256": "6883f899f43ac0642f43b8f9cf4118a394c1382ee409f4498544f90ba37b56a5",
+          "shared_symbol_key": "weee/crossed-bin-bar",
+          "comparison": {
+            "max_mean_channel_error": 0.030969,
+            "method": "raster-source: grayscale, cell tint >200 flattened to white, ink boxes aligned, mean absolute difference; the authoritative PDF carries no vector glyphs, so tools.web.symbol_asset_admission PDF-mode reconstruction is not applicable"
+          }
+        }
+      ]
+    }
+  },
+  "shared_component_exceptions": [],
+  "inputs": [
+    {
+      "path": "16-0102-000422_Jackery_FridgeGuard_EN.pdf.source-pointer.json",
+      "size": 837,
+      "sha256": "c469d77240d35dcc158297752aab82f223f644cf34ad7c24f5fcad789d0dcdeb"
+    },
+    {
+      "path": "README.md",
+      "size": 2808,
+      "sha256": "65c1fa30858422ab09bc144dfbebc404c97db124ad7eb029b4eb3e114536e400"
+    },
+    {
+      "path": "assets/ac.png",
+      "size": 40258,
+      "sha256": "beb200b53803e5e75e975ec565f78c12ecff816737feff43565a6610f624bb32"
+    },
+    {
+      "path": "assets/app_1_2.png",
+      "size": 58516,
+      "sha256": "fd01914391750f698b74a7ec7ca13a92fce6ac047ffe0185596dadc3513861bd"
+    },
+    {
+      "path": "assets/app_3_5.png",
+      "size": 59330,
+      "sha256": "fe5e13572998f2fb9203c6e927e48357fe7de3b71adaffc06d50c72e0b9a01a7"
+    },
+    {
+      "path": "assets/app_power.png",
+      "size": 19732,
+      "sha256": "22c61d36b1311304bffb43272e6b10c48f1015a37831ed8f0768b42728a6f869"
+    },
+    {
+      "path": "assets/app_qr.png",
+      "size": 18452,
+      "sha256": "52d91cbea37c6c3dc07dda2a9348ceec8f624cea62825282f5777dc753e5ad87"
+    },
+    {
+      "path": "assets/app_store_badges.png",
+      "size": 25764,
+      "sha256": "1c7bfea9e26bbb00aff9c48d34a7742cd15ff3f0d998f32486c7248a19c9b84d"
+    },
+    {
+      "path": "assets/battery.png",
+      "size": 45089,
+      "sha256": "bbfb0afc92e1f28f010aaeaa51bd2a2d1e251e8c632c2c6b74e838ba81f6a47b"
+    },
+    {
+      "path": "assets/car_art.png",
+      "size": 103784,
+      "sha256": "0c1cb6b315a0c2d02a8a9affba466d118b23d67311272e1725c6973bf292839f"
+    },
+    {
+      "path": "assets/concrete_1_art.png",
+      "size": 65277,
+      "sha256": "e18ba7aeb190f1d8778a08347799e374427994348075a63136669b9e728561cf"
+    },
+    {
+      "path": "assets/concrete_2_art.png",
+      "size": 170714,
+      "sha256": "2e5c885fec9e09dfc2538fe6dbabb35e4024b9e634a71bd979ccf861e2ee06a7"
+    },
+    {
+      "path": "assets/concrete_3_4_art.png",
+      "size": 59703,
+      "sha256": "8ba43b495c38e0af28a7c91d4a354dbdbd9c494db88adcd09e2b0bc630e60152"
+    },
+    {
+      "path": "assets/concrete_5_6_art.png",
+      "size": 60042,
+      "sha256": "dd90de301d86dcc03e6a7925136aab0cdab91b3a799334be7ea6adb98e784f67"
+    },
+    {
+      "path": "assets/concrete_7_8_art.png",
+      "size": 121206,
+      "sha256": "d7ef4dd0b138e1cbd8c3f4caa0a508658759c2f5faf4be479b1e2eb01f906e07"
+    },
+    {
+      "path": "assets/concrete_prepare_art.png",
+      "size": 81763,
+      "sha256": "931d991c33743651d014185db6b8477c349c31c6bb6a36bd0d11edfe19aa2c33"
+    },
+    {
+      "path": "assets/contact_qr.png",
+      "size": 7324,
+      "sha256": "06d20db858d2d328da5e1b92f07fd6d13e9a2894510202dfe12958c84795aa36"
+    },
+    {
+      "path": "assets/fcc-mark.svg",
+      "size": 1927,
+      "sha256": "eeb4731c3bf989a31adc56b161f96690332624f7c8649f16a0d17a1d7eb743fe"
+    },
+    {
+      "path": "assets/inbox_cable.png",
+      "size": 7624,
+      "sha256": "326b82ea1e21956d2b93fd9b2897eead39f7b2516488dc8514b6011c329b35e1"
+    },
+    {
+      "path": "assets/inbox_documents.png",
+      "size": 1614,
+      "sha256": "87ac44e52863324b761a672089e6b0497e40fdf48432f698fccf30508060c60a"
+    },
+    {
+      "path": "assets/inbox_stand.png",
+      "size": 6011,
+      "sha256": "edb1cf577172c8adcb06b89297b2d09fe8c5dd9b93e10eee0e8b463aeadc65a6"
+    },
+    {
+      "path": "assets/inbox_unit.png",
+      "size": 8788,
+      "sha256": "63631662f44f19a79667e3b4b739357c093fc3a1522cbd5ba1a37ab9c0198f56"
+    },
+    {
+      "path": "assets/lcd_icon_01.png",
+      "size": 3299,
+      "sha256": "bee1babea1dcbb8c2909321a1ffb3c62c1bdafe0fdedb0de7408dfb52f473f45"
+    },
+    {
+      "path": "assets/lcd_icon_02.png",
+      "size": 4011,
+      "sha256": "06d5896b50c25c550c67d7973d8d0f4b39073a6f695222d9e719f93c26f5a360"
+    },
+    {
+      "path": "assets/lcd_icon_03.png",
+      "size": 3163,
+      "sha256": "7366462997a1595ef44c1ea5924c07875d4410e55581219dbd53eaa3f3d43e14"
+    },
+    {
+      "path": "assets/lcd_icon_04.png",
+      "size": 1732,
+      "sha256": "c85dd72ce7ae308c57e93a1ba56d185d68a42e69e4a392a411ec5ad5140e95ea"
+    },
+    {
+      "path": "assets/lcd_icon_05.png",
+      "size": 1727,
+      "sha256": "222b992bf98c5a697dd311d74fa96e698054e5657378dfb11fdace6059b0d4ff"
+    },
+    {
+      "path": "assets/lcd_icon_06.png",
+      "size": 1798,
+      "sha256": "94d277844c20b5997ccd46ea3e5d921568f177e2c05b31f9d7f77e0c138be5b4"
+    },
+    {
+      "path": "assets/lcd_icon_07.png",
+      "size": 4374,
+      "sha256": "74e2d219427d3155588c28188dcc6b3b870a79f3a7fe8743b89764042b4510f5"
+    },
+    {
+      "path": "assets/lcd_icon_08.png",
+      "size": 3619,
+      "sha256": "906d00d4a8b2609eaf7a5193c233e199c6f1642cae07e46e3ae47f67949905dc"
+    },
+    {
+      "path": "assets/lcd_icon_09.png",
+      "size": 1623,
+      "sha256": "9ff96281355a0ff074cfffee4278d35223fba66e8d33e30dbe98bdeabc17a7d2"
+    },
+    {
+      "path": "assets/lcd_icon_10.png",
+      "size": 1203,
+      "sha256": "7774684b5ddddb775baf4af7d7a9debccf2d618c3b97dbc914efd41ec441aed5"
+    },
+    {
+      "path": "assets/lcd_icon_11.png",
+      "size": 2339,
+      "sha256": "07f13253f240494b2e9f6420312f39ecbf0a96b3dd2144d627165dc2682e41da"
+    },
+    {
+      "path": "assets/lcd_icon_12.png",
+      "size": 2529,
+      "sha256": "b13b5c340ef67bf420c7ed2c62273180f70832e3607b648460dbfa0e19d1bb11"
+    },
+    {
+      "path": "assets/lcd_icon_13.png",
+      "size": 1030,
+      "sha256": "0a6e904e69e110c2fcd2f26d43ea1c7e97aa5240282fda4aafb5e136db0a5c98"
+    },
+    {
+      "path": "assets/lcd_icon_14.png",
+      "size": 2448,
+      "sha256": "b21ed34d174954cc1abb977753da0b0f7d081875f672d469cc736869d2232c3a"
+    },
+    {
+      "path": "assets/lcd_icon_15.png",
+      "size": 4189,
+      "sha256": "2894a3ae3d0c7852c085b34276b9ed7a0d73375f7877b56ab6e131c5ad516b92"
+    },
+    {
+      "path": "assets/lcd_map.png",
+      "size": 117440,
+      "sha256": "4535df8d94feca1f95bb5579cf54f5735aee61a2f4c3c1a9feaf2fed959e462d"
+    },
+    {
+      "path": "assets/lcd_mode.png",
+      "size": 30673,
+      "sha256": "e4d9be8aab4ba8beee23c037d3c0c59edf7c849289e31948be6b75879483d7c8"
+    },
+    {
+      "path": "assets/maintenance.png",
+      "size": 77740,
+      "sha256": "ebb3727d071d4609f21724a23274737ae0c22bdddeea4dd53a08ab843cbab94e"
+    },
+    {
+      "path": "assets/overview.png",
+      "size": 81133,
+      "sha256": "a8894d25f8881a6ffaa7ce754e39d7703cb3365f0cb5da1015395e545770fcc4"
+    },
+    {
+      "path": "assets/power_art.png",
+      "size": 47172,
+      "sha256": "cc4a6c69ae614c0c80317f85d0f6b7e0e41efe8fd383bc4f8ff1eb18a093239f"
+    },
+    {
+      "path": "assets/solar_art.png",
+      "size": 121027,
+      "sha256": "bac101b77b69b40aef000d82fe7c58fda8faba9197b091d34169504842384729"
+    },
+    {
+      "path": "assets/stand_1_art.png",
+      "size": 65851,
+      "sha256": "3d700619b6f0a2e9bfacfabdf51da7d8cb5072b6d37af10c162e4e6317da9ca1"
+    },
+    {
+      "path": "assets/stand_2_art.png",
+      "size": 69698,
+      "sha256": "9e7e01c816912104755cbb7e9d22380fb644f2f863bdc10b95901421e1242c4b"
+    },
+    {
+      "path": "assets/stand_3_art.png",
+      "size": 77153,
+      "sha256": "fd4927f5e7638076c1a0320b16ada12a513931f4ba1a8fd1a47678c0a53fcc9b"
+    },
+    {
+      "path": "assets/stand_prepare_art.png",
+      "size": 33646,
+      "sha256": "249e291b0c6cf8f9faac1251d4efec0750f68a99f6bd081b3630ea42c104eb21"
+    },
+    {
+      "path": "assets/stand_result.png",
+      "size": 20196,
+      "sha256": "6c92c701ff622b69e835d8d1baa87d405a75fb406b9877ef9ce588c873d9ccba"
+    },
+    {
+      "path": "assets/symbol-1.svg",
+      "size": 4481,
+      "sha256": "0f41fe5ea49fb7a830cab90d2a5473587dd8a0c04db775b42953f58dbea3fb0a"
+    },
+    {
+      "path": "assets/symbol-2.svg",
+      "size": 4143,
+      "sha256": "ccadc4dc7305913805f0023f27924c3a995cb236b8da71c9d65f58496123bf8c"
+    },
+    {
+      "path": "assets/symbol-3.svg",
+      "size": 4993,
+      "sha256": "6b24c36910b2df208f154b87ac72049d49e3f6d5b91de82ab954134c8fc8f8c8"
+    },
+    {
+      "path": "assets/symbol-4.svg",
+      "size": 3167,
+      "sha256": "07bbf02d3adfc960851f7bb220abf7268ca9adc6a868abf91c4571e34ee66c22"
+    },
+    {
+      "path": "assets/symbol-5.svg",
+      "size": 4685,
+      "sha256": "c1b6f3f1dfd75146e51ec42dc964a75c667aaffc69919969bbc7adb955fe11fd"
+    },
+    {
+      "path": "assets/symbol-6.svg",
+      "size": 6007,
+      "sha256": "00ce194f2bd6b45d8b61766ee0e15d21b51a49992b4c0e3165953c8c779a79b1"
+    },
+    {
+      "path": "assets/symbol-7.png",
+      "size": 7672,
+      "sha256": "6883f899f43ac0642f43b8f9cf4118a394c1382ee409f4498544f90ba37b56a5"
+    },
+    {
+      "path": "assets/ups_art.png",
+      "size": 110281,
+      "sha256": "30ece347e4e314b835c7b558faf4c4b82eb7f1dfca8f209ee084ddc51a3dd97d"
+    },
+    {
+      "path": "assets/wood_1_art.png",
+      "size": 65600,
+      "sha256": "3bcc5bdd18c39ad8c8638b24567b060adec52154ff52a4bc8f35cfe28b368a56"
+    },
+    {
+      "path": "assets/wood_2_3_art.png",
+      "size": 158513,
+      "sha256": "23c9c3de17ae0137f8c9036b653f6ea06d92a5aed55c6065640ae080ed1f9d4f"
+    },
+    {
+      "path": "assets/wood_4_5_art.png",
+      "size": 45986,
+      "sha256": "a73b9a922273a9bf788cf4013611b9bc196adab598dfb96d54c50fc7496c6f7b"
+    },
+    {
+      "path": "assets/wood_6_art.png",
+      "size": 82056,
+      "sha256": "b3bc37532b4a6a48d53fdea7b7ab2f1ac6ad712ac8835fda42824b567a7ea3eb"
+    },
+    {
+      "path": "assets/wood_prepare_art.png",
+      "size": 64026,
+      "sha256": "047da5e3737625ada189066eac35143ed0c3186dba2c9a2db242ebeefe715fdf"
+    },
+    {
+      "path": "assets/wood_result.png",
+      "size": 29813,
+      "sha256": "f8b8c7a58351bbffd58e57729023f48342f3881b4df353c5cbe485eee845a791"
+    },
+    {
+      "path": "build_content.py",
+      "size": 23568,
+      "sha256": "c87322014dc7219a74d17d0547f2a30a963df0668d685bbcb77106a72e2445da"
+    },
+    {
+      "path": "collect_assets.py",
+      "size": 2984,
+      "sha256": "3fc0f7430eb511093dca9bfa25641facbb1d68bfa080604910b8db10561aa831"
+    },
+    {
+      "path": "rebuild.py",
+      "size": 6501,
+      "sha256": "542ceaf47880dfa604909d8a83c14bfe7232840066cecf1f226ecfb5da209601"
+    },
+    {
+      "path": "refresh_manifest.py",
+      "size": 2520,
+      "sha256": "9553463251d8469061f844a768bd78f4618ff38ee68cbfdec70bd6ec15650b7a"
+    },
+    {
+      "path": "source/approval.json",
+      "size": 869,
+      "sha256": "da6590ab059c5cc82c1e86aef9c53efb52d55e4827e9f195485364179d3b50ca"
+    },
+    {
+      "path": "source/asset_decisions.json",
+      "size": 30674,
+      "sha256": "1e143af8d7710b58294b01ac4586e99dffa3408168641fe5a4581f95a0f7558b"
+    },
+    {
+      "path": "source/component_map.json",
+      "size": 32875,
+      "sha256": "cff965c8bc8d4f56a5279a0266914a62b95561f6161248c6da081fdbbe23578a"
+    },
+    {
+      "path": "source/differences.md",
+      "size": 2994,
+      "sha256": "4c530a4eedc9944e563474d044850d5da326d77223ebd5de8a96111c65d61e23"
+    },
+    {
+      "path": "source/discovery.md",
+      "size": 1624,
+      "sha256": "3f0504e59c293ee2f48c91ff606788e968f5b93acfc7a153af86ad6b44601a6a"
+    },
+    {
+      "path": "source/en/content.json",
+      "size": 398322,
+      "sha256": "cb2cbdfa0c0479e12cd640c66a1e03e993bd25690cf4ebe5ff8bf03c8335f8a5"
+    },
+    {
+      "path": "source/geometry.css",
+      "size": 714,
+      "sha256": "cc7a13c75c90d814b4f4183fff70b87fe6173b2898a5e25b5d88202895a68eeb"
+    },
+    {
+      "path": "source/reused_components.json",
+      "size": 268988,
+      "sha256": "c80c1a572dbff02dc4b0d889f747ca2c6d75a62e68616cc0215c9703537a9263"
+    },
+    {
+      "path": "source/transcription.json",
+      "size": 52899,
+      "sha256": "f8f1a96d1a13b2c6c39e0724e50e710af7956b902e39cc6ee57b876a81b96a99"
+    },
+    {
+      "path": "validate_source.py",
+      "size": 5576,
+      "sha256": "5b00f51bd7c9bf446fe291c8fed25fbd03ea30edde0b8917d7fe52b9b9438165"
+    }
+  ]
+}

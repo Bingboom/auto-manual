@@ -1,0 +1,1826 @@
+{
+ "schema_version": "auto-manual-source-transcription/v1",
+ "pages": [
+  {
+   "physical_page": 1,
+   "web": false,
+   "role": "cover",
+   "lines": []
+  },
+  {
+   "physical_page": 2,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "pre.region",
+     "text": "US"
+    },
+    {
+     "id": "pre.h",
+     "text": "IMPORTANT"
+    },
+    {
+     "id": "pre.p1",
+     "text": "Congratulations on your new Jackery FridgeGuard. Please read this manual carefully before using the product, particularly the relevant precautions to ensure proper use. Keep this manual in an accessible place for future reference."
+    },
+    {
+     "id": "pre.p2",
+     "text": "In compliance with laws and regulations, the right of final interpretation of this document and all related documents of this product resides with the Company. Although every effort has been made to ensure the accuracy of this manual, Jackery Inc. assumes no responsibility for any errors that may appear."
+    },
+    {
+     "id": "pre.p3",
+     "text": "Please note that no further notifications will be given in case of any update, revision, or termination. For the latest version of the product manuals, visit support.jackery.com."
+    },
+    {
+     "id": "pre.p4",
+     "text": "* The images are for reference purposes only. Please refer to the actual product."
+    }
+   ]
+  },
+  {
+   "physical_page": 3,
+   "web": false,
+   "role": "toc",
+   "lines": []
+  },
+  {
+   "physical_page": 4,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "safety.h",
+     "text": "IMPORTANT SAFETY INFORMATION"
+    },
+    {
+     "id": "safety.banner",
+     "text": "INSTRUCTIONS PERTAINING TO RISK OF FIRE, ELECTRIC SHOCK, OR INJURY TO PERSONS"
+    },
+    {
+     "id": "safety.warn.label",
+     "text": "WARNING"
+    },
+    {
+     "id": "safety.warn.lead",
+     "text": "Always follow these basic precautions when using this product."
+    },
+    {
+     "id": "safety.l1",
+     "text": "Read all the instructions before using the product."
+    },
+    {
+     "id": "safety.l2",
+     "text": "Do not allow children to play on the product. Close supervision of children is necessary when the product is used near children."
+    },
+    {
+     "id": "safety.l3",
+     "text": "Avoid placing hands or fingers inside the product."
+    },
+    {
+     "id": "safety.l4",
+     "text": "Stop using the product immediately if it has been physically damaged or modified. Improper use of the product may cause unpredictable behavior, leading to fire, explosion, or injury."
+    },
+    {
+     "id": "safety.l5",
+     "text": "If any of the following are observed, including but not limited to overheats, emits unusual odors or smoking, leaks, or burns, stop using the product immediately and contact the dealer or our Customer Support."
+    },
+    {
+     "id": "safety.l6",
+     "text": "Never attempt to open, repair, or modify the product. Any tampering, reassembly, or modification of the product can result in electric shock, fire, or battery damage."
+    },
+    {
+     "id": "safety.l7",
+     "text": "Be aware that liquid ejected from the product may cause irritation or burns. Inappropriate or abusive use may lead to battery leakage. Avoid direct contact with leaking liquid. If the liquid contacts your eyes, seek medical help immediately. If it contacts other body parts, flush with running water and consult a medical professional without delay."
+    },
+    {
+     "id": "safety.l8",
+     "text": "Do not expose the product to fire or excessive temperatures. Doing so may result in an explosion if the temperature exceeds 130°C (265°F)."
+    },
+    {
+     "id": "safety.l9",
+     "text": "Any use of unrecommended or non-supplied materials or parts with the product may result in a risk of fire, electric shock, or personal injury."
+    },
+    {
+     "id": "safety.l10",
+     "text": "Do not leave the battery charging unattended for long periods. Always monitor the charging process to ensure safe operation."
+    },
+    {
+     "id": "safety.l11",
+     "text": "To reduce the risk of electric shock, unplug the product from any power source before attempting any technical service or troubleshooting."
+    },
+    {
+     "id": "opi.h",
+     "text": "OPERATING INSTRUCTIONS"
+    },
+    {
+     "id": "opi.save",
+     "text": "SAVE THESE INSTRUCTIONS"
+    },
+    {
+     "id": "opi.l1",
+     "text": "Make sure to review your local battery recycling guidelines and find a certified recycling center or collection point near you for defective battery disposal. Never dispose of batteries in regular household waste, as they may leak hazardous chemicals or cause fires."
+    },
+    {
+     "id": "opi.l2",
+     "text": "Stop using the product immediately if it shows signs of damage. Discontinue use and contact customer support for assistance."
+    },
+    {
+     "id": "opi.l3",
+     "text": "Do not charge the battery in extremely hot or cold environments and strictly adhere to the product's specified operating temperature ranges:"
+    },
+    {
+     "id": "opi.l3a",
+     "text": "Charging temperature: -4°F to 113°F (-20°C to 45°C );"
+    },
+    {
+     "id": "opi.l3b",
+     "text": "Discharging temperature: -4°F to 113°F (-20°C to 45°C )."
+    },
+    {
+     "id": "opi.l4",
+     "text": "To ensure proper air circulation, keep the product vents uncovered. The area where the product is used must have adequate airflow in a cool, dry environment to prevent overheating."
+    },
+    {
+     "id": "opi.l4a",
+     "text": "Charging in damp or poorly ventilated spaces may cause safety hazards."
+    },
+    {
+     "id": "opi.l4b",
+     "text": "Water can cause short circuits or damage to the charger, leading to safety risks."
+    },
+    {
+     "id": "opi.l5",
+     "text": "Unplug the power cord from a power outlet during a storm."
+    },
+    {
+     "id": "opi.l6",
+     "text": "Immediately turn off the product by pressing the power button if it has fallen, been dropped, or exposed to vibrations."
+    },
+    {
+     "id": "opi.l7",
+     "text": "Ensure the device(s) are powered off before connecting it to the product."
+    },
+    {
+     "id": "opi.l8",
+     "text": "Do not charge the product using a damaged or broken charging cord or plug."
+    },
+    {
+     "id": "opi.l9",
+     "text": "Do not use the product to charge any device with a damaged or broken cable or plug."
+    },
+    {
+     "id": "opi.l10",
+     "text": "Always unplug the charging cord by pulling the plug, not the cord, to reduce the risk of damage."
+    },
+    {
+     "id": "opi.l11",
+     "text": "Ensure the product is properly secured when transporting it in a moving vehicle."
+    },
+    {
+     "id": "opi.l12",
+     "text": "DO NOT place the unit upside down or on its side during use or storage."
+    },
+    {
+     "id": "opi.l13",
+     "text": "DO NOT place the product on the floor or at a height less than 18 inches (457 mm) above the floor during operation in a workshop or repair facility."
+    },
+    {
+     "id": "opi.l14",
+     "text": "DO NOT use the product's accessories with other devices or equipment."
+    },
+    {
+     "id": "opi.l15",
+     "text": "Solar charge time depends on weather conditions. Place your solar panel where it will get as much direct sunlight as possible."
+    },
+    {
+     "id": "opi.l16",
+     "text": "The starting power of a refrigerator compressor typically ranges from three to seven times its rated power. This product is rated with a peak power capacity of 1600W, lasting approximately one second. If the starting power of the connected appliance remains below 1600W, this product can theoretically support its startup requirements. In practice, however, factors such as ambient temperature, equipment age, and brand-specific control strategies may trigger overload protection due to transient current fluctuations—even when power specifications appear compatible. Final compatibility must be verified through testing under actual operating conditions. For applications involving the storage of vaccines or other high-value items, it is recommended to monitor the equipment throughout its initial operation to ensure a stable power supply. The company shall not assume liability for power interruptions resulting from exceeding the product's load or startup capacity, nor for any indirect losses arising therefrom."
+    },
+    {
+     "id": "opi.ground.h",
+     "text": "GROUNDING INSTRUCTION"
+    },
+    {
+     "id": "opi.ground",
+     "text": "This product must be grounded. If it should malfunction or breakdown, grounding provides a path of least resistance for electric current to reduce the risk of electric shock. This product is equipped with a cord having an equipment grounding conductor and a grounding plug. The plug must be plugged into an outlet that is properly installed and grounded in accordance with all local codes ordinances."
+    },
+    {
+     "id": "opi.gwarn.h",
+     "text": "WARNING"
+    },
+    {
+     "id": "opi.gwarn",
+     "text": "Improper connection of the equipment grounding conductor is able to result in a risk of electric shock. Check with a qualified electrician if you are in doubt as to whether the product is properly grounded. Do not modify the plug provided with the product – if it will not fit the outlet, have a proper outlet installed by a qualified electrician."
+    }
+   ]
+  },
+  {
+   "physical_page": 5,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "danger.label",
+     "text": "DANGER"
+    },
+    {
+     "id": "danger.p1",
+     "text": "This device is intended for indoor use only (Please place this device in a similar indoor environment when using it outdoors， e.g. Home RVs, tents, cabins, etc.)."
+    },
+    {
+     "id": "danger.p2",
+     "text": "※ This device is not waterproof or dustproof. Keep away from rain and humid environments during use."
+    },
+    {
+     "id": "maint.h",
+     "text": "USER MAINTENANCE INSTRUCTIONS"
+    },
+    {
+     "id": "maint.p",
+     "text": "During the lifecycle of energy storage products, a certain degree of capacity and energy degradation is expected. As the number of charge and discharge cycles increases and storage time extends, this degradation will gradually intensify, which is a normal phenomenon consistent with the natural aging of battery cells."
+    },
+    {
+     "id": "sym.h",
+     "text": "MEANING OF SYMBOLS"
+    },
+    {
+     "id": "sym.th1",
+     "text": "Symbol"
+    },
+    {
+     "id": "sym.th2",
+     "text": "Meaning"
+    },
+    {
+     "id": "sym.s1",
+     "text": "WARNING"
+    },
+    {
+     "id": "sym.s1.m",
+     "text": "Hazardous practices that may result in severe injury, death, and/or property damage."
+    },
+    {
+     "id": "sym.s2",
+     "text": "CAUTION"
+    },
+    {
+     "id": "sym.s2.m",
+     "text": "Hazardous practices that may result in personal injury and/or property damage."
+    },
+    {
+     "id": "sym.s3",
+     "text": "NOTE"
+    },
+    {
+     "id": "sym.s3.m",
+     "text": "Hazardous practices that may result in equipment damage, data loss, performance deterioration, or unanticipated results."
+    },
+    {
+     "id": "sym.s4",
+     "text": "TIP"
+    },
+    {
+     "id": "sym.s4.m",
+     "text": "Supplements the important information or operation tips in the text."
+    },
+    {
+     "id": "sym.i1",
+     "text": "Warning and Caution Symbols. Must read to alert individuals to potential hazards or risks."
+    },
+    {
+     "id": "sym.i2",
+     "text": "Read the user manual before operation."
+    },
+    {
+     "id": "sym.i3",
+     "text": "Do not dismantle the product."
+    },
+    {
+     "id": "sym.i4",
+     "text": "Keep the product away from fire."
+    },
+    {
+     "id": "sym.i5",
+     "text": "Keep away from children."
+    },
+    {
+     "id": "sym.i6",
+     "text": "This symbol indicates that a lithium-ion (Liion) battery is inside the product and should be disposed of or recycled properly."
+    },
+    {
+     "id": "sym.i7",
+     "text": "This symbol indicates that the product shall not be disposed of as household waste, and should be delivered to a designated collection facility for recycling. Proper disposal and recycling can help protect the environment. For more information about the disposal and recycling of this product, contact your local community, disposal service, or dealer."
+    },
+    {
+     "id": "fig.sym.li",
+     "text": "Li-ion",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "fcc.o1",
+     "text": "This device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions:"
+    },
+    {
+     "id": "fcc.o2",
+     "text": "(1) This device may not cause harmful interference, and"
+    },
+    {
+     "id": "fcc.o3",
+     "text": "(2) This device must accept any interference received, including interference that may cause undesired operation."
+    },
+    {
+     "id": "fcc.note",
+     "text": "NOTE: This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to part 15 of the FCC Rules.",
+     "strong": [
+      "NOTE:"
+     ]
+    },
+    {
+     "id": "fcc.p2",
+     "text": "These limits are designed to provide reasonable protection against harmful interference in a residential installation. This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to communications. However, there is no guarantee that radio interference will not occur in a particular installation."
+    },
+    {
+     "id": "fcc.p3",
+     "text": "If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:"
+    },
+    {
+     "id": "fcc.m1",
+     "text": "Reorient or relocate the receiving antenna."
+    },
+    {
+     "id": "fcc.m2",
+     "text": "Increase the separation between the equipment and receiver."
+    },
+    {
+     "id": "fcc.m3",
+     "text": "Connect the equipment into an outlet on a circuit different from that to which the receiver is connected."
+    },
+    {
+     "id": "fcc.m4",
+     "text": "Consult the dealer or an experienced radio/TV technician for help."
+    },
+    {
+     "id": "fcc.mod",
+     "text": "MODIFICATION: Any changes or modifications not expressly approved by the grantee of this device could void the user’s authority to operate the device.",
+     "strong": [
+      "MODIFICATION:"
+     ]
+    }
+   ]
+  },
+  {
+   "physical_page": 6,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "box.h",
+     "text": "WHAT'S IN THE BOX"
+    },
+    {
+     "id": "box.c1",
+     "text": "Jackery FridgeGuard"
+    },
+    {
+     "id": "box.c2",
+     "text": "AC Charging Cable"
+    },
+    {
+     "id": "box.c3",
+     "text": "Documents"
+    },
+    {
+     "id": "box.c4",
+     "text": "Vertical Stand"
+    },
+    {
+     "id": "box.tip.label",
+     "text": "TIP"
+    },
+    {
+     "id": "box.tip",
+     "text": "The car charging cable is not included but is available for purchase separately on our website. For assistance, please contact Jackery Customer Support."
+    },
+    {
+     "id": "ov.h",
+     "text": "PRODUCT OVERVIEW"
+    },
+    {
+     "id": "fig.ov.1",
+     "text": "DC Expansion Port",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "fig.ov.2",
+     "text": "Input: 36.8V-56V⎓24A Max, 500W Max",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "fig.ov.3",
+     "text": "Output: 36.8V-56V⎓24A Max",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "fig.ov.4",
+     "text": "Heat Vent",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "fig.ov.5",
+     "text": "Main Power Button",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "fig.ov.6",
+     "text": "LCD Screen",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "fig.ov.7",
+     "text": "Heat Vent",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "fig.ov.8",
+     "text": "AC Input",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "fig.ov.9",
+     "text": "100V-120V~ 60Hz, 15A Max, 800W±50W Max",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "fig.ov.10",
+     "text": "AC Output",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "fig.ov.11",
+     "text": "120V~60Hz, 6.67A, 800W Rated",
+     "kind": "artwork-label"
+    }
+   ]
+  },
+  {
+   "physical_page": 7,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "lcd.h",
+     "text": "LCD SCREEN"
+    },
+    {
+     "id": "fig.lcd.map",
+     "text": "① – ⑫ (callout numbers); Input 8:88H; UPS; Output 8:88H; 100 %; F8; TOU; AC; DC; Input 8888w; Output 8888w",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "lcd.n1",
+     "text": "Remaining Battery Percentage"
+    },
+    {
+     "id": "lcd.d1",
+     "text": "Displays the remaining battery percentage."
+    },
+    {
+     "id": "lcd.n2a",
+     "text": "Input Power"
+    },
+    {
+     "id": "lcd.n2b",
+     "text": "Remaining Charge Time"
+    },
+    {
+     "id": "lcd.d2",
+     "text": "Displays the input power and remaining charging time alternately."
+    },
+    {
+     "id": "lcd.n3",
+     "text": "UPS"
+    },
+    {
+     "id": "lcd.d3",
+     "text": "On: The product is in bypass mode, and the switchover time from grid power to the internal battery is 10 ms.\nOff: The product is not in bypass mode.",
+     "strong": [
+      "On:",
+      "Off:"
+     ]
+    },
+    {
+     "id": "lcd.n4a",
+     "text": "Wi-Fi"
+    },
+    {
+     "id": "lcd.d4a",
+     "text": "On: Wi-Fi connected.\nBlink: Ready to connect to Wi-Fi.\nOff: Wi-Fi disconnected.",
+     "strong": [
+      "On:",
+      "Blink:",
+      "Off:"
+     ]
+    },
+    {
+     "id": "lcd.n4b",
+     "text": "Bluetooth"
+    },
+    {
+     "id": "lcd.d4b",
+     "text": "On: Bluetooth connected.\nBlink: Ready to connect to Bluetooth.\nOff: Bluetooth disconnected.",
+     "strong": [
+      "On:",
+      "Blink:",
+      "Off:"
+     ]
+    },
+    {
+     "id": "fig.lcd.icons",
+     "text": "100%; Input 8888w; Input 8:88H; UPS; Output 8888w; Output 8:88H; F8; TOU; AC; DC",
+     "kind": "artwork-label"
+    }
+   ]
+  },
+  {
+   "physical_page": 8,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "lcd.n5a",
+     "text": "Output Power"
+    },
+    {
+     "id": "lcd.n5b",
+     "text": "Remaining Discharge Time"
+    },
+    {
+     "id": "lcd.d5",
+     "text": "Displays the output power and remaining discharging time alternately."
+    },
+    {
+     "id": "lcd.n6",
+     "text": "Fault Code"
+    },
+    {
+     "id": "lcd.d6",
+     "text": "A product error has occurred. Please refer to the Troubleshooting section for details."
+    },
+    {
+     "id": "lcd.n7",
+     "text": "Charging Indicator"
+    },
+    {
+     "id": "lcd.d7",
+     "text": "On: The Jackery FridgeGuard is in the charging state.\nOff: The Jackery FridgeGuard is not in the charging state.",
+     "strong": [
+      "On:",
+      "Off:"
+     ]
+    },
+    {
+     "id": "lcd.n8",
+     "text": "TOU"
+    },
+    {
+     "id": "lcd.d8",
+     "text": "On: TOU (time-of-use) mode is enabled (default backup SOC: 60%). During peak periods, when the stored energy exceeds the backup SOC, the product prioritizes battery discharge to reduce peak electricity costs. During off-peak periods, the system charges the battery from the grid to achieve peak-shaving and valley-filling.\nOff: TOU mode is disabled. The device does not follow the TOU strategy and operates according to the default power supply and charging logic.\nEnable/disable this mode in the Jackery App. The setting is retained when the device is powered off.",
+     "strong": [
+      "On:",
+      "Off:"
+     ]
+    },
+    {
+     "id": "lcd.n9",
+     "text": "AC Output Delay"
+    },
+    {
+     "id": "lcd.d9",
+     "text": "On: AC Output Delay mode is enabled. Connected to the AC wall outlet, the device discharges in Bypass Mode.\nWithout AC input, the device pauses discharge and initiates an LCD countdown. Discharge will resume after the countdown ends, unless it is stopped manually beforehand.\nOff: AC Output Delay mode is disabled.\nSet the AC Output Delay period in the Jackery App.",
+     "strong": [
+      "On:",
+      "Off:"
+     ]
+    },
+    {
+     "id": "lcd.n10",
+     "text": "Battery Pack Indicator"
+    },
+    {
+     "id": "lcd.d10",
+     "text": "On: The battery pack is connected.\nOff: The battery pack is disconnected.",
+     "strong": [
+      "On:",
+      "Off:"
+     ]
+    },
+    {
+     "id": "lcd.n11",
+     "text": "DC Input"
+    },
+    {
+     "id": "lcd.d11",
+     "text": "On: The Jackery DC Input Module is connected.\nOff: The Jackery DC Input Module is disconnected.",
+     "strong": [
+      "On:",
+      "Off:"
+     ]
+    },
+    {
+     "id": "lcd.n12",
+     "text": "Battery Power Indicator"
+    },
+    {
+     "id": "lcd.d12",
+     "text": "The orange circle indicates the remaining battery level."
+    }
+   ]
+  },
+  {
+   "physical_page": 9,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "ops.h",
+     "text": "OPERATIONS"
+    },
+    {
+     "id": "ops.power.h",
+     "text": "POWER ON/OFF"
+    },
+    {
+     "id": "ops.on",
+     "text": "On"
+    },
+    {
+     "id": "ops.on.d",
+     "text": "Press once"
+    },
+    {
+     "id": "ops.off",
+     "text": "Off"
+    },
+    {
+     "id": "ops.off.d",
+     "text": "Press and hold for 3s"
+    },
+    {
+     "id": "ops.3s",
+     "text": "3s"
+    },
+    {
+     "id": "ops.standby",
+     "text": "Default standby time: 12 hours",
+     "strong": [
+      "Default standby time:"
+     ]
+    },
+    {
+     "id": "ops.standby.d",
+     "text": "If the Main power button is turned off and there is no charging input or output, the product will automatically shut down after 12 hours."
+    },
+    {
+     "id": "ops.standby.n",
+     "text": "* The standby time can be set in the Jackery App. Disable this mode when powering low-power loads (<20W), as it may automatically shut down the output."
+    },
+    {
+     "id": "ops.lcd.h",
+     "text": "LCD SCREEN ON/OFF"
+    },
+    {
+     "id": "lm.s1",
+     "text": "Shortly On"
+    },
+    {
+     "id": "lm.s1.a1",
+     "text": "Turn on"
+    },
+    {
+     "id": "lm.s1.d1",
+     "text": "Press the Main Power Button or when the product is charging."
+    },
+    {
+     "id": "lm.s1.a2",
+     "text": "Turn off"
+    },
+    {
+     "id": "lm.s1.d2",
+     "text": "Press the Main Power Button."
+    },
+    {
+     "id": "lm.s1.a3",
+     "text": "Auto-off"
+    },
+    {
+     "id": "lm.s1.d3",
+     "text": "The LCD turns off automatically and enters sleep mode after 2 minutes of inactivity."
+    },
+    {
+     "id": "lm.s2",
+     "text": "Steady On (in charging or discharging state)"
+    },
+    {
+     "id": "lm.s2.a1",
+     "text": "Turn on"
+    },
+    {
+     "id": "lm.s2.d1",
+     "text": "Double-press the Main Power Button when the product is powered on."
+    },
+    {
+     "id": "lm.s2.a2",
+     "text": "Turn off"
+    },
+    {
+     "id": "lm.s2.d2",
+     "text": "Press the Main Power Button."
+    },
+    {
+     "id": "lm.s2.a3",
+     "text": "Auto-off"
+    },
+    {
+     "id": "lm.s2.d3",
+     "text": "The LCD turns off automatically after 2 hours of inactivity."
+    }
+   ]
+  },
+  {
+   "physical_page": 10,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "ups.h",
+     "text": "UNINTERRUPTIBLE POWER SUPPLY (UPS)"
+    },
+    {
+     "id": "ups.intro",
+     "text": "Connect the product to a wall outlet with the AC charging cable, then press the Main Power Button to power your appliances."
+    },
+    {
+     "id": "ups.step1",
+     "text": "Step 1"
+    },
+    {
+     "id": "ups.step2",
+     "text": "Step 2"
+    },
+    {
+     "id": "ups.step3",
+     "text": "Step 3"
+    },
+    {
+     "id": "ups.p1",
+     "text": "An Uninterruptible Power Supply (UPS) is a type of continual power system that provides automated backup electric power to a load when the mains grid power fails."
+    },
+    {
+     "id": "ups.p2",
+     "text": "In the event of a sudden loss of grid power, the Jackery FridgeGuard will automatically switch to stored power within 10 ms to keep your appliances running."
+    },
+    {
+     "id": "ups.p3",
+     "text": "In UPS mode, the unit's peak output reaches 800W before power outages. As simultaneous charging/discharging is enabled in Bypass Mode, the actual output power is lower than the rated output power in this mode but returns to rated output power during outages."
+    },
+    {
+     "id": "ups.caution.label",
+     "text": "CAUTION"
+    },
+    {
+     "id": "ups.c1",
+     "text": "This product does not support 0 ms switching. Do not connect it to equipment that requires an uninterrupted power supply, such as data servers or workstations."
+    },
+    {
+     "id": "ups.c2",
+     "text": "Before use, please test compatibility with your device multiple times."
+    },
+    {
+     "id": "ups.c3",
+     "text": "It is recommended to connect one device at a time. Do not use multiple devices simultaneously, as this may trigger overload protection."
+    },
+    {
+     "id": "ups.c4",
+     "text": "The UPS function works only when a single unit is connected directly to a wall outlet.Do not connect multiple portable power stations in series (cascade connection). In a cascaded setup, the UPS function will not operate: the unit may fail to switch over"
+    },
+    {
+     "id": "ups.warning.label",
+     "text": "WARNING"
+    },
+    {
+     "id": "ups.w1",
+     "text": "Do not use this product for applications such as data servers or medical devices, where a malfunction could endanger life or cause significant property damage."
+    },
+    {
+     "id": "ups.w2",
+     "text": "For the following equipment, a loss of power supply during use could cause serious harm to personal safety or property:"
+    },
+    {
+     "id": "ups.w2.i1",
+     "text": "Medical devices and other equipment closely related to life safety."
+    },
+    {
+     "id": "ups.w2.i2",
+     "text": "Critical equipment such as social infrastructure and public services."
+    },
+    {
+     "id": "ups.w2.i3",
+     "text": "Business-critical enterprise equipment, etc."
+    },
+    {
+     "id": "ups.w3",
+     "text": "Individuals who wear a cardiac pacemaker (pacemaker implant recipients) must not use this product."
+    }
+   ]
+  },
+  {
+   "physical_page": 11,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "inst.h",
+     "text": "INSTALLATION"
+    },
+    {
+     "id": "inst.caution.label",
+     "text": "CAUTION"
+    },
+    {
+     "id": "inst.c1",
+     "text": "Do not install the product on the non bearing structure, including gypsum board, thermal insulating wall, hollow brick, or the product may fall."
+    },
+    {
+     "id": "inst.c2",
+     "text": "Avoid the electrical wires, water pipes, gas pipes and other facilities inside the walls."
+    },
+    {
+     "id": "stand.h",
+     "text": "VERTICAL STAND"
+    },
+    {
+     "id": "stand.p",
+     "text": "Jackery FridgeGuard installed with the vertical stand can be positioned on the ground. Please follow the installation steps below:"
+    },
+    {
+     "id": "stand.prep",
+     "text": "Preparation before installation:"
+    },
+    {
+     "id": "stand.1",
+     "text": "1. Remove two screws from the bottom of the product."
+    },
+    {
+     "id": "stand.2",
+     "text": "2. Align the mounting holes on the bottom of the product with the holes on the vertical stand."
+    }
+   ]
+  },
+  {
+   "physical_page": 12,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "stand.3",
+     "text": "3. Tighten the screws."
+    },
+    {
+     "id": "wall.h",
+     "text": "JACKERY WALL-MOUNTED BRACKET (SOLD SEPARATELY)"
+    },
+    {
+     "id": "wall.p",
+     "text": "Jackery FridgeGuard installed with the mounting bracket can be positioned on the wall. Please follow the installation steps below:"
+    },
+    {
+     "id": "fig.wall.stud",
+     "text": "wood stud",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "wood.h",
+     "text": "ON WOODEN WALLS"
+    },
+    {
+     "id": "wood.prep",
+     "text": "Preparation before installation:"
+    },
+    {
+     "id": "wood.sold",
+     "text": "SOLD SEPARATELY"
+    },
+    {
+     "id": "wood.1",
+     "text": "1. Remove two screws from the bottom of the product."
+    }
+   ]
+  },
+  {
+   "physical_page": 13,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "wood.2",
+     "text": "2. Securely attach the upper and lower mounting brackets to the back of the product."
+    },
+    {
+     "id": "wood.3",
+     "text": "3. Use a stud finder to identify wood studs behind the wall."
+    },
+    {
+     "id": "wood.3.stud",
+     "text": "wood stud"
+    },
+    {
+     "id": "wood.4",
+     "text": "4. Mark the mounting point on the wall."
+    },
+    {
+     "id": "wood.4.stud",
+     "text": "wood stud"
+    },
+    {
+     "id": "wood.5",
+     "text": "5. Drive the wood screw into the wall at the mounting point, leaving a 2-4mm gap between the screw and the wall."
+    },
+    {
+     "id": "wood.5.stud",
+     "text": "wood stud"
+    },
+    {
+     "id": "wood.5.gap",
+     "text": "2~4mm"
+    },
+    {
+     "id": "wood.6",
+     "text": "6. Hang the product onto the screw vertically. Drive a self tapping screw through the mounting hole in the bottom bracket into the wall and tighten it. Then, fully tighten the wood screw."
+    }
+   ]
+  },
+  {
+   "physical_page": 14,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "conc.h",
+     "text": "ON CONCRETE WALLS"
+    },
+    {
+     "id": "conc.prep",
+     "text": "Preparation before installation:"
+    },
+    {
+     "id": "conc.sold",
+     "text": "SOLD SEPARATELY"
+    },
+    {
+     "id": "conc.1",
+     "text": "1. Remove two screws from the bottom of the product."
+    },
+    {
+     "id": "conc.2",
+     "text": "2. Securely attach the upper and lower mounting brackets to the back of the product."
+    }
+   ]
+  },
+  {
+   "physical_page": 15,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "conc.3",
+     "text": "3. Mark the mounting point on the wall."
+    },
+    {
+     "id": "conc.4",
+     "text": "4. Drill a hole at the mounting point using an 8mm masonry impact drill to a depth of approximately 70mm. Insert an expansion bolt and loosen its nut by 2-4mm."
+    },
+    {
+     "id": "conc.4.depth",
+     "text": "70mm"
+    },
+    {
+     "id": "conc.4.dia",
+     "text": "8mm"
+    },
+    {
+     "id": "conc.4.gap",
+     "text": "2~4mm"
+    },
+    {
+     "id": "conc.5",
+     "text": "5. Hang the product onto the expansion bolt vertically and mark the mounting point on the wall."
+    },
+    {
+     "id": "conc.6",
+     "text": "6. Remove the product. Drill a hole at the mounting point and insert an expansion bolt without the nut and washer into the hole."
+    },
+    {
+     "id": "conc.6.depth",
+     "text": "70mm"
+    },
+    {
+     "id": "conc.6.dia",
+     "text": "8mm"
+    }
+   ]
+  },
+  {
+   "physical_page": 16,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "conc.7",
+     "text": "7. Hang the product onto the upper expansion bolt."
+    },
+    {
+     "id": "conc.8",
+     "text": "8. Lift the product to align the pre-installed bolt and lower it into place. Tighten the nut."
+    },
+    {
+     "id": "conn.h",
+     "text": "CONNECTIONS"
+    },
+    {
+     "id": "conn.bp.h",
+     "text": "CONNECT TO BATTERY PACK (SOLD SEPARATELY)"
+    },
+    {
+     "id": "conn.p",
+     "text": "This product can support the battery pack to meet the need for large power capacity. For details on how to use it, please refer to the Jackery Battery Pack User Manual."
+    },
+    {
+     "id": "conn.caution.label",
+     "text": "CAUTION"
+    },
+    {
+     "id": "conn.c1",
+     "text": "Ensure all products are powered off before connecting the Jackery Battery Pack to the Jackery FridgeGuard."
+    }
+   ]
+  },
+  {
+   "physical_page": 17,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "mnt.h",
+     "text": "MAINTENANCE"
+    },
+    {
+     "id": "mnt.p",
+     "text": "Clean the filter regularly： Remove the silicone cover. Use an M3 cross-head screwdriver to loosen and remove the screw, then take out the plastic piece and the filter for cleaning.",
+     "strong": [
+      "Clean the filter regularly"
+     ]
+    },
+    {
+     "id": "fig.mnt.filter",
+     "text": "filter",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "mnt.tip.label",
+     "text": "TIP"
+    },
+    {
+     "id": "mnt.t1",
+     "text": "A thorough cleaning is recommended every 3–6 months. If pets are present in the household or the environment is prone to dust, increase the frequency of checks accordingly."
+    },
+    {
+     "id": "mnt.t2",
+     "text": "After cleaning, ensure the filter is completely dry before reinstalling it."
+    },
+    {
+     "id": "chg.h",
+     "text": "CHARGING"
+    },
+    {
+     "id": "chg.p1",
+     "text": "Green energy first: We advocate using the green energy first. This product supports two modes of charging at the same time: solar charging and AC wall charging.",
+     "strong": [
+      "Green energy first:"
+     ]
+    },
+    {
+     "id": "chg.p2",
+     "text": "When AC wall charging and solar charging are turned on at the same time, the product will give priority to solar charging and both methods will be used to charge the battery at the maximum permissible power."
+    },
+    {
+     "id": "chg.first",
+     "text": "Fully charge the product before its first use."
+    },
+    {
+     "id": "chg.note.label",
+     "text": "Note"
+    },
+    {
+     "id": "chg.n1",
+     "text": "The recommended charging temperature for the product ranges from -4°F to 113°F (-20°C to 45°C), and the discharging temperature ranges from -4°F to 113°F (-20°C to 45°C). Operating the product outside this temperature range may restrict its charging and discharging capabilities, prevent it from charging or discharging."
+    },
+    {
+     "id": "chg.n2",
+     "text": "The charging power and battery capacity of the product may vary due to temperature fluctuations."
+    }
+   ]
+  },
+  {
+   "physical_page": 18,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "chg.caution.label",
+     "text": "CAUTION"
+    },
+    {
+     "id": "chg.c1",
+     "text": "Make sure the AC charging cable is fully and securely plugged into the AC input port. An incomplete connection may cause unstable current, overheating, poor contact, or device malfunction"
+    },
+    {
+     "id": "solar.h",
+     "text": "CHARGING VIA SOLAR PANELS"
+    },
+    {
+     "id": "solar.p",
+     "text": "Connected to the Jackery DC Input Module, Jackery FridgeGuard is compatible with the Jackery solar panels. For details on how to use it, please refer to the Jackery DC Input Module User Manual."
+    },
+    {
+     "id": "fig.solar.dc",
+     "text": "DC8020",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "solar.panel",
+     "text": "SolarSaga 500 X"
+    },
+    {
+     "id": "solar.sold",
+     "text": "※ The solar panels and Jackery DC Input Module are sold separately."
+    },
+    {
+     "id": "solar.voc",
+     "text": "It is recommended to use the Jackery solar panel to charge the Jackery FridgeGuard. Ensure that the open-circuit voltage (V_oc) of the solar panel falls within the Jackery FridgeGuard's DC input voltage range (36.8V-56V). Jackery is not responsible for any losses caused by using solar panels from other brands."
+    },
+    {
+     "id": "car.h",
+     "text": "CHARGING WITH A CAR CHARGER"
+    },
+    {
+     "id": "car.p",
+     "text": "Connected to the Jackery DC Input Module, Jackery FridgeGuard can be charged by a 12V car charger. Ensure that the car charger and the 12V car power outlet provide a good connection. For details on how to use it, please refer to the Jackery DC Input Module User Manual."
+    },
+    {
+     "id": "car.vehicle",
+     "text": "Vehicle"
+    },
+    {
+     "id": "fig.car.dc",
+     "text": "DC8020",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "car.sold",
+     "text": "※ The car charging cable and Jackery DC Input Module are sold separately."
+    }
+   ]
+  },
+  {
+   "physical_page": 19,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "ts.h",
+     "text": "TROUBLESHOOTING"
+    },
+    {
+     "id": "ts.p",
+     "text": "If any of the following fault codes appear, follow the listed corrective actions to resolve the issue. If the fault persists, please contact Jackery Customer Support."
+    },
+    {
+     "id": "ts.th1",
+     "text": "Error Code"
+    },
+    {
+     "id": "ts.th2",
+     "text": "Corrective Measures"
+    },
+    {
+     "id": "ts.c1",
+     "text": "F0/F1/F2/F3"
+    },
+    {
+     "id": "ts.r1",
+     "text": "Restart the product."
+    },
+    {
+     "id": "ts.c2",
+     "text": "F4"
+    },
+    {
+     "id": "ts.r2",
+     "text": "Connect the product to loads to discharge its battery until the fault disappears."
+    },
+    {
+     "id": "ts.c3",
+     "text": "F5"
+    },
+    {
+     "id": "ts.r3",
+     "text": "Charge the product via solar panels or AC wall outlet until the fault disappears."
+    },
+    {
+     "id": "ts.c4",
+     "text": "F6"
+    },
+    {
+     "id": "ts.r4.1",
+     "text": "1. Wait for the grid to normalize before charging the product via AC wall outlet."
+    },
+    {
+     "id": "ts.r4.2",
+     "text": "2. Check whether the heat vents are blocked; ensure 0.2 inches (5 cm) clearance on both side of the product."
+    },
+    {
+     "id": "ts.r4.3",
+     "text": "3. Place the product in a shaded, well-ventilated area where the ambient temperature is below 113°F (45°C)."
+    },
+    {
+     "id": "ts.r4.4",
+     "text": "4. Disconnect all loads from the product, keep it idle and wait until the fault disappears."
+    },
+    {
+     "id": "ts.r4.5",
+     "text": "5. Restart the product."
+    },
+    {
+     "id": "ts.c5",
+     "text": "F7"
+    },
+    {
+     "id": "ts.r5.1",
+     "text": "1. Remove all DC inputs from the product."
+    },
+    {
+     "id": "ts.r5.2",
+     "text": "2. If you charge the product via a solar panel, check the open-circuit voltage (V_oc) of the connected solar panel. The product allows a maximum DC input voltage of 56V."
+    },
+    {
+     "id": "ts.r5.3",
+     "text": "3. Restart the product and keep it idle. Wait until the fault disappears."
+    },
+    {
+     "id": "ts.c6",
+     "text": "F8"
+    },
+    {
+     "id": "ts.r6",
+     "text": "Contact Jackery Customer Support."
+    },
+    {
+     "id": "ts.c7",
+     "text": "FC"
+    },
+    {
+     "id": "ts.r7.1",
+     "text": "1. Restart the battery pack and the power station, respectively."
+    },
+    {
+     "id": "ts.r7.2",
+     "text": "2. Disconnect the battery pack from the power station and connect them again."
+    },
+    {
+     "id": "ts.c8",
+     "text": "FF"
+    },
+    {
+     "id": "ts.r8.h",
+     "text": "In high temperature condition:",
+     "strong": [
+      "In high temperature condition:"
+     ]
+    },
+    {
+     "id": "ts.r8.1",
+     "text": "1. Disconnect all charging and discharging cables to the product (including wall charger, solar panels, car charger, and load devices)."
+    },
+    {
+     "id": "ts.r8.2",
+     "text": "2. Place the product in a shaded, well-ventilated area where the ambient temperature is below 113°F (45°C)."
+    },
+    {
+     "id": "ts.r8.3",
+     "text": "3. Check whether the heat vents are blocked; ensure 0.2 inches (5 cm) clearance on both side of the product."
+    },
+    {
+     "id": "ts.r8.4",
+     "text": "4. Keep the product idle and wait until the fault disappears."
+    },
+    {
+     "id": "ts.r8.5",
+     "text": "5. If the fault persists after repeated attempts, please contact the distributor or Jackery Customer Support."
+    },
+    {
+     "id": "ts.r9.h",
+     "text": "In low temperature condition:",
+     "strong": [
+      "In low temperature condition:"
+     ]
+    },
+    {
+     "id": "ts.r9.1",
+     "text": "1. Move the product to a warmer environment above 32°F (0°C)."
+    },
+    {
+     "id": "ts.r9.2",
+     "text": "2. Do not use or charge the product outdoors in extremely cold conditions. If necessary, preheat it indoors."
+    },
+    {
+     "id": "ts.r9.3",
+     "text": "3. If the device is moved indoors from a cold environment, let it sit for a while before use."
+    },
+    {
+     "id": "ts.r9.4",
+     "text": "4. When the Low Temperature indicator appears, keep the product idle and wait for the system to recover automatically."
+    },
+    {
+     "id": "ts.r9.5",
+     "text": "5. If the fault persists after repeated attempts, please contact the distributor or Jackery Customer Support."
+    }
+   ]
+  },
+  {
+   "physical_page": 20,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "spec.h",
+     "text": "SPECIFICATIONS"
+    },
+    {
+     "id": "spec.g.h",
+     "text": "GENERAL INFO"
+    },
+    {
+     "id": "spec.g1.l",
+     "text": "Product Name"
+    },
+    {
+     "id": "spec.g1.v",
+     "text": "Jackery FridgeGuard"
+    },
+    {
+     "id": "spec.g2.l",
+     "text": "Model No."
+    },
+    {
+     "id": "spec.g2.v",
+     "text": "JE-1000E-SIL"
+    },
+    {
+     "id": "spec.g3.l",
+     "text": "Capacity"
+    },
+    {
+     "id": "spec.g3.v",
+     "text": "20Ah/51.2V DC (1024Wh)"
+    },
+    {
+     "id": "spec.g4.l",
+     "text": "Cell Chemistry"
+    },
+    {
+     "id": "spec.g4.v",
+     "text": "LiFePO₄"
+    },
+    {
+     "id": "spec.g5.l",
+     "text": "Weight"
+    },
+    {
+     "id": "spec.g5.v",
+     "text": "About 23.2 lbs/10.5 kg"
+    },
+    {
+     "id": "spec.g6.l",
+     "text": "Dimensions"
+    },
+    {
+     "id": "spec.g6.v",
+     "text": "23.6 × 12.8 × 2.6 in / 60 × 32.5 × 6.7 cm"
+    },
+    {
+     "id": "spec.g7.l",
+     "text": "Cycle Life"
+    },
+    {
+     "id": "spec.g7.v",
+     "text": "6000 cycles to 70%+ capacity"
+    },
+    {
+     "id": "spec.i.h",
+     "text": "INPUT PORTS"
+    },
+    {
+     "id": "spec.i1.l",
+     "text": "AC Input"
+    },
+    {
+     "id": "spec.i1.v",
+     "text": "100V-120V~ 60Hz, 15A Max, 800W±50W Max"
+    },
+    {
+     "id": "spec.i2.l",
+     "text": "DC Input"
+    },
+    {
+     "id": "spec.i2.v",
+     "text": "36.8V-56V⎓24A Max, 500W Max"
+    },
+    {
+     "id": "spec.o.h",
+     "text": "OUTPUT PORTS"
+    },
+    {
+     "id": "spec.o1.l",
+     "text": "AC Output"
+    },
+    {
+     "id": "spec.o1.v",
+     "text": "120V~60Hz, 6.67A, 800W Rated, 1600W Surge peak\n(-4°F to 113°F / -20°C to 45°C)"
+    },
+    {
+     "id": "spec.o2.l",
+     "text": "AC Output in Bypass Mode^1"
+    },
+    {
+     "id": "spec.o2.v",
+     "text": "100V-120V~60Hz, 800W Max"
+    },
+    {
+     "id": "spec.o3.l",
+     "text": "DC Expansion Port"
+    },
+    {
+     "id": "spec.o3.v",
+     "text": "36.8V-56V⎓24A Max"
+    },
+    {
+     "id": "spec.o4.l",
+     "text": "Maximum Short Circuit Current and Duration"
+    },
+    {
+     "id": "spec.o4.v",
+     "text": "1600A/1.25ms"
+    },
+    {
+     "id": "spec.e.h",
+     "text": "ENVIRONMENTAL OPERATING TEMPERATURE"
+    },
+    {
+     "id": "spec.e1.l",
+     "text": "Charge Temperature"
+    },
+    {
+     "id": "spec.e1.v",
+     "text": "-4°F to 113°F / -20°C to 45°C"
+    },
+    {
+     "id": "spec.e2.l",
+     "text": "Discharge Temperature"
+    },
+    {
+     "id": "spec.e2.v",
+     "text": "-4°F to 113°F / -20°C to 45°C"
+    },
+    {
+     "id": "spec.fn",
+     "text": "1.The product can charge the battery from the AC wall outlet while delivering power through the AC output ports."
+    },
+    {
+     "id": "stor.h",
+     "text": "STORAGE"
+    },
+    {
+     "id": "stor.p1",
+     "text": "Store the product in a dry, clean place with proper ventilation. Storage temperature and humidity:"
+    },
+    {
+     "id": "stor.l1",
+     "text": "1 month: -4°F to 113°F / -20°C to 45°C (0-60%RH)"
+    },
+    {
+     "id": "stor.l2",
+     "text": "3 months: 32°F to 113°F / 0°C to 45°C (0-60%RH)"
+    },
+    {
+     "id": "stor.l3",
+     "text": "12 months: 32°F to 77°F / 0°C to 25°C (0-60%RH)"
+    },
+    {
+     "id": "stor.p2",
+     "text": "If this product is stored for a long period of time (3 months - 6 months) with the power depleted, it may become unchargeable. To prevent this and maintain battery health, it is recommended to check and recharge the product every three months and perform a full charge and discharge cycle at least once every 6 to 12 months."
+    }
+   ]
+  },
+  {
+   "physical_page": 21,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "war.h",
+     "text": "WARRANTY"
+    },
+    {
+     "id": "war.lead",
+     "text": "We only provide our warranty to customers who purchase from the official Jackery website, Jackery-branded third-party platforms, or local authorized dealers."
+    },
+    {
+     "id": "war.note",
+     "text": "*Warranty period and details may vary according to local laws, regulations, and authorized dealers."
+    },
+    {
+     "id": "war.lim.h",
+     "text": "Limited Warranty"
+    },
+    {
+     "id": "war.lim1",
+     "text": "Jackery Inc. warrants to the original consumer purchaser that the Jackery product will be free from defects in workmanship and material under normal consumer use during the applicable warranty period identified in the 'Warranty Period' section below, subject to the exclusions set forth below."
+    },
+    {
+     "id": "war.lim2",
+     "text": "This warranty statement sets forth Jackery's total and exclusive warranty obligation. We will not assume, nor authorize any person to assume for us, any other liability in connection with the sale of our products."
+    },
+    {
+     "id": "war.per.h",
+     "text": "Warranty Period"
+    },
+    {
+     "id": "war.y1.n",
+     "text": "3"
+    },
+    {
+     "id": "war.y1.u",
+     "text": "YEARS"
+    },
+    {
+     "id": "war.y1.t",
+     "text": "Standard Warranty"
+    },
+    {
+     "id": "war.y1.b",
+     "text": "The standard warranty period for Jackery FridgeGuard is 36 months. In each case, the warranty period is measured starting on the date of purchase by the original consumer purchaser. The sales receipt from the first consumer purchaser, or other reasonable documentary proof, is required in order to establish the start date of the warranty period."
+    },
+    {
+     "id": "war.y2.n",
+     "text": "2"
+    },
+    {
+     "id": "war.y2.u",
+     "text": "YEARS"
+    },
+    {
+     "id": "war.y2.t",
+     "text": "Extended Warranty"
+    },
+    {
+     "id": "war.y2.b",
+     "text": "To activate the Warranty Extension, you must register your product online or contact our customer service team at hello@jackery.com to extend the standard warranty runtime."
+    },
+    {
+     "id": "war.rep.h",
+     "text": "Repair or replacement"
+    },
+    {
+     "id": "war.rep",
+     "text": "Jackery will repair or replace (at Jackery's expense) any Jackery product that fails to operate during the applicable warranty period due to a defect in workmanship or material. The repaired/replaced product assumes the remaining warranty of the original date of purchase."
+    },
+    {
+     "id": "war.orig.h",
+     "text": "Limited to Original Consumer Buyer"
+    },
+    {
+     "id": "war.orig",
+     "text": "The warranty on Jackery's product is limited to the original consumer purchaser and is not transferable to any subsequent owner."
+    },
+    {
+     "id": "war.excl.h",
+     "text": "Exclusions"
+    },
+    {
+     "id": "war.excl.lead",
+     "text": "Jackery's warranty does not apply to:"
+    },
+    {
+     "id": "war.excl1",
+     "text": "Misused, abused, modified, damaged by accident, or used for anything other than normal consumer use as authorized in Jackery's current product literature."
+    },
+    {
+     "id": "war.excl2",
+     "text": "Attempted repair by anyone other than an authorized facility."
+    },
+    {
+     "id": "war.excl3",
+     "text": "Any product purchased through an online auction house."
+    },
+    {
+     "id": "war.excl4",
+     "text": "Jackery's warranty does not apply to the battery cell unless the battery cell is fully charged by you within seven days after you purchase the product and at least once every 6 months thereafter."
+    },
+    {
+     "id": "war.int.h",
+     "text": "Interpretation Rights"
+    },
+    {
+     "id": "war.int",
+     "text": "Jackery reserves the right to final interpretation of the above customers' after-sales policy."
+    }
+   ]
+  },
+  {
+   "physical_page": 22,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "app.h",
+     "text": "APP SETUP"
+    },
+    {
+     "id": "app.dl.h",
+     "text": "1. To download the App and log in"
+    },
+    {
+     "id": "fig.app.badges",
+     "text": "Available on the App Store; GET IT ON Google Play",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "app.dl.p1",
+     "text": "Search for \"Jackery\" in Google Play or App Store to install the App. After that, you can register and log in."
+    },
+    {
+     "id": "app.dl.p2",
+     "text": "Alternatively, scan the QR code below to download and install the App."
+    },
+    {
+     "id": "app.add.h",
+     "text": "2. To add device"
+    },
+    {
+     "id": "app.s21",
+     "text": "2.1 Click the button [+] to add your device;"
+    },
+    {
+     "id": "app.s22",
+     "text": "2.2 Press the POWER button on the device to turn on, the Wi-Fi and Bluetooth icons on the device flash to indicate that the device has entered the network configuring mode, tap the “Icon Flashed” button and allow the App to connect to nearby devices and open Bluetooth permissions.",
+     "strong": [
+      "Icon Flashed"
+     ]
+    },
+    {
+     "id": "fig.app.12",
+     "text": "2.1; 2.2 (App screenshots)",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "fig.app.power",
+     "text": "Main Power Button",
+     "kind": "artwork-label"
+    }
+   ]
+  },
+  {
+   "physical_page": 23,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "app.s23",
+     "text": "2.3 After tapping the searched device icon, the App automatically connects the device via Bluetooth."
+    },
+    {
+     "id": "app.n1.label",
+     "text": "NOTE"
+    },
+    {
+     "id": "app.n1",
+     "text": "If \"the device has been bound\" is prompted during the binding process, the following two ways can be used for connection:",
+     "strong": [
+      "the device has been bound"
+     ]
+    },
+    {
+     "id": "app.n1.i1",
+     "text": "The device owner will share this device with other users through the App."
+    },
+    {
+     "id": "app.n1.i2",
+     "text": "With the device powered off, press and hold the Main Power button for 10 seconds to reset the Wi-Fi and Bluetooth to factory settings, and then re-bind the device."
+    },
+    {
+     "id": "app.s24",
+     "text": "2.4 After the device is successfully connected, enter your Wi-Fi password and tap the OK button."
+    },
+    {
+     "id": "app.n2.label",
+     "text": "NOTE"
+    },
+    {
+     "id": "app.n2",
+     "text": "Please select a Wi-Fi network in 2.4GHz band. The device does not support a Wi-Fi network in 5GHz band."
+    },
+    {
+     "id": "app.s25",
+     "text": "2.5 After the device is successfully added on the App, the Wi-Fi icon on the device will be always on."
+    },
+    {
+     "id": "fig.app.35",
+     "text": "2.3; 2.4; 2.5 (App screenshots)",
+     "kind": "artwork-label"
+    },
+    {
+     "id": "app.shots",
+     "text": "The above screenshots are for reference only."
+    },
+    {
+     "id": "app.n3.label",
+     "text": "NOTE"
+    },
+    {
+     "id": "app.n3",
+     "text": "The Jackery App can connect to only one power station via Bluetooth at a time. Returning to the device list automatically disconnects Bluetooth. Tap the power station in the list again to reconnect automatically."
+    },
+    {
+     "id": "app.unbind.h",
+     "text": "3. To unbind the device"
+    },
+    {
+     "id": "app.unbind",
+     "text": "Click the Settings icon in the upper right corner of the main interface of the device to enter the settings page, and click the Unbind button at the bottom of the page to unbind the device.",
+     "strong": [
+      "Settings",
+      "Unbind"
+     ]
+    },
+    {
+     "id": "app.notes.h",
+     "text": "4. Notes"
+    },
+    {
+     "id": "app.n41.h",
+     "text": "4.1 Wi-Fi and Bluetooth Status"
+    },
+    {
+     "id": "app.n41",
+     "text": "Wi-Fi and Bluetooth are automatically turned on/off with the device, and the Wi-Fi and Bluetooth icons on the screen light on/off."
+    },
+    {
+     "id": "app.n42.h",
+     "text": "4.2 To reset Wi-Fi and Bluetooth"
+    },
+    {
+     "id": "app.n42",
+     "text": "With the device powered off, press and hold the Main Power button for 10 seconds to reset the Wi-Fi and Bluetooth to factory settings, and then re-bind the device."
+    }
+   ]
+  },
+  {
+   "physical_page": 24,
+   "web": true,
+   "role": "web",
+   "lines": [
+    {
+     "id": "contact.h",
+     "text": "JACKERY INC."
+    },
+    {
+     "id": "contact.addr",
+     "text": "5310 Bunche Dr., Fremont, CA 94538-8301"
+    },
+    {
+     "id": "contact.phone",
+     "text": "1-888-502-2236 (US)"
+    },
+    {
+     "id": "contact.email",
+     "text": "hello@jackery.com"
+    },
+    {
+     "id": "contact.web",
+     "text": "www.jackery.com"
+    }
+   ]
+  }
+ ]
+}

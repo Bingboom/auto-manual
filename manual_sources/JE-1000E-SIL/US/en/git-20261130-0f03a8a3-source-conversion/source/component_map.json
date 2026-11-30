@@ -1,0 +1,1601 @@
+{
+ "schema_version": "je1000esil-component-map/v1",
+ "rule": "Every printed block maps to a registered ComponentSpec or to plain flow (headings, paragraphs, lists) with shared Web theme classes only (hb-preface-heading/region/prose, hb-safety-columns, hb-text-panel). No package colours, borders or ht-* classes; no plain-table exceptions are needed.",
+ "printed_blocks": {
+  "preface p2": "plain flow + hb-preface-* classes (JBP-1000B-SIL precedent)",
+  "safety p4": "heading; risk banner as bold paragraph; WARNING lead HB-CALLOUT-STRIP/warning; two-column bullets hb-safety-columns; GROUNDING/WARNING run-in labels as bold paragraphs",
+  "DANGER p5": "HB-CALLOUT-STRIP/danger",
+  "user maintenance p5": "heading + paragraph",
+  "signal words p5": "HB-TABLE-SYMBOL-SIGNAL/localized-badges",
+  "symbols p5": "HB-TABLE-SYMBOL-ICON/two-panel-responsive (shared glyph variants, admission rows in source_manifest.json)",
+  "FCC p5": "HB-SPECIAL-FCC/two-column (accessibility-only FCC h1, shared CSS hides it)",
+  "inbox + TIP p6": "HB-SPECIAL-INBOX/responsive-card-grid",
+  "overview p6": "HB-SPECIAL-REFERENCE-FIGURE embedded labels",
+  "LCD map p7": "HB-SPECIAL-REFERENCE-FIGURE embedded labels",
+  "LCD table p7-8": "HB-TABLE-LCD-ICON/icon-catalog",
+  "power on/off p9": "HB-SPECIAL-OPERATION/status-right (base-art-live-copy)",
+  "LCD on/off p9": "HB-TABLE-LCD-MODE/two-state-three-action",
+  "UPS p10": "paragraphs + HB-SPECIAL-REFERENCE-FIGURE live Step labels + HB-CALLOUT-STRIP caution/warning",
+  "installation p11-16": "HB-CALLOUT-STRIP caution; HB-SPECIAL-REFERENCE-FIGURE live-label panels (15) and two embedded result pictures",
+  "connections p16": "heading/paragraph + reference figure + HB-CALLOUT-STRIP caution",
+  "maintenance p17": "paragraph + reference figure + HB-CALLOUT-STRIP tip",
+  "charging p17-18": "paragraphs, HB-CALLOUT-STRIP note/caution, reference figures (AC embedded; solar/car live labels)",
+  "troubleshooting p19": "HB-TABLE-TROUBLESHOOTING/two-column",
+  "specifications p20": "HB-TABLE-SPEC/vertical x4 + footnote paragraph",
+  "storage p20": "plain flow in hb-text-panel",
+  "warranty p21": "HB-WARRANTY-LEAD, HB-WARRANTY-SECTION x5, HB-WARRANTY-YEARS with printed title headings",
+  "App p22-23": "HB-SPECIAL-APP download + inline-control (+ button), reference figures of complete phone frames, HB-CALLOUT-STRIP note x3, headings/lists",
+  "contact p24": "heading, paragraphs, reference figure (QR)"
+ },
+ "flow": [
+  {
+   "chapter": "preface",
+   "physical_pages": [
+    2
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "preface",
+   "physical_pages": [
+    2
+   ],
+   "block": "group",
+   "component_id": null,
+   "variant": "shared class hb-preface-prose"
+  },
+  {
+   "chapter": "preface",
+   "physical_pages": [
+    2
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "preface",
+   "physical_pages": [
+    2
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "preface",
+   "physical_pages": [
+    2
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "preface",
+   "physical_pages": [
+    2
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "native-pdf/page-4/safety.warn.label",
+   "component_id": "HB-CALLOUT-STRIP",
+   "variant": "warning"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "group",
+   "component_id": null,
+   "variant": "shared class hb-safety-columns"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "list",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "list",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "heading h3",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "group",
+   "component_id": null,
+   "variant": "shared class hb-safety-columns"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "list",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "list",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "list",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "list",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "native-pdf/page-5/danger.label",
+   "component_id": "HB-CALLOUT-STRIP",
+   "variant": "danger"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "safety",
+   "physical_pages": [
+    4,
+    5
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "symbols",
+   "physical_pages": [
+    5
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "symbols",
+   "physical_pages": [
+    5
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/symbols_en.rst#symbol-signals",
+   "component_id": "HB-TABLE-SYMBOL-SIGNAL",
+   "variant": "localized-badges"
+  },
+  {
+   "chapter": "symbols",
+   "physical_pages": [
+    5
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/symbols_en.rst#symbol-icons",
+   "component_id": "HB-TABLE-SYMBOL-ICON",
+   "variant": "two-panel-responsive"
+  },
+  {
+   "chapter": "fcc",
+   "physical_pages": [
+    5
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "fcc",
+   "physical_pages": [
+    5
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/01_fcc.rst",
+   "component_id": "HB-SPECIAL-FCC",
+   "variant": "two-column"
+  },
+  {
+   "chapter": "inbox",
+   "physical_pages": [
+    6
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "inbox",
+   "physical_pages": [
+    6
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/02_whats_in_the_box.rst",
+   "component_id": "HB-SPECIAL-INBOX",
+   "variant": "responsive-card-grid"
+  },
+  {
+   "chapter": "overview",
+   "physical_pages": [
+    6
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "overview",
+   "physical_pages": [
+    6
+   ],
+   "block": "native-pdf/page-6/overview",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "lcd",
+   "physical_pages": [
+    7,
+    8
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "lcd",
+   "physical_pages": [
+    7,
+    8
+   ],
+   "block": "native-pdf/page-7/lcd-map",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "lcd",
+   "physical_pages": [
+    7,
+    8
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/lcd_display_en.rst#lcd-icons",
+   "component_id": "HB-TABLE-LCD-ICON",
+   "variant": "icon-catalog"
+  },
+  {
+   "chapter": "operations",
+   "physical_pages": [
+    9
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "operations",
+   "physical_pages": [
+    9
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "operations",
+   "physical_pages": [
+    9
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/05_operation_guide.rst#operation-main-power",
+   "component_id": "HB-SPECIAL-OPERATION",
+   "variant": "status-right"
+  },
+  {
+   "chapter": "operations",
+   "physical_pages": [
+    9
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "operations",
+   "physical_pages": [
+    9
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/05_operation_guide.rst#lcd-mode",
+   "component_id": "HB-TABLE-LCD-MODE",
+   "variant": "two-state-three-action"
+  },
+  {
+   "chapter": "ups",
+   "physical_pages": [
+    10
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "ups",
+   "physical_pages": [
+    10
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "ups",
+   "physical_pages": [
+    10
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/06_ups_mode.rst#reference-ups-connection",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "ups",
+   "physical_pages": [
+    10
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "ups",
+   "physical_pages": [
+    10
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "ups",
+   "physical_pages": [
+    10
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "ups",
+   "physical_pages": [
+    10
+   ],
+   "block": "native-pdf/page-10/ups.caution.label",
+   "component_id": "HB-CALLOUT-STRIP",
+   "variant": "caution"
+  },
+  {
+   "chapter": "ups",
+   "physical_pages": [
+    10
+   ],
+   "block": "native-pdf/page-10/ups.warning.label",
+   "component_id": "HB-CALLOUT-STRIP",
+   "variant": "warning"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "native-pdf/page-11/inst.caution.label",
+   "component_id": "HB-CALLOUT-STRIP",
+   "variant": "caution"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-stand-preparation",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "native-pdf/page-11/stand-result",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-stand-1",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-stand-2",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-stand-3",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "native-pdf/page-12/wood-result",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "heading h3",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-wood-prepare",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-wood-1",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-wood-2-3",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-wood-4-5",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-wood-6",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "heading h3",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-concrete-prepare",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-concrete-1",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-concrete-2",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-concrete-3-4",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-concrete-5-6",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "installation",
+   "physical_pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/installation_en.rst#reference-concrete-7-8",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "connections",
+   "physical_pages": [
+    16
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "connections",
+   "physical_pages": [
+    16
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "connections",
+   "physical_pages": [
+    16
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "connections",
+   "physical_pages": [
+    16
+   ],
+   "block": "native-pdf/page-16/battery-pack",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "connections",
+   "physical_pages": [
+    16
+   ],
+   "block": "native-pdf/page-16/conn.caution.label",
+   "component_id": "HB-CALLOUT-STRIP",
+   "variant": "caution"
+  },
+  {
+   "chapter": "maintenance",
+   "physical_pages": [
+    17
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "maintenance",
+   "physical_pages": [
+    17
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "maintenance",
+   "physical_pages": [
+    17
+   ],
+   "block": "native-pdf/page-17/filter",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "maintenance",
+   "physical_pages": [
+    17
+   ],
+   "block": "native-pdf/page-17/mnt.tip.label",
+   "component_id": "HB-CALLOUT-STRIP",
+   "variant": "tip"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "native-pdf/page-17/chg.note.label",
+   "component_id": "HB-CALLOUT-STRIP",
+   "variant": "note"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "native-pdf/page-17/ac-charging",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "native-pdf/page-18/chg.caution.label",
+   "component_id": "HB-CALLOUT-STRIP",
+   "variant": "caution"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/charging_en.rst#reference-solar-connection",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "charging",
+   "physical_pages": [
+    17,
+    18
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/charging_en.rst#reference-car-connection",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "troubleshooting",
+   "physical_pages": [
+    19
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "troubleshooting",
+   "physical_pages": [
+    19
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "troubleshooting",
+   "physical_pages": [
+    19
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/troubleshooting_en.rst#troubleshooting",
+   "component_id": "HB-TABLE-TROUBLESHOOTING",
+   "variant": "two-column"
+  },
+  {
+   "chapter": "specifications",
+   "physical_pages": [
+    20
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "specifications",
+   "physical_pages": [
+    20
+   ],
+   "block": "native-pdf/page-20/spec.g",
+   "component_id": "HB-TABLE-SPEC",
+   "variant": "vertical"
+  },
+  {
+   "chapter": "specifications",
+   "physical_pages": [
+    20
+   ],
+   "block": "native-pdf/page-20/spec.i",
+   "component_id": "HB-TABLE-SPEC",
+   "variant": "vertical"
+  },
+  {
+   "chapter": "specifications",
+   "physical_pages": [
+    20
+   ],
+   "block": "native-pdf/page-20/spec.o",
+   "component_id": "HB-TABLE-SPEC",
+   "variant": "vertical"
+  },
+  {
+   "chapter": "specifications",
+   "physical_pages": [
+    20
+   ],
+   "block": "native-pdf/page-20/spec.e",
+   "component_id": "HB-TABLE-SPEC",
+   "variant": "vertical"
+  },
+  {
+   "chapter": "specifications",
+   "physical_pages": [
+    20
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "storage",
+   "physical_pages": [
+    20
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "storage",
+   "physical_pages": [
+    20
+   ],
+   "block": "group",
+   "component_id": null,
+   "variant": "shared class hb-text-panel"
+  },
+  {
+   "chapter": "storage",
+   "physical_pages": [
+    20
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "storage",
+   "physical_pages": [
+    20
+   ],
+   "block": "list",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "storage",
+   "physical_pages": [
+    20
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/11_warranty.rst#warranty-lead",
+   "component_id": "HB-WARRANTY-LEAD",
+   "variant": "intro-panel"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/11_warranty.rst#warranty-section-1",
+   "component_id": "HB-WARRANTY-SECTION",
+   "variant": "rounded-card"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/11_warranty.rst#warranty-years",
+   "component_id": "HB-WARRANTY-YEARS",
+   "variant": "numeric-badges"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/11_warranty.rst#warranty-section-3",
+   "component_id": "HB-WARRANTY-SECTION",
+   "variant": "rounded-card"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/11_warranty.rst#warranty-section-4",
+   "component_id": "HB-WARRANTY-SECTION",
+   "variant": "rounded-card"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/11_warranty.rst#warranty-section-5",
+   "component_id": "HB-WARRANTY-SECTION",
+   "variant": "rounded-card"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "warranty",
+   "physical_pages": [
+    21
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/11_warranty.rst#warranty-section-6",
+   "component_id": "HB-WARRANTY-SECTION",
+   "variant": "rounded-card"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "/home/user/auto-manual-wt-jptypo/.tmp/je1000esil-release/docs/_build/JE-1000E-SIL/US/en/rst/page/12_app_setup.rst#app-download",
+   "component_id": "HB-SPECIAL-APP",
+   "variant": "download"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "native-pdf/page-22/add-button",
+   "component_id": "HB-SPECIAL-APP",
+   "variant": "inline-control"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "native-pdf/page-22/app-add-device",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "native-pdf/page-22/app-power-button",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "native-pdf/page-23/app.n1.label",
+   "component_id": "HB-CALLOUT-STRIP",
+   "variant": "note"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "native-pdf/page-23/app.n2.label",
+   "component_id": "HB-CALLOUT-STRIP",
+   "variant": "note"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "native-pdf/page-23/app-wifi",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "native-pdf/page-23/app.n3.label",
+   "component_id": "HB-CALLOUT-STRIP",
+   "variant": "note"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "heading h2",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "heading h3",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "list",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "heading h3",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "app",
+   "physical_pages": [
+    22,
+    23
+   ],
+   "block": "list",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "contact",
+   "physical_pages": [
+    24
+   ],
+   "block": "heading h1",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "contact",
+   "physical_pages": [
+    24
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "contact",
+   "physical_pages": [
+    24
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "contact",
+   "physical_pages": [
+    24
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "contact",
+   "physical_pages": [
+    24
+   ],
+   "block": "paragraph",
+   "component_id": null,
+   "variant": "plain flow"
+  },
+  {
+   "chapter": "contact",
+   "physical_pages": [
+    24
+   ],
+   "block": "native-pdf/page-24/contact-qr",
+   "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+   "variant": "semantic-fallback"
+  }
+ ]
+}
