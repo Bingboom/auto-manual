@@ -17,7 +17,7 @@ against 16-0102-000349 found exactly these content changes:
 * physical p24 contact QR now encodes 160102000427 (was 160102000349).
 
 Physical p2 of 16-0102-000427 is a raster whose bottom is cut after 「…any update, revision, or」;
-the preface keeps the published wording (see ``source_concerns``), pending operator decision.
+the preface keeps the published wording (see ``source_concerns``), as the operator decided on 2026-12-01.
 
 Steps: transcription (parent + changes), assets (parent byte copies, the same-family
 JHP-1000B USB-C cable card reused byte-identical, the contact panel re-rendered from
@@ -67,6 +67,14 @@ CONTACT = "assets/source-contact-frame.png"
 INHERITED_DOCS = ("source/discovery.md", "source/differences.md", "source/differences-audit.json",
                   "source/asset_decisions.json")
 OPERATOR_QUOTE = "按最新 PDF 更新这几本网页"
+ACCEPTANCE_QUOTE = "1 通过 2 可以 3 保留 4 保留 5 接受 授权合入"
+DECISIONS = [
+    {"item": "visual acceptance of the 1280/390 renders", "decision": "passed"},
+    {"item": "Feishu source pointer for 16-0102-000427 committed to the repository", "decision": "approved"},
+    {"item": "source typos, incl. ups.caut4 「outlet.Do」 and 「device’s」", "decision": "keep as printed"},
+    {"item": "p2 preface text cut off in the 16-0102-000427 raster", "decision": "keep the published wording"},
+    {"item": "merge", "decision": "authorized; the coordinator records the MA row"},
+]
 
 # (page, insert-after id or None for append, [(id, text, extra)]) in printed order.
 ADDED_LINES = [
@@ -263,7 +271,7 @@ def manifest(admission: dict) -> dict:
         "keep the reviewed 16-0102-000349 transcription after a page-by-page comparison; changed lines were read on "
         "300/1200 dpi renders. All model facts come from this PDF.")
     m["operator_instruction"] = ("2026-11-30, after the US English PDF-vs-Web audit: 「" + OPERATOR_QUOTE
-                                 + "」; publication follows the operator's visual acceptance of the 1280/390 renders.")
+                                 + "」; 2026-12-01 after the 1280/390 renders: 「" + ACCEPTANCE_QUOTE + "」.")
     m["revision_of"] = "manual_sources/JHP-2000A/US/en/" + PARENT.name
     m["published_edition"] = "manual_sources/JHP-2000A/US/en/" + PUBLISHED.name
     m["revision_scope"] = [f"p{c['physical_page']} {c['area']}: {c['change']}" for c in CHANGES]
@@ -280,12 +288,12 @@ def manifest(admission: dict) -> dict:
          "is cut through the line 「Please note that no further notifications will be given in case of any update, "
          "revision, or」, so 「termination. For the latest version of the product manuals, visit support.jackery.com.」 "
          "and pre.n1 「* The images are for reference purposes only. Please refer to the actual product.」 are not visible",
-         "disposition": "production defect in the PDF; Web keeps the published 16-0102-000349 wording pending operator "
-                        "decision (keep / drop)"},
+         "disposition": "production defect in the PDF; Web keeps the published 16-0102-000349 wording "
+                        "(operator decision 2026-12-01: keep)"},
         {"page": 15, "line_id": "ups.caut4", "issue": "「…to a wall outlet.Do not connect…」 has no space after the full stop",
-         "disposition": "preserved verbatim; source owner review"},
+         "disposition": "preserved verbatim (operator decision 2026-12-01: keep as printed)"},
         {"page": 13, "line_id": "opr.eco.warn", "issue": "typographic apostrophe 「device’s」 while opr.eco.p1 prints a "
-         "straight 「device's」", "disposition": "preserved verbatim"},
+         "straight 「device's」", "disposition": "preserved verbatim (operator decision 2026-12-01: keep as printed)"},
     ]
     m["source_concerns"] = concerns
     m["included_physical_pages"] = [2, *range(4, 25)]
@@ -308,14 +316,17 @@ def approval(inputs: list[dict]) -> dict:
         "target": read(PACKAGE / "source_manifest.json")["target"],
         "source_sha256": PDF_SHA256,
         "operator_quote": OPERATOR_QUOTE,
-        "authority_date": "2026-11-30",
-        "authority_context": ("Operator decision after the PDF-vs-Web audit of the US English Web manuals "
-                              "(「按最新 PDF 更新这几本网页」). Publication is conditional on the operator's visual "
-                              "acceptance of this package's 1280/390 renders and an MA row added by the coordinator."),
+        "acceptance_quote": ACCEPTANCE_QUOTE,
+        "authority_date": "2026-12-01",
+        "authority_context": ("2026-11-30, after the PDF-vs-Web audit of the US English Web manuals: 「"
+                              + OPERATOR_QUOTE + "」. 2026-12-01, after reviewing this package's 1280/390 renders and "
+                              "the open questions, relayed by the coordinator: 「" + ACCEPTANCE_QUOTE + "」."),
+        "decisions": DECISIONS,
+        "merge_authority": "Operator-authorized merge; the MA row is recorded by the coordinator.",
         "reviewed_candidate": {"base": "manual_sources/JHP-2000A/US/en/" + PARENT.name,
                                "content_changes": [c["physical_page"] for c in CHANGES]},
-        "acceptance_basis": ("Agent page-by-page source comparison and local validation; no claim of personal operator "
-                             "render inspection until the coordinator records it."),
+        "acceptance_basis": ("Operator visual acceptance of the 1280/390 renders (2026-12-01) on top of the agent "
+                             "page-by-page source comparison and local validation."),
         "verified_inputs": inputs,
     }
 

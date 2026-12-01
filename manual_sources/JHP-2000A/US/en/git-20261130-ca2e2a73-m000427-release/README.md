@@ -9,8 +9,10 @@ Route `JHP-2000A/US/en/md`, file `manual_jhp2000a_us_en.md`, legacy alias metada
   `tbljbjaXaTD6V9PO` record `reczz28SlRGJgwo3`. Outlined text; printed version still V2.
 - It replaces 16-0102-000349 (`5b60448e…`), the source of the published package
   `../git-20261103-5b60448e-full-source-alignment-release`.
-- The PDF is not committed. Its `JHP-2000A-US-en-16-0102-000427.pdf.source-pointer.json` is listed in the
-  manifest once it exists; until then only a local copy placed beside this README can drive a rebuild.
+- The PDF is not committed: `JHP-2000A-US-en-16-0102-000427.pdf.source-pointer.json` binds it (Feishu
+  `tbljbjaXaTD6V9PO` / `reczz28SlRGJgwo3`, field 单语言). `derive_release.py` needs a local copy beside this
+  README (fetch it with `python -m tools.web.external_source_store fetch <pointer>`); `rebuild.py` replays from
+  the pointer alone.
 
 ## Base
 
@@ -30,7 +32,7 @@ alignment and full contact-QR border, same copy as the published edition). Both 
 
 Every other page matches 16-0102-000349 (tolerant 300 dpi pixel diff, Tesseract word diff, visual
 reads). p2 of the new PDF is a raster cut off after 「…any update, revision, or」; the preface keeps
-the published wording pending an operator decision (`source_concerns`).
+the published wording (operator decision 2026-12-01, `source_concerns`).
 
 ## Rebuild and verify
 
@@ -42,4 +44,9 @@ python -m unittest tests.test_jhp2000a_m000427_us_web
 
 `derive_release.py` writes the transcription, assets, symbol admission, content, manifest,
 `source/approval.json` and `web/en`; `rebuild.py --output <unused dir>` replays the frozen inputs.
-Publication is conditional on the operator's visual acceptance (`source/approval.json`).
+## Release authority
+
+`source/approval.json`: 「按最新 PDF 更新这几本网页」 (2026-11-30), then after the 1280/390 renders
+「1 通过 2 可以 3 保留 4 保留 5 接受 授权合入」 (2026-12-01): visual acceptance passed, source pointer
+approved, source typos (incl. 「outlet.Do」) kept as printed, p2 published wording kept, merge authorized
+(MA row recorded by the coordinator).

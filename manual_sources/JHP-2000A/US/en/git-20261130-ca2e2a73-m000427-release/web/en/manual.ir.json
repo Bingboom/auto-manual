@@ -1561,14 +1561,14 @@
       ],
       "inputs": [
         {
-          "path": "JHP-2000A-US-en-16-0102-000427.pdf",
-          "sha256": "ca2e2a73ec9a7edefb22f131c192ab9f631b37cf2a8c7caac75dc1a96a84e3c6",
-          "size": 3172367
+          "path": "JHP-2000A-US-en-16-0102-000427.pdf.source-pointer.json",
+          "sha256": "2b5ee3139d090825a2b04343e2e983de73998b7ddc9dcdf2a3ac5470883cf1b5",
+          "size": 697
         },
         {
           "path": "README.md",
-          "sha256": "e18fa43310d50448ee9bb3224fb00e0f23b32b7ce0ad923fc33715e3a70eb5ad",
-          "size": 2614
+          "sha256": "b243e8e68e21a51bc230e96eb05fea84db6978cdb3d1308763d38f7e30da2fd6",
+          "size": 3063
         },
         {
           "path": "assets/ac-output.png",
@@ -1947,8 +1947,8 @@
         },
         {
           "path": "derive_release.py",
-          "sha256": "9fb1edbb2096e572750a468c9c004c5b38c4a8a14222f97208f926af93a60d58",
-          "size": 21355
+          "sha256": "144f6058ed4b36f13557ec6166d63a32408b74cec9064b85e8572552319fd4b0",
+          "size": 22187
         },
         {
           "path": "rebuild.py",
@@ -1962,8 +1962,8 @@
         },
         {
           "path": "source/approval.json",
-          "sha256": "ff655a818848d7edfa5723f6693c897e0437963d0df38d9a18b6549f312acd92",
-          "size": 15359
+          "sha256": "50f20c97b3dc490d060ad9bfac5f422d38c1774d8aa9800c4a6b9655add3516e",
+          "size": 16194
         },
         {
           "path": "source/asset_decisions.json",
@@ -2018,7 +2018,7 @@
       ],
       "legacy_default": true,
       "live_bitable_dependency": false,
-      "operator_instruction": "2026-11-30, after the US English PDF-vs-Web audit: 「按最新 PDF 更新这几本网页」; publication follows the operator's visual acceptance of the 1280/390 renders.",
+      "operator_instruction": "2026-11-30, after the US English PDF-vs-Web audit: 「按最新 PDF 更新这几本网页」; 2026-12-01 after the 1280/390 renders: 「1 通过 2 可以 3 保留 4 保留 5 接受 授权合入」.",
       "original_source": {
         "filename": "JHP-2000A-US-en-16-0102-000427.pdf",
         "operator_filename": "16-0102-000427_Jackery_HomePower_2000_Plus_EN.pdf",
@@ -2124,19 +2124,19 @@
           "page": 19
         },
         {
-          "disposition": "production defect in the PDF; Web keeps the published 16-0102-000349 wording pending operator decision (keep / drop)",
+          "disposition": "production defect in the PDF; Web keeps the published 16-0102-000349 wording (operator decision 2026-12-01: keep)",
           "issue": "16-0102-000427 p2 is a 1537×558 raster covering only the top 134 pt; it is cut through the line 「Please note that no further notifications will be given in case of any update, revision, or」, so 「termination. For the latest version of the product manuals, visit support.jackery.com.」 and pre.n1 「* The images are for reference purposes only. Please refer to the actual product.」 are not visible",
           "line_id": "pre.p3",
           "page": 2
         },
         {
-          "disposition": "preserved verbatim; source owner review",
+          "disposition": "preserved verbatim (operator decision 2026-12-01: keep as printed)",
           "issue": "「…to a wall outlet.Do not connect…」 has no space after the full stop",
           "line_id": "ups.caut4",
           "page": 15
         },
         {
-          "disposition": "preserved verbatim",
+          "disposition": "preserved verbatim (operator decision 2026-12-01: keep as printed)",
           "issue": "typographic apostrophe 「device’s」 while opr.eco.p1 prints a straight 「device's」",
           "line_id": "opr.eco.warn",
           "page": 13
@@ -3121,9 +3121,33 @@
     "manual_theme_sha256": "e8fc88458d239edef85f2cfb0b26b71df2e83859c8e51e9c093e5abc2982b47d",
     "markdown_filename": "manual_jhp2000a_us_en.md",
     "operator_source_acceptance": {
-      "acceptance_basis": "Agent page-by-page source comparison and local validation; no claim of personal operator render inspection until the coordinator records it.",
-      "authority_context": "Operator decision after the PDF-vs-Web audit of the US English Web manuals (「按最新 PDF 更新这几本网页」). Publication is conditional on the operator's visual acceptance of this package's 1280/390 renders and an MA row added by the coordinator.",
-      "authority_date": "2026-11-30",
+      "acceptance_basis": "Operator visual acceptance of the 1280/390 renders (2026-12-01) on top of the agent page-by-page source comparison and local validation.",
+      "acceptance_quote": "1 通过 2 可以 3 保留 4 保留 5 接受 授权合入",
+      "authority_context": "2026-11-30, after the PDF-vs-Web audit of the US English Web manuals: 「按最新 PDF 更新这几本网页」. 2026-12-01, after reviewing this package's 1280/390 renders and the open questions, relayed by the coordinator: 「1 通过 2 可以 3 保留 4 保留 5 接受 授权合入」.",
+      "authority_date": "2026-12-01",
+      "decisions": [
+        {
+          "decision": "passed",
+          "item": "visual acceptance of the 1280/390 renders"
+        },
+        {
+          "decision": "approved",
+          "item": "Feishu source pointer for 16-0102-000427 committed to the repository"
+        },
+        {
+          "decision": "keep as printed",
+          "item": "source typos, incl. ups.caut4 「outlet.Do」 and 「device’s」"
+        },
+        {
+          "decision": "keep the published wording",
+          "item": "p2 preface text cut off in the 16-0102-000427 raster"
+        },
+        {
+          "decision": "authorized; the coordinator records the MA row",
+          "item": "merge"
+        }
+      ],
+      "merge_authority": "Operator-authorized merge; the MA row is recorded by the coordinator.",
       "operator_quote": "按最新 PDF 更新这几本网页",
       "reviewed_candidate": {
         "base": "manual_sources/JHP-2000A/US/en/git-20261110-5b60448e-layout-fixes",
@@ -3147,14 +3171,14 @@
       },
       "verified_inputs": [
         {
-          "path": "JHP-2000A-US-en-16-0102-000427.pdf",
-          "sha256": "ca2e2a73ec9a7edefb22f131c192ab9f631b37cf2a8c7caac75dc1a96a84e3c6",
-          "size": 3172367
+          "path": "JHP-2000A-US-en-16-0102-000427.pdf.source-pointer.json",
+          "sha256": "2b5ee3139d090825a2b04343e2e983de73998b7ddc9dcdf2a3ac5470883cf1b5",
+          "size": 697
         },
         {
           "path": "README.md",
-          "sha256": "e18fa43310d50448ee9bb3224fb00e0f23b32b7ce0ad923fc33715e3a70eb5ad",
-          "size": 2614
+          "sha256": "b243e8e68e21a51bc230e96eb05fea84db6978cdb3d1308763d38f7e30da2fd6",
+          "size": 3063
         },
         {
           "path": "assets/ac-output.png",
@@ -3533,8 +3557,8 @@
         },
         {
           "path": "derive_release.py",
-          "sha256": "9fb1edbb2096e572750a468c9c004c5b38c4a8a14222f97208f926af93a60d58",
-          "size": 21355
+          "sha256": "144f6058ed4b36f13557ec6166d63a32408b74cec9064b85e8572552319fd4b0",
+          "size": 22187
         },
         {
           "path": "rebuild.py",
