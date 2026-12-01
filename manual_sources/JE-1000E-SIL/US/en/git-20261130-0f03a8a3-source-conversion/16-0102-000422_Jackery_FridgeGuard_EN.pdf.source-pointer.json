@@ -1,0 +1,15 @@
+{
+  "schema_version": "external-source-pointer/v1",
+  "storage_role": "published_docs",
+  "file_name": "16-0102-000422_Jackery_FridgeGuard_EN.pdf",
+  "sha256": "0f03a8a32c0b57aa77bf202e255f21a346c364ee55b3da9bc29313f1586e91e5",
+  "size_bytes": 7578966,
+  "feishu": {
+    "table_id": "tbljbjaXaTD6V9PO",
+    "record_id": "reczz28SPRx9psLO",
+    "field_name": "单语言",
+    "file_token": "ALMMbB6DHomm5txKcMOc87sAn1e"
+  },
+  "local_relpath": "16-0102-000422_Jackery_FridgeGuard_EN.pdf",
+  "notes": "Operator-designated Feishu-verified manual source PDF (说明书转网页 child 16-0102-000422) from published_docs; read-only, size and SHA-256 verified."
+}

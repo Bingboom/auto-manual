@@ -1,0 +1,23 @@
+/* JE-1000E-SIL US source-local geometry only. Shared Web CSS owns colour,
+   borders, type and components; these rules size the three native result
+   pictures and the contact QR to their printed proportion of the page. */
+#furo-main-content figure[data-reference-id="stand-result"] {
+  max-width: 9rem;
+  margin-inline: auto;
+}
+
+#furo-main-content figure[data-reference-id="wood-result"] {
+  max-width: 12rem;
+  margin-inline: auto;
+}
+
+#furo-main-content figure[data-reference-id="contact-qr"] {
+  max-width: 7rem;
+  margin-inline: 0;
+}
+
+#furo-main-content figure[data-reference-id="app-power-button"],
+#furo-main-content figure[data-reference-id="app-add-device"] {
+  max-width: 34rem;
+  margin-inline: auto;
+}

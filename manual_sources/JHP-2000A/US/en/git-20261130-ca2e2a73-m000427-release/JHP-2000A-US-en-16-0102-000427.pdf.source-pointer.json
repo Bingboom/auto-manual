@@ -1,0 +1,16 @@
+{
+  "schema_version": "external-source-pointer/v1",
+  "storage_role": "published_docs",
+  "file_name": "JHP-2000A-US-en-16-0102-000427.pdf",
+  "sha256": "ca2e2a73ec9a7edefb22f131c192ab9f631b37cf2a8c7caac75dc1a96a84e3c6",
+  "size_bytes": 3172367,
+  "feishu": {
+    "table_id": "tbljbjaXaTD6V9PO",
+    "record_id": "reczz28SlRGJgwo3",
+    "field_name": "单语言",
+    "file_token": "AGJobP0Aro3U4ZxDlaTcWO3in3c"
+  },
+  "local_relpath": "JHP-2000A-US-en-16-0102-000427.pdf",
+  "source_key": "source/manual_jhp2000a_us_en_ca2e2a73_pdf",
+  "notes": "Feishu-verified 16-0102-000427 manual source PDF (说明书转网页 record reczz28SlRGJgwo3); bytes verified sha256 ca2e2a73…, 3,172,367 bytes."
+}

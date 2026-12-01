@@ -1,0 +1,13 @@
+{
+  "schema_version": "external-source-pointer/v1",
+  "storage_role": "published_docs",
+  "file_name": "original.pdf",
+  "sha256": "f11037ba531ce334a630227ec4e5554248aa56967d600f1f7cbf1b70ca034e53",
+  "size_bytes": 229000386,
+  "feishu": {
+    "table_id": "tbljbjaXaTD6V9PO",
+    "record_id": "reczz28SlRGJgyuo",
+    "field_name": "说明书文件",
+    "file_token": "WDAjbLRe2ocBiDxAfqqcZGfJnXb"
+  }
+}

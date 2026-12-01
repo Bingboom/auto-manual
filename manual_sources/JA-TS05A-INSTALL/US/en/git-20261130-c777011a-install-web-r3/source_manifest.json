@@ -1,0 +1,1703 @@
+{
+  "schema_version": "auto-manual-frozen-web-source/v1",
+  "target": {
+    "model": "JA-TS05A-INSTALL",
+    "region": "US",
+    "languages": [
+      "en"
+    ],
+    "technical_version": "git-20261130-c777011a-install-web-r3"
+  },
+  "product_model": "JA-TS05A",
+  "material": "16-0102-000008",
+  "document_type": "installation manual",
+  "original_source": {
+    "filename": "source/original.pdf",
+    "display_filename": "026.pdf",
+    "sha256": "f11037ba531ce334a630227ec4e5554248aa56967d600f1f7cbf1b70ca034e53",
+    "physical_page_count": 1,
+    "role": "Unchanged original native vector authority for glyph admission and derivation-chain verification; private controlled source only."
+  },
+  "derived_single_language_source": {
+    "filename": "source/single_language.pdf",
+    "display_filename": "JA-TS05A US English installation manual.pdf",
+    "sha256": "c777011ae93931fbd9e17dc73de997ff78bec768b82d449295d4507bc55cbd84",
+    "physical_page_count": 33,
+    "role": "Exact operator-designated English-only attachment controls all visible body text, values, diagrams and order."
+  },
+  "source_authority": "All visible body content is governed by the exact English single-language PDF identified under derived_single_language_source. The unchanged original native vector identified under original_source is retained privately for native-glyph geometry admission and verification of the recorded crop derivation. These are distinct files with distinct SHA-256 values.",
+  "source_privacy": "Original native PDF contains internal project identifiers in metadata. Entire original and receipt remain controlled/private; never enter public auto-manual source or published MD/HTML trees. Publish only admitted sealed Web output.",
+  "language_scope": "single",
+  "web_roots": {
+    "en": "web/en"
+  },
+  "web_exclusions": [
+    {
+      "physical_pages": [
+        1,
+        3,
+        33
+      ],
+      "space": "derived-single-language PDF physical pages",
+      "reason": "Print front cover, printed contents and corporate-contact back cover; full source retained."
+    }
+  ],
+  "included_source_pages": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "included_source_page_space": "derived-single-language-PDF-physical-pages",
+  "normalizations": [
+    "Join printed line wraps and remove running EN/US/page labels.",
+    "Preserve all source warnings, technical copy and table values without translation or technical correction.",
+    "Preserve three-column electrical/status/troubleshooting relationships and six-column components legend as native table cells; shared existing table styles only.",
+    "Reuse six existing complete Inbox hardware drawings and the shared FCC mark; keep every installation-specific diagram and App screenshot frame complete.",
+    "Use separate document code JA-TS05A-INSTALL while preserving the source product title and Model No. JA-TS05A, avoiding collision with the separate owner manual."
+  ],
+  "operator_source_issue_decision": {
+    "date": "2026-11-30",
+    "channel": "coordinator session chat",
+    "quotes": [
+      "按最新 PDF 更新这几本网页",
+      "2 删+ 去掉"
+    ],
+    "handling": "Remove the two editorial NOTE boxes added on 2026-11-18; keep the p30/p31 rows verbatim as printed. No replacement operation or value is written.",
+    "supersedes": {
+      "date": "2026-11-18",
+      "channel": "current user chat",
+      "choice": "保留原文，并注明原稿问题",
+      "handling": "Retain the p30 repeated routing solution and p31 concatenated/duplicated corrective measures as printed; place a short English shared NOTE beside each affected table. Do not guess replacement operations or values."
+    }
+  },
+  "source_issues": [
+    {
+      "id": "ATS-INSTALL-P30-REPEATED-SOLUTION",
+      "physical_page": 30,
+      "source_text": "Load Circuit Identification: Plan alternative paths; use junction boxes or pull points",
+      "issue": "This suggested solution repeats the preceding routing row in the original PDF.",
+      "disposition": "Retained verbatim as printed; the adjacent English NOTE was removed by operator decision 2026-11-30 (ATS-INSTALL-P30-NOTE-REMOVED)."
+    },
+    {
+      "id": "ATS-INSTALL-P31-CONCATENATED-TEXT",
+      "physical_page": 31,
+      "retained_strings": [
+        "Check the utility power connection and supply status.household loads.",
+        "Wait until the device temperature returns to normal.utility power.utility power.station."
+      ],
+      "issue": "Original source corrective-measure cells contain appended/repeated words.",
+      "disposition": "Retained verbatim as printed; the adjacent English NOTE was removed by operator decision 2026-11-30 (ATS-INSTALL-P31-NOTE-REMOVED)."
+    },
+    {
+      "id": "ATS-INSTALL-P18-REPEATED-NUMBER",
+      "physical_page": 18,
+      "issue": "Two consecutive utility-grid instructions are both numbered1 in print.",
+      "disposition": "Literal numbered paragraphs retained; no renumbering or technical change."
+    },
+    {
+      "id": "ATS-INSTALL-P19-DUPLICATED-COVER",
+      "physical_page": 19,
+      "source_text": "6.Install the cover of the main breaker cover in the ATS.",
+      "disposition": "Original repeated word retained."
+    }
+  ],
+  "shared_component_exceptions": [
+    {
+      "kind": "table",
+      "page_id": "p08_components_buttons",
+      "language": "en",
+      "text_sha256": "46206902bac5ec44d5f2e289d864c80bf462de19fade877d92603e583e6ff2e1",
+      "reason": "Source component legend is a six-column number/name grid, three number/name pairs per row, with an empty final pair. It is a diagram key rather than an LCD or two-column semantic table; preserve native cells and source ordering with shared table styles."
+    },
+    {
+      "kind": "table",
+      "page_id": "p09_led_indicators",
+      "language": "en",
+      "text_sha256": "c1b830f223b3ea7e626cf5581c0281aab2181d70ab942c31f72d823c752f6d61",
+      "reason": "Source has three native columns with distinct labels/status or electrical/gauge/torque or category/problem/action relationships, including source row-spans. Existing two-column semantic components cannot retain this table without collapsing a source column; native cells use shared manual-table styles."
+    },
+    {
+      "kind": "table",
+      "page_id": "p19_grid_plug_box",
+      "language": "en",
+      "text_sha256": "062aac0d81e991822c55a81a428549379941cdfe2a81a68b0ae9719507741ea7",
+      "reason": "Source has three native columns with distinct labels/status or electrical/gauge/torque or category/problem/action relationships, including source row-spans. Existing two-column semantic components cannot retain this table without collapsing a source column; native cells use shared manual-table styles."
+    },
+    {
+      "kind": "table",
+      "page_id": "p20_backup_subpanel",
+      "language": "en",
+      "text_sha256": "5f8785845b73604785adb5b50df17a4dc8b5d599182567f3682e13b1267f81a3",
+      "reason": "Source has three native columns with distinct labels/status or electrical/gauge/torque or category/problem/action relationships, including source row-spans. Existing two-column semantic components cannot retain this table without collapsing a source column; native cells use shared manual-table styles."
+    },
+    {
+      "kind": "table",
+      "page_id": "p20_backup_subpanel",
+      "language": "en",
+      "text_sha256": "5f8785845b73604785adb5b50df17a4dc8b5d599182567f3682e13b1267f81a3",
+      "reason": "Source has three native columns with distinct labels/status or electrical/gauge/torque or category/problem/action relationships, including source row-spans. Existing two-column semantic components cannot retain this table without collapsing a source column; native cells use shared manual-table styles."
+    },
+    {
+      "kind": "table",
+      "page_id": "p21_emergency_power_station",
+      "language": "en",
+      "text_sha256": "e3f49d011e8ad945cf652b6a81593e8121acf54284d933311a8a21860663aeb5",
+      "reason": "Source has three native columns with distinct labels/status or electrical/gauge/torque or category/problem/action relationships, including source row-spans. Existing two-column semantic components cannot retain this table without collapsing a source column; native cells use shared manual-table styles."
+    },
+    {
+      "kind": "table",
+      "page_id": "p30_installation_issues",
+      "language": "en",
+      "text_sha256": "701a0acd386f00a3d016f0141adb664b9b54abdba024c17135b4acb54718f508",
+      "reason": "Source has three native columns with distinct labels/status or electrical/gauge/torque or category/problem/action relationships, including source row-spans. Existing two-column semantic components cannot retain this table without collapsing a source column; native cells use shared manual-table styles."
+    },
+    {
+      "kind": "table",
+      "page_id": "p31_operations_app_alerts",
+      "language": "en",
+      "text_sha256": "15c14afc196f9d68efc8b99a629a3b20c4448cb9b9b1c5648961ff8f7e628b38",
+      "reason": "Source has three native columns with distinct labels/status or electrical/gauge/torque or category/problem/action relationships, including source row-spans. Existing two-column semantic components cannot retain this table without collapsing a source column; native cells use shared manual-table styles."
+    },
+    {
+      "kind": "table",
+      "page_id": "p31_operations_app_alerts",
+      "language": "en",
+      "text_sha256": "1a33371d5a954372018ce2ccdf01d4a74553ab9151dc4ab534013b3de85178b0",
+      "reason": "Source has three native columns with distinct labels/status or electrical/gauge/torque or category/problem/action relationships, including source row-spans. Existing two-column semantic components cannot retain this table without collapsing a source column; native cells use shared manual-table styles."
+    }
+  ],
+  "publication_eligible": true,
+  "publication_status": "operator-approved-git-only-release",
+  "pending_source_review": [],
+  "inputs": [
+    {
+      "path": "README.md",
+      "size": 3627,
+      "sha256": "2aa3c16e52d1fae1d990f49af95b804ad755b6278bc19315212e4d665c173985"
+    },
+    {
+      "path": "base/_static/source_geometry.css.stored",
+      "size": 1694,
+      "sha256": "b62dc3cd3bbb123092d9b6853d51276bd0cf60bcc47facf94e92ea8cdcdcf513"
+    },
+    {
+      "path": "base/_static/web_manual.css.stored",
+      "size": 126890,
+      "sha256": "5afdc1947b423c52850852eccc5bc0f398c820c45909690ff6e5cc7bb266dfdf"
+    },
+    {
+      "path": "base/conf.py.stored",
+      "size": 853,
+      "sha256": "ce762a327d6c1e6892b9118dddb0f59343de27fcf426f51496f6a36da0a656ca"
+    },
+    {
+      "path": "base/evidence/frozen_source_manifest.json.stored",
+      "size": 69782,
+      "sha256": "9c2a191a5de0bdb7c92d5f133b58cf6bba554b4c7ff81152ea308460f9ee71e0"
+    },
+    {
+      "path": "base/evidence/language_projection_receipt.json.stored",
+      "size": 25216,
+      "sha256": "255e32e71f249a4ee3a2a1c418ddfedc1bde3c9a2819b57c9bbc99caeb65cd2a"
+    },
+    {
+      "path": "base/index.md.stored",
+      "size": 120,
+      "sha256": "a034576b506e1533b57aa9e37787883f80529de07fc2501e6f11295a55ede3c4"
+    },
+    {
+      "path": "base/manual.ir.json.stored",
+      "size": 667421,
+      "sha256": "fa6e0b2300e6a37069e344cf24c23dc0970a7d15ed29cc881409c8b8d6b9d2c0"
+    },
+    {
+      "path": "base/manual_jats05ainstall_us_en.md.stored",
+      "size": 76344,
+      "sha256": "9a154b3feb62e5457e46c58d56c05df09cf4267608da334f1c3ce9fcd51bd804"
+    },
+    {
+      "path": "base/provenance.json",
+      "size": 13553,
+      "sha256": "f9d3c174e2fa081750d75faf288b8f52590e6332d41611ac027f1336916c6d88"
+    },
+    {
+      "path": "base/publish_meta.json.stored",
+      "size": 725,
+      "sha256": "2e5fd4112ebc2b72d79df029ebfc76f572dd69934f1026a5fd4d50a1d41c677a"
+    },
+    {
+      "path": "derive_release.py",
+      "size": 8514,
+      "sha256": "9d17cf7fd17c5633068aafcb0f17936483f291dfbe1a5de83173e5e9f8b9a6e9"
+    },
+    {
+      "path": "import_stored_bundle.py",
+      "size": 3811,
+      "sha256": "29ad1685caa5a1d47b3332f7f25783aca5865ba9c2ea282a55409ae1937cfbeb"
+    },
+    {
+      "path": "refresh_manifest.py",
+      "size": 5263,
+      "sha256": "ab22b20ea8320e14b8886af74e565128523c44251d8c911e7dd56146bda27d21"
+    },
+    {
+      "path": "source/approval.json",
+      "size": 2187,
+      "sha256": "f480d7533e96633d6edea942aeb43b5a14cf1aa565c2aae6c2ab8b5fad2abffd"
+    },
+    {
+      "path": "source/original.pdf.source-pointer.json",
+      "size": 404,
+      "sha256": "6d9bb01bf3f8403e80c06529a383c3c6dc73a3993a85ab083d86b8b9e29468ee"
+    },
+    {
+      "path": "source/single_language.pdf.source-pointer.json",
+      "size": 404,
+      "sha256": "3a177412034e7b5168ed21e8056b574d603a00c1ae192036a6d7a595fd7e8c6f"
+    },
+    {
+      "path": "web/en/_static/source_geometry.css",
+      "size": 1694,
+      "sha256": "b62dc3cd3bbb123092d9b6853d51276bd0cf60bcc47facf94e92ea8cdcdcf513"
+    },
+    {
+      "path": "web/en/_static/web_manual.css",
+      "size": 126890,
+      "sha256": "5afdc1947b423c52850852eccc5bc0f398c820c45909690ff6e5cc7bb266dfdf"
+    },
+    {
+      "path": "web/en/assets/app-add-device.png",
+      "size": 80793,
+      "sha256": "434743cff1827a90ff6b70c72912e31f11e3be8eebca10a4a18ca661f134afae"
+    },
+    {
+      "path": "web/en/assets/app-backup-reserve.png",
+      "size": 291681,
+      "sha256": "2b668b789fca9dff873d2125f30033c1de7b8632850128437bef8a56ad33af86"
+    },
+    {
+      "path": "web/en/assets/app-download-qr.png",
+      "size": 97143,
+      "sha256": "622395eff48f62daadea5a65f6c41e39068c65d5a57b6fa94e45f0926c9fd7a6"
+    },
+    {
+      "path": "web/en/assets/app-iot-button.png",
+      "size": 164211,
+      "sha256": "9906b4278312f1336199617bcee74387dd0ae46163e0457e1b9497d5db57198f"
+    },
+    {
+      "path": "web/en/assets/app-pairing.png",
+      "size": 243379,
+      "sha256": "f283fb97724960cd56091146bfae80acc6d24fd817efaec0b608c1249c064e80"
+    },
+    {
+      "path": "web/en/assets/app-store-badges.png",
+      "size": 70807,
+      "sha256": "cd9bbaae9cca42acaa0743aff5f02cf7bf21e74497113223ee9973d8952ac995"
+    },
+    {
+      "path": "web/en/assets/app-storm-countdown.png",
+      "size": 253580,
+      "sha256": "ce640d114c2a43d8040a6a55079e420934bd79b6e0c734ed45dd990a841943a3"
+    },
+    {
+      "path": "web/en/assets/app-storm-location.png",
+      "size": 441457,
+      "sha256": "8a86f97e5eff9c7d27a0d0104ee415fdc84036748f24630da1cb558755da7e5f"
+    },
+    {
+      "path": "web/en/assets/app-ups.png",
+      "size": 278728,
+      "sha256": "cc0782d6abc3d9046fee6551cabebe0c1eb795fb74a42ff9fe1558fff21658c5"
+    },
+    {
+      "path": "web/en/assets/app-working-modes.png",
+      "size": 435708,
+      "sha256": "4b877d3bd4fc274c55064053cd35f54e747b1cd8412dab2519a8891d5134fbbd"
+    },
+    {
+      "path": "web/en/assets/ats.png",
+      "size": 17000,
+      "sha256": "d4b0c8520d453b857c36a108e97914d5d2ad4f5e54c5cb41fbbbe5464ae9b1ee"
+    },
+    {
+      "path": "web/en/assets/backup-distribution-lugs.png",
+      "size": 69139,
+      "sha256": "3e4de22e96392f41cc97a1d5a058bfdf1f5b440c77f663ed8c560e51df295cd0"
+    },
+    {
+      "path": "web/en/assets/backup-plug-lugs.png",
+      "size": 59767,
+      "sha256": "940623e790b313d11c4e44f6c9c1ef51664c484669aaffb70ae6f3857a19996d"
+    },
+    {
+      "path": "web/en/assets/commissioning-breaker.png",
+      "size": 469692,
+      "sha256": "414b6518e7ab92879d73f467a77a5fb3119c1805d7eb9d75ada865a58548dce4"
+    },
+    {
+      "path": "web/en/assets/components.png",
+      "size": 270612,
+      "sha256": "92ef0ed23b62727db349655f92693736691bc73ff85f8688694cd090c0b5c6cc"
+    },
+    {
+      "path": "web/en/assets/conduit-holes.png",
+      "size": 136700,
+      "sha256": "8c94657d7596f106e7a22f333cf89502130e71ae0448f8091a77617193e79f10"
+    },
+    {
+      "path": "web/en/assets/conduit-route.png",
+      "size": 178944,
+      "sha256": "7e563e2be852588b763155cdd6db303a5d61c4e84da152e02fd65a131539a343"
+    },
+    {
+      "path": "web/en/assets/dead-front-removed.png",
+      "size": 281413,
+      "sha256": "dcb863f10bf883cf262a929b19e301902e9a13e078fbede9be42cacb047387e4"
+    },
+    {
+      "path": "web/en/assets/dimensions.png",
+      "size": 181705,
+      "sha256": "56d3be87cf076d8629693920a071879347cd71b4935af291675b8995ecbe5b3f"
+    },
+    {
+      "path": "web/en/assets/emergency-stop.png",
+      "size": 263746,
+      "sha256": "a443b0dbf192500bb3aa2bb8c14e8400fdf682b4dbaf178ed71d4990b71a136f"
+    },
+    {
+      "path": "web/en/assets/fcc-mark.svg",
+      "size": 1927,
+      "sha256": "eeb4731c3bf989a31adc56b161f96690332624f7c8649f16a0d17a1d7eb743fe"
+    },
+    {
+      "path": "web/en/assets/gland.png",
+      "size": 1363,
+      "sha256": "17764661f009821a873f6b96d90c9f9aaed659e62325a616de19c946916656a4"
+    },
+    {
+      "path": "web/en/assets/grid-connections.png",
+      "size": 308312,
+      "sha256": "0d99e6ba1c777217810447c5c892ad64c08a60a8b52b7382b22bb0509f65498b"
+    },
+    {
+      "path": "web/en/assets/grid-lugs.png",
+      "size": 74476,
+      "sha256": "9a2c8bee3bf26e6283ca057dac8a706eb85a5b510691dfb492bedff533791b03"
+    },
+    {
+      "path": "web/en/assets/inbox-installation-manual.png",
+      "size": 13651,
+      "sha256": "7c274a05160cdb47d53dbfebdf6516faa85c7fffa1427af65f0dc3282439f016"
+    },
+    {
+      "path": "web/en/assets/inbox-owner-manual.png",
+      "size": 12844,
+      "sha256": "061deb20b606774373ae4ccae1588eb8b41861363a78744528bce1f2091449bc"
+    },
+    {
+      "path": "web/en/assets/inbox-quick-start.png",
+      "size": 6948,
+      "sha256": "2705269df933ecc6c6d8a43a0d099ed182473a09b4e387f73fa4d5a9108bb6ba"
+    },
+    {
+      "path": "web/en/assets/installation-clearances.png",
+      "size": 269298,
+      "sha256": "dc6816b1571a4b85e29f475f71af6a4c54aefc6c63a8f8f71171453ac5bad46a"
+    },
+    {
+      "path": "web/en/assets/installation-layouts.png",
+      "size": 319246,
+      "sha256": "54acc1a93b4d959c3682b3e3789b81585057a3d6aa5d1534e3473b3ccfe4499a"
+    },
+    {
+      "path": "web/en/assets/jumper.png",
+      "size": 2513,
+      "sha256": "247740c71cda195f02994f84c1f4071745dc9e7786000372b2c7888106e3517b"
+    },
+    {
+      "path": "web/en/assets/led-panel.png",
+      "size": 33479,
+      "sha256": "fd26bc983c4b2b55789415d6e45305ed12587b1783598657b18d202de2ae7400"
+    },
+    {
+      "path": "web/en/assets/load-output-lugs.png",
+      "size": 66177,
+      "sha256": "c4cf52d81eefe9d95b00d922ab7259bf9267dae92bc488725917ddcd767f3a0a"
+    },
+    {
+      "path": "web/en/assets/lock-distribution-box.png",
+      "size": 121353,
+      "sha256": "a3715f606345dc3f4da301aaea66a45d1f55bfd3581456adca3923277cfd58d5"
+    },
+    {
+      "path": "web/en/assets/mark-template.png",
+      "size": 294629,
+      "sha256": "97b64592c2967258876454b78bdd7369d9a20911782a0d77e699c365c8aafafb"
+    },
+    {
+      "path": "web/en/assets/mount-product.png",
+      "size": 380957,
+      "sha256": "53fab036e11fd293365a04afb0dc2e0773c9b7eae748d2353bad5c48334bdd52"
+    },
+    {
+      "path": "web/en/assets/mount-studs.png",
+      "size": 96358,
+      "sha256": "ff61b895c6ba0ceeae43375ff27af15f880c90389145345563cac53ebac300c3"
+    },
+    {
+      "path": "web/en/assets/mount-wall.png",
+      "size": 34845,
+      "sha256": "e7cb418ad833131ac089f95bf40317bd51ef87876cd3ea6727ada796207ba09d"
+    },
+    {
+      "path": "web/en/assets/neutral_wire.png",
+      "size": 506,
+      "sha256": "3c0b2ffecf95738354bbf7c5050dbefde0ee5d896b96f55e1241808d479a7fa8"
+    },
+    {
+      "path": "web/en/assets/plug-box-separation.png",
+      "size": 349020,
+      "sha256": "0b7bf726f7ea8bd2691a08567336a44f9b013da7c2474104f7464807350c9903"
+    },
+    {
+      "path": "web/en/assets/power-station-connections.png",
+      "size": 375543,
+      "sha256": "1b1fa70be7ef57e85ea24718ace4e515799344b7ce9ba650e184772884f21ab2"
+    },
+    {
+      "path": "web/en/assets/power_cable.png",
+      "size": 17507,
+      "sha256": "815fe005bfdcc05e07270558a6650a53631b01d04b7995fe2809ab882e905f16"
+    },
+    {
+      "path": "web/en/assets/pull-wires.png",
+      "size": 314088,
+      "sha256": "02ec895476e40a40a9cd4aa7d0d0d8b375e23e2e9671b9da7b64a85aa2be01ef"
+    },
+    {
+      "path": "web/en/assets/remove-cover.png",
+      "size": 309812,
+      "sha256": "58d60bce5d228e2c7a24cd401f13cc6fe374babb5c69523ab9122336d39edf89"
+    },
+    {
+      "path": "web/en/assets/replace-cover-door.png",
+      "size": 395363,
+      "sha256": "3144283061969c3cf5521783ce40d860a63f237891c38280a4a657cd5a82981f"
+    },
+    {
+      "path": "web/en/assets/subpanel-connection.png",
+      "size": 214274,
+      "sha256": "f8b1bbf8bf2d4b6ec63802496db677946c908c99711bd5cbfbcf5a9b9fbdab17"
+    },
+    {
+      "path": "web/en/assets/symbol-danger.svg",
+      "size": 2344,
+      "sha256": "d5068b08ba9ab33ccb06254e19e242bbffb432e9d463fa25bf475f5aa98d6957"
+    },
+    {
+      "path": "web/en/assets/symbol-electric-shock.svg",
+      "size": 4992,
+      "sha256": "a76bd208ea017906cdcb5624307cdf4b4bb092816d45ef3943a4b3367c837d3f"
+    },
+    {
+      "path": "web/en/assets/symbol-protective-ground.svg",
+      "size": 1420,
+      "sha256": "09fd8ebd72b333fca815548d116746b3d4d8f96e7652a7e3ecf9e45c1758d50e"
+    },
+    {
+      "path": "web/en/assets/symbol-read-instructions.svg",
+      "size": 4961,
+      "sha256": "1d2087064f92538d3b0762607056ac268f1d1c24e8f446c66626ac35c4e43584"
+    },
+    {
+      "path": "web/en/assets/system-main-panel.png",
+      "size": 240999,
+      "sha256": "82e1f0b560be00220726c15ea849ccb2ac4ce3b1817be169d3347f1ed21f04d2"
+    },
+    {
+      "path": "web/en/assets/system-subpanel.png",
+      "size": 256484,
+      "sha256": "78a520dd74b1300eeba6a44434f945739ba918310e996923edb999fe2d572dda"
+    },
+    {
+      "path": "web/en/assets/template.png",
+      "size": 12221,
+      "sha256": "7393bdf6e7ad9575e3240d88b1d5954970344a23bd91d1221d47381524c84dce"
+    },
+    {
+      "path": "web/en/conf.py",
+      "size": 853,
+      "sha256": "ce762a327d6c1e6892b9118dddb0f59343de27fcf426f51496f6a36da0a656ca"
+    },
+    {
+      "path": "web/en/index.md",
+      "size": 120,
+      "sha256": "a034576b506e1533b57aa9e37787883f80529de07fc2501e6f11295a55ede3c4"
+    },
+    {
+      "path": "web/en/manual.ir.json",
+      "size": 661933,
+      "sha256": "b2edac5378a46ab3d518400974ffdf4f0eccc0206ff99472c68f4e9bac764ba2"
+    },
+    {
+      "path": "web/en/manual_jats05ainstall_us_en.md",
+      "size": 75714,
+      "sha256": "b60b6c7f45d033462fe1a1176174a9b728dbe9d7dd0bcf848e64472c0cd0a7f1"
+    }
+  ],
+  "repo_inputs": [
+    {
+      "path": "data/spec_master_value_repairs.csv",
+      "sha256": "6061b945974ce057acb463f935d292606f0827f9ad00c8fbff4836b70a694e72"
+    },
+    {
+      "path": "docs/renderers/contracts/component_registry.yaml",
+      "sha256": "8c2313fc7382808efd5fd59e57a14adcd41423fb873498dd6033637647bd6795"
+    },
+    {
+      "path": "docs/renderers/contracts/manual_theme.yaml",
+      "sha256": "8dd02bb2897cfc1982eb144fdb05d7a2267f2a7c97581c455eb408c2b20a0537"
+    },
+    {
+      "path": "docs/renderers/contracts/overview_component_instances.json",
+      "sha256": "98e00b04a92702e3e7c060790688e4ce3231b93552c05de0183c7a13fd6592a3"
+    },
+    {
+      "path": "docs/renderers/contracts/web_app_components.css",
+      "sha256": "24b5364d0ca23552344685c782db270ddec9e727014aa71441f8a3170b311e6d"
+    },
+    {
+      "path": "docs/renderers/contracts/web_app_control_labels.css",
+      "sha256": "21d1efd3ad4a65196518c6a8ea787d68f45dd22be28cb989e4195cd91758ee94"
+    },
+    {
+      "path": "docs/renderers/contracts/web_base_art_components.css",
+      "sha256": "fafda9bde646de3907ab18a35d712cd4b61e4bcecbf0aca840651f6dd96fe82a"
+    },
+    {
+      "path": "docs/renderers/contracts/web_battery_pack_components.css",
+      "sha256": "a36844c9c4beaa9ea9f93b90ac602d9b62fc44924dff52eb52a0e0dffdf6d7e3"
+    },
+    {
+      "path": "docs/renderers/contracts/web_fcc_components.css",
+      "sha256": "f293ec637ef164e78c793d998d93cfeafe8fae9ef40adf6c1fe36cd0d456e83f"
+    },
+    {
+      "path": "docs/renderers/contracts/web_fcc_statement.css",
+      "sha256": "34cf40b5b37310ec2f44c560a2ab65a2465211221f75f0b746eb83752e7f361c"
+    },
+    {
+      "path": "docs/renderers/contracts/web_inbox_components.css",
+      "sha256": "e9343d659c4a423ac2bdc2b58005ffbf7e3b2e84424d1d37c574c803322532c3"
+    },
+    {
+      "path": "docs/renderers/contracts/web_manual.css",
+      "sha256": "9ee899cc83146bc9cb7cd6228efd48e131c4c9e6f317040921f9871ba6a506fc"
+    },
+    {
+      "path": "docs/renderers/contracts/web_manual.json",
+      "sha256": "f4d0628d8655402d2db30d9e92158290ad0f1c1e5a1f2690f9fb726cf93e1280"
+    },
+    {
+      "path": "docs/renderers/contracts/web_operation_clock.css",
+      "sha256": "8b5229d556bfc4accdcb71f14eb46f88cdab2ff9c31571894e04c18d6a02eabd"
+    },
+    {
+      "path": "docs/renderers/contracts/web_presentation/battery_pack_v1.json",
+      "sha256": "8029edd4b59d5fd220f0fa139b65e8290fd2d78845db8949bb02778ae0718dd4"
+    },
+    {
+      "path": "docs/renderers/contracts/web_presentation/charger_v1.json",
+      "sha256": "3cd1160ce052d979d2774834bb779f35774694d11a69d674a820cf636b5830b0"
+    },
+    {
+      "path": "docs/renderers/contracts/web_presentation/figure_debt_baseline.json",
+      "sha256": "e082c63df83cc4f2a09c6d21e9d0679079075f82e717447fdae3aec8950294a5"
+    },
+    {
+      "path": "docs/renderers/contracts/web_presentation/portable_power_station_v1.json",
+      "sha256": "d51fcdefb468da99b1e8d8c174382810ef9cdb8dd2f967d2f26a68198452c7a2"
+    },
+    {
+      "path": "docs/renderers/contracts/web_presentation/shared_base.json",
+      "sha256": "30293c328bfbbe4424321265b2bb52935c9cb0f782b36bb46ec204e6e2488298"
+    },
+    {
+      "path": "docs/renderers/contracts/web_presentation/solar_v1.json",
+      "sha256": "75daf185a72e20bc3011e063a53c035a5fbe07719783ffa841b98987fdf4822f"
+    },
+    {
+      "path": "docs/renderers/contracts/web_presentation/target_overlays.json",
+      "sha256": "a2773f7e96849e176a9909e8221e37c20eb9005cd2639415bf6a112d7c86527f"
+    },
+    {
+      "path": "docs/renderers/contracts/web_registration_components.css",
+      "sha256": "a112dd88a80191254f946e91947a265680d8a99239f1cb60198e37f2e7acb23c"
+    },
+    {
+      "path": "docs/renderers/contracts/web_safety_components.css",
+      "sha256": "62cf2db468aa672bdd7ef5b8e6264f4905b0d79614c205e2b470a3e5c8807914"
+    },
+    {
+      "path": "docs/renderers/contracts/web_source_panels.css",
+      "sha256": "56dd2c89df20ebea5db2468349c8c6c5ebe97e0987ad2b7367f94029ce918477"
+    },
+    {
+      "path": "docs/renderers/contracts/web_symbols_fcc_components.css",
+      "sha256": "1753be358a168640d2102d6de4ab07d4d8b4605beb31068cdadb7c1050c341a9"
+    },
+    {
+      "path": "tools/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tools/app_ui_promotion.py",
+      "sha256": "88d63a5a11e8af6a723a1ece09992681b05c8bc7dff795fa0088450d65b1e6ee"
+    },
+    {
+      "path": "tools/asset_registry.py",
+      "sha256": "0b16eb8891f9217ea525b1a08ddddcfdb330582dc7eeca00ed48669e8158f63c"
+    },
+    {
+      "path": "tools/asset_rewrites.py",
+      "sha256": "ecfdc3c3f5c323ae9158a8b3c6cb10ed70f4f0592785cd469fb51646ab044256"
+    },
+    {
+      "path": "tools/asset_usage.py",
+      "sha256": "dc0c5aaf80aa5e08d3036c1b9169aca7b3416f42cbe99b573e15ff83675f284c"
+    },
+    {
+      "path": "tools/build/__init__.py",
+      "sha256": "8d28989be573663b983fb821c2e4be4870ecc48fb2dbdc5d2e75432dec737e87"
+    },
+    {
+      "path": "tools/build/docs_resolve.py",
+      "sha256": "2e4b9f8c9685f72051a3ae5d8dcd1ca85da9cb0a15801c2521db000f8aae7514"
+    },
+    {
+      "path": "tools/bundle_asset_finalize.py",
+      "sha256": "533c137d7a3e9a33fd9bca598a51ecad9e0079eed898f2afc1163d4f21d8f79b"
+    },
+    {
+      "path": "tools/capability_pages.py",
+      "sha256": "d387690a46dd4f7df1eb1982abe4470fb197407c415df5c7a7549bb91e78ea31"
+    },
+    {
+      "path": "tools/check/__init__.py",
+      "sha256": "23098b9d5a5108269a86fdb13540359f25fd67db99c68424c49aa35d78409f96"
+    },
+    {
+      "path": "tools/check/docs_capability.py",
+      "sha256": "edeabcceae8481fc0d6b08ea27d28f258965e9238aa6302ff873def26bb2df4d"
+    },
+    {
+      "path": "tools/component_specs/__init__.py",
+      "sha256": "92949fd4505309fa00c05ab8ce47bb641e6e7ab0a973befcdccb86fdb6b3aa1e"
+    },
+    {
+      "path": "tools/component_specs/adapters.py",
+      "sha256": "d2473634eee20324ac3db18521520ff3af1f03dd6d45c1699bfc35379539db81"
+    },
+    {
+      "path": "tools/component_specs/app.py",
+      "sha256": "3cb2f3ff415ac5d0cb0cc397d6a8713cd7f409fea811f7d4d113e33f4f1bcf2e"
+    },
+    {
+      "path": "tools/component_specs/app_adapters.py",
+      "sha256": "c1ffc7dffd98a0842f4e361c1c1ae626c9a8e09c8218841b850a15288b1b9183"
+    },
+    {
+      "path": "tools/component_specs/auto_resume.py",
+      "sha256": "2f1eab8d34e4c5209104d2204b1caa56d7551077e78ce3d21d900647c28564e4"
+    },
+    {
+      "path": "tools/component_specs/callout.py",
+      "sha256": "dbf8f9203833c299f77921eee55e12e1e7bf470080253cfd27f02fd538aa897e"
+    },
+    {
+      "path": "tools/component_specs/fcc.py",
+      "sha256": "b92a428d1de1265af6e2f1a8c9fcc98f84decb23de24795e457aee031edee3f0"
+    },
+    {
+      "path": "tools/component_specs/fcc_adapters.py",
+      "sha256": "8c18fa511ba4072c8e6a23a9a62ab265fad6ce83a9d3d45a94e8cee07b81756e"
+    },
+    {
+      "path": "tools/component_specs/fcc_declaration.py",
+      "sha256": "c630126d0896ef7c2298cb737bfa90efd331ff58d5ccb71df6ac9b91675f6582"
+    },
+    {
+      "path": "tools/component_specs/fcc_html.py",
+      "sha256": "47b2184fb1727bf0150759ed4ad247288d1360a735272768dc06401f64695e0a"
+    },
+    {
+      "path": "tools/component_specs/inbox.py",
+      "sha256": "c8b43521005bbc627bc34166a762cd884c869b19b0bade048b3c123a8740d2c7"
+    },
+    {
+      "path": "tools/component_specs/inbox_adapters.py",
+      "sha256": "28e70bd56ab4b26d02c1b0ed8920a470142b6b3a1e2ba87bd82d0e9d5d91f752"
+    },
+    {
+      "path": "tools/component_specs/inbox_html.py",
+      "sha256": "22f1dd195f093e856ddddc1b9a320f96516f1a7e6aa098f6a9317574cc7fcc66"
+    },
+    {
+      "path": "tools/component_specs/key_combinations.py",
+      "sha256": "e7371092ec249c98be54ec2c111218db188bc98fd7269fb786fac439d5adcd61"
+    },
+    {
+      "path": "tools/component_specs/lcd_mode.py",
+      "sha256": "77c5a92ec346a1a176868cece9aefb702862aa72cf02c566fe9599666a3718c5"
+    },
+    {
+      "path": "tools/component_specs/lcd_mode_adapters.py",
+      "sha256": "1f7216378bfab118300833859bb169533db081dc5dec57a3d5aec24eb296fdce"
+    },
+    {
+      "path": "tools/component_specs/manual_table_adapters.py",
+      "sha256": "f04a1bf1f0b1db1426ceac767467c90181b3d2978eccc7d5d5c76b3c137603c7"
+    },
+    {
+      "path": "tools/component_specs/manual_tables.py",
+      "sha256": "c81a8950cfd2c1d6a5b8d6859a3d01af7f4964d4cd2201868cdb22a121d2f172"
+    },
+    {
+      "path": "tools/component_specs/model.py",
+      "sha256": "06aa31c190fc1490c99aee7646c03b006c79b4e70d1a9a7c6cc8e9a1b9c357d7"
+    },
+    {
+      "path": "tools/component_specs/operation.py",
+      "sha256": "875bfdcdcc20ac7276bae53bbac1c1782e9ed793cb97057c1f9bbb58471aa840"
+    },
+    {
+      "path": "tools/component_specs/operation_adapters.py",
+      "sha256": "866930f814195ef82766bf7434c7c60507df8c684c9fd298349678757dc3491e"
+    },
+    {
+      "path": "tools/component_specs/overview.py",
+      "sha256": "c46fbc1c7bb15a972281cba8277763962d053e81c611f05529d25d7dfa971423"
+    },
+    {
+      "path": "tools/component_specs/overview_adapters.py",
+      "sha256": "522dc2f54093e9f6ed6490e96773919b8a8ee59fab9cad1de20c478403396eda"
+    },
+    {
+      "path": "tools/component_specs/overview_html.py",
+      "sha256": "b5e8398832a06d8a20bb5496bd278a63da1bfa85ea6d7764dd651cdea4057ba1"
+    },
+    {
+      "path": "tools/component_specs/overview_instance.py",
+      "sha256": "4563cc96d90085c8eab7454553a3b3c41e532b8a937744862ff7c1a3e23e1e7b"
+    },
+    {
+      "path": "tools/component_specs/overview_instance_validation.py",
+      "sha256": "57fe7fd4a307ea737212755edf8caa116d372b86d0bdd188c0efceb6a3f445d3"
+    },
+    {
+      "path": "tools/component_specs/plain_inventory.py",
+      "sha256": "27fde4d3ab4fc41007614b813f0870a6b648f4d1eef807eb7dff44dfd9616330"
+    },
+    {
+      "path": "tools/component_specs/reference_figure.py",
+      "sha256": "cb0086034f0b21eb8473071723c8852afd5abe0639a9694b12f6d9fcb7ca69c2"
+    },
+    {
+      "path": "tools/component_specs/reference_figure_adapters.py",
+      "sha256": "390c42bf2784349fafdc0032da2b218e2f048cd8f358900d26f46ef4a500bafe"
+    },
+    {
+      "path": "tools/component_specs/reference_table.py",
+      "sha256": "48fbda1db0a40d462f3017c252e89c5526ef683eb7e7b8e36067f4bbaa787bad"
+    },
+    {
+      "path": "tools/component_specs/registry.py",
+      "sha256": "7911481d9e07a2a09647dc7761633286d0f094e42a2914253cb460de75b2720f"
+    },
+    {
+      "path": "tools/component_specs/spec_table.py",
+      "sha256": "00396f5deb7e6da730acf8f8844745ccba6871fd0f3ecf91b7d169108d9310c1"
+    },
+    {
+      "path": "tools/component_specs/theme.py",
+      "sha256": "388f7319f1f6dd3afff7dbf5f46124f6c9272c2e388cd40902516fa85bcf5f2a"
+    },
+    {
+      "path": "tools/component_specs/warranty.py",
+      "sha256": "92c31c7f75e0af54abaa546f65a65a018ace19b78ef01f367964b4a381ff9aec"
+    },
+    {
+      "path": "tools/component_specs/warranty_adapters.py",
+      "sha256": "dd690dfd4435af1161bca5fe130b769082a47dc43e52f23668f3ac0275221aed"
+    },
+    {
+      "path": "tools/component_specs/web_source.py",
+      "sha256": "f26e265af59d5ce5c6420bca2056d8c625220e6ac63c360da49abb2d6d35f30e"
+    },
+    {
+      "path": "tools/config_loader.py",
+      "sha256": "49c44c9be556fdada49847da5cdad2da98e652d5323ed176de3a6d3135291594"
+    },
+    {
+      "path": "tools/config_pages.py",
+      "sha256": "1e4c4b9d2d7feac82f355ab786c1af04efd05e35833c7c213a7b5782fdc79d8d"
+    },
+    {
+      "path": "tools/contract_assets.py",
+      "sha256": "e6af74d1ecc02835611ee177d6c40ef3981fce88414430b50940ac9c85c0ef05"
+    },
+    {
+      "path": "tools/csv_pages/__init__.py",
+      "sha256": "48dc3f1024175a9223a78a2309d80bf0eaeb9395dba3fd227d3651d9071b775b"
+    },
+    {
+      "path": "tools/csv_pages/builder.py",
+      "sha256": "13540ecbc08609a4a5ec451dd57b8c100b3229478be388947fcd0336202bc0f3"
+    },
+    {
+      "path": "tools/csv_pages/renderers.py",
+      "sha256": "3090d4bf991202e879d501ab46aefccd13dc414aa970a9f816e53ad03ba0efd8"
+    },
+    {
+      "path": "tools/csv_pages/renderers_common.py",
+      "sha256": "fdffbbd3b3c4eb7538b444a42e570aa7bd1a9e2095398e2bd9b9d9cd16d5bb3e"
+    },
+    {
+      "path": "tools/csv_pages/renderers_lcd_icons.py",
+      "sha256": "779730fb21864101ef04d5d5ecf1216ed2cbd2f01e8a9171478ecbcd433b1666"
+    },
+    {
+      "path": "tools/csv_pages/renderers_spec.py",
+      "sha256": "7173fc43958ab88e00d440bda93107d68003b268ff19fad6dff26033b26a72a9"
+    },
+    {
+      "path": "tools/csv_pages/renderers_spec_parser.py",
+      "sha256": "72b33ff3679c8f56cdb57ada7eb13cf102a67aa07fbe2c050762b2f51016851a"
+    },
+    {
+      "path": "tools/csv_pages/renderers_symbols.py",
+      "sha256": "faaac13321115688aec2acb6ccbca87da79eb99b3d3b51b15f771282ffc5790a"
+    },
+    {
+      "path": "tools/csv_pages/renderers_troubleshooting.py",
+      "sha256": "62a4e7a7688558254dd972aebe1ebc52fbd8436fc0f38005b5023adda59b213e"
+    },
+    {
+      "path": "tools/data/__init__.py",
+      "sha256": "e763445936fcaa227da02e646c5d463f707ddcee8ca67b09353b15083cfc62bc"
+    },
+    {
+      "path": "tools/data/snapshot.py",
+      "sha256": "857c8ffac6690685531958e337546d7130285d741c67e5330935ffc303c8ac93"
+    },
+    {
+      "path": "tools/data/sync_data_models.py",
+      "sha256": "3e354aa82da9ea1b18ea0702c614cd283f34bbcb1cb3a991e801530079f4866e"
+    },
+    {
+      "path": "tools/draft_engine.py",
+      "sha256": "4d9d295b39acf177d1c936444bab10af7f20765d8f2b55522e2a2c54d3a5273e"
+    },
+    {
+      "path": "tools/gen_index_bundle.py",
+      "sha256": "e5087cb0a25dac7367bcc55e731123dceba1227a18837848cb4d88eb2df9704e"
+    },
+    {
+      "path": "tools/gen_index_bundle_assets.py",
+      "sha256": "794058de6dc0c6fd79e59030e1d7ed02923a8fb5c626266f7c422fe0777f9b0c"
+    },
+    {
+      "path": "tools/gen_index_bundle_cli.py",
+      "sha256": "f44a0876ca59bab5e0e7667b569a19dc0c953648ba6fa676adc6c71767c81fd0"
+    },
+    {
+      "path": "tools/gen_index_bundle_entry.py",
+      "sha256": "223accef1a998e5826ecda324ae4efac552436fa639577f318c0271e0448b783"
+    },
+    {
+      "path": "tools/gen_index_bundle_materialize.py",
+      "sha256": "ab87f086fd4357662891652238378e78050e412212019ec7d05639144100255c"
+    },
+    {
+      "path": "tools/gen_index_bundle_models.py",
+      "sha256": "c6f3f49aba098024edeffd4169e5416072d47ce5b49d979c858a2acdac99257c"
+    },
+    {
+      "path": "tools/gen_index_bundle_page_render.py",
+      "sha256": "27e6ccce678185ed28d13e47038e289d275029c0660e53576630dbc7c40a34e9"
+    },
+    {
+      "path": "tools/gen_index_bundle_paths.py",
+      "sha256": "9f29310dd3798746e59bcb1a0c5367d830cff6cfc8db0aac26b0fde074069415"
+    },
+    {
+      "path": "tools/gen_index_bundle_plan.py",
+      "sha256": "ba119326598d3475ed43cf91d8082f0a824e9b59e595e64e96b4a4f3ef17f48b"
+    },
+    {
+      "path": "tools/gen_index_bundle_runtime.py",
+      "sha256": "07db87c0c55fed7f4d79cc62071fa38592991aab8f1203856955301ea6ac97fb"
+    },
+    {
+      "path": "tools/idml/__init__.py",
+      "sha256": "e3fe7274267d3099566a99d42047051ae3f605be78a63d6cc5bf8fb5ed6690e2"
+    },
+    {
+      "path": "tools/idml/asset_contracts.py",
+      "sha256": "d45a72c6547c1eb15d921817939e247c3baf7ef09287897e621670cc1320f921"
+    },
+    {
+      "path": "tools/idml/control_labels.py",
+      "sha256": "434f89d3fae590f224b17736badf625a9d54077228dfab51454fe05a5e110dcd"
+    },
+    {
+      "path": "tools/idml/latex_page_plan.py",
+      "sha256": "7b66db616c8e1a9c054b8a2094352a22b2319f0ce65b81c53f5a70c92726972a"
+    },
+    {
+      "path": "tools/idml/lcd_reference_profile.py",
+      "sha256": "79e9d6c5dcfd27453b66a0bbf457ee53766bda0acd87c42bd68fa0ec1f2a607e"
+    },
+    {
+      "path": "tools/idml/page_roles.py",
+      "sha256": "f9bf2fddd94c46e571a759d7ca89adbe88868facbbc80ff55bc8ad2e06bc39d4"
+    },
+    {
+      "path": "tools/idml/reference_layout_plan.py",
+      "sha256": "f3afb50928f0a11ca4a700318ef117902b51b0d8d059e35564144b8add7c7dc4"
+    },
+    {
+      "path": "tools/lang_registry.py",
+      "sha256": "fe54a9b8c2a15f9d6bb1ba18267607d7b5fabd0becd55e2e0d9b30c754564814"
+    },
+    {
+      "path": "tools/language_aliases.py",
+      "sha256": "306327df772b177a5d2d4c5a4fd02ae285450460f097d402e42353b6f18301da"
+    },
+    {
+      "path": "tools/language_block_trim.py",
+      "sha256": "c2834ea3f4360ccbb5326e0485246b340444eae1dbd79c003eb255be416cc2e7"
+    },
+    {
+      "path": "tools/lcd_table_layout.py",
+      "sha256": "4f8def9ff8f738f8e4ba4e0ea68284a47ce2f900c864622516ee9253c47fe8ac"
+    },
+    {
+      "path": "tools/localized_copy.py",
+      "sha256": "9b7c1f164ab2c0c46fb8b23b0fbe52e7eaf0e57777d6a86885613d7b5d43ef09"
+    },
+    {
+      "path": "tools/manual_copy_source.py",
+      "sha256": "74fd869bec3840b9526df364b7207ac75d58acf179c362010853a9bd556ae63a"
+    },
+    {
+      "path": "tools/manual_ir/__init__.py",
+      "sha256": "b7def9b7164ee8a76f659041d19743de29712ff398e99ebc2db4cd4ecb0feb7b"
+    },
+    {
+      "path": "tools/manual_ir/builder.py",
+      "sha256": "95e63fe04e93e8609bcb7580509e06d3ce3cefbb5b435281583b050d9a12dba0"
+    },
+    {
+      "path": "tools/manual_ir/components.py",
+      "sha256": "de4fed1ee9735cdb763e65fee7125984c6140f92934b9ad351047682d0fe2f25"
+    },
+    {
+      "path": "tools/manual_ir/document.py",
+      "sha256": "699dd73576a4d3c1e05c3597ff96fa54aed9196f0332eb70449cc6e9d63b7e9d"
+    },
+    {
+      "path": "tools/manual_ir/external_languages.py",
+      "sha256": "3c50eea4ca618ce2b89de638d28bda9137874a8ab60197e448139cb2d0a5326e"
+    },
+    {
+      "path": "tools/manual_ir/flow.py",
+      "sha256": "36b9d1c2c3f29d3754fbb8056ccedac1ea171ef8302123eb22f989f7806444b8"
+    },
+    {
+      "path": "tools/manual_ir/hashing.py",
+      "sha256": "ec6b7cfe9219aaf349b194125607364ef99784aa0ef139db84a5f21fdb787fbb"
+    },
+    {
+      "path": "tools/manual_ir/model.py",
+      "sha256": "ab08ed0fede49aeed565c5bdd28bbd904a68cc738e957e3aee92f1656808500f"
+    },
+    {
+      "path": "tools/manual_ir/serialize.py",
+      "sha256": "054372fd4d7c2fc166fa92115118f77fae372fbe9145f5b7b3828fddfa2c0fc4"
+    },
+    {
+      "path": "tools/manual_ir/source.py",
+      "sha256": "e55cdb2ae8ba181437437672703ab1c4f655867ebcf297fc312ed2a30181cd8e"
+    },
+    {
+      "path": "tools/manual_ir/validate.py",
+      "sha256": "51457cecb374d19bb62aae4323c8210adf2ae0fff00f751236ed9ac4da58c289"
+    },
+    {
+      "path": "tools/manual_ir/web_app_controls.py",
+      "sha256": "dd9d61786e58d10a091986195ae2ccc6fe86132329df6dffec36f28c31cdf861"
+    },
+    {
+      "path": "tools/manual_ir/web_app_download.py",
+      "sha256": "444f3639f7cfda287e653609650e19699cf611f0808ca8767020a6b33904a510"
+    },
+    {
+      "path": "tools/manual_ir/web_callouts.py",
+      "sha256": "dd00d890b0f707e7328de8f7e0567bac290358e62876b7080c9d39e476274f42"
+    },
+    {
+      "path": "tools/manual_ir/web_fcc.py",
+      "sha256": "eb787b59f6890d3c421c8f4e1224566a41f6657e84409bad00fc606eddcbdbe8"
+    },
+    {
+      "path": "tools/manual_ir/web_inbox.py",
+      "sha256": "8593147bc0d88e93fd29decf99430b14cf5da6ab46737b1fecc9c797c28b1c84"
+    },
+    {
+      "path": "tools/manual_ir/web_source.py",
+      "sha256": "865c934376f241008a4cc1f9128004ee02645b620b6b6fae464f0978c7d2949a"
+    },
+    {
+      "path": "tools/manual_ir/web_specs.py",
+      "sha256": "d69ea70640e77c65b0dfbcc9628fe505f7104a2a5913abeb84fa2d991e0a7bba"
+    },
+    {
+      "path": "tools/manual_ir/web_symbols.py",
+      "sha256": "91ffb76efd3cb5908f44acd68ec0d02693cc84a078bd239ac59e6e6a946271db"
+    },
+    {
+      "path": "tools/manual_ir/web_tables.py",
+      "sha256": "b99b778d061834eb4b5a37f45e1324a9865dcc7eec041f3129311fa61eca4402"
+    },
+    {
+      "path": "tools/markdown_bundle.py",
+      "sha256": "187fe75dd2e7df9697b9d6b4f9627ab9b5ad78762887b214339cd9c44b9c6d90"
+    },
+    {
+      "path": "tools/operation_artwork_mode.py",
+      "sha256": "5bd04c699a67b1b2afd9370b9efd3ba7ebfa89d538311341cfda1cb9f7237d80"
+    },
+    {
+      "path": "tools/page_contracts.py",
+      "sha256": "492dc936f4a81170fae9010eaa34a2086b41c7c6fb2aea616a82cac8c2b7fedb"
+    },
+    {
+      "path": "tools/page_manifest.py",
+      "sha256": "b4cbd1a6b0bb1a7eda392f81632686287473827bedd026c376c72b011645db92"
+    },
+    {
+      "path": "tools/page_plan/__init__.py",
+      "sha256": "d41d204a53012008d27eaea403aefddf4074be7feab785c4d078a29caf9beffa"
+    },
+    {
+      "path": "tools/page_plan/adapters.py",
+      "sha256": "c73e709286cecefe312f4cb591772db522b7ac6f619dfe1c66787e21b86407a7"
+    },
+    {
+      "path": "tools/page_plan/model.py",
+      "sha256": "cf77892d9cbcd77afb31e639e95ecf7333361d15214d0ff9c96c15080b03487f"
+    },
+    {
+      "path": "tools/page_plan/projection.py",
+      "sha256": "acc8729f3fc12075cbabae64a8be85687f2198fe82e1a17a6458c5bfe0aa2be9"
+    },
+    {
+      "path": "tools/prepared_component_coverage.py",
+      "sha256": "030c360e75a4857c4d141aa02869b4549936163259a202e65699e1e467e305c0"
+    },
+    {
+      "path": "tools/prepared_component_policy.py",
+      "sha256": "d525e6aba05c43a72478a0aa7c6b59264dcca8732c76f51b9a6f9021124338fb"
+    },
+    {
+      "path": "tools/render_contract.py",
+      "sha256": "30e041e768a2b61ecc10be2a0acbe5b86f06b0435a39dcb85dbcff3ae031a40a"
+    },
+    {
+      "path": "tools/render_contract_schema.py",
+      "sha256": "06ea648cade074e2f5375cc061dfdb72ed90ab49477ff5d3965bb2f1f8837996"
+    },
+    {
+      "path": "tools/rst_inline.py",
+      "sha256": "4a7d0244881a8965b002f0767b57f79e7d71397b4080d497fc663cf5dd152eaf"
+    },
+    {
+      "path": "tools/safe_copy.py",
+      "sha256": "f664fa97244615f4ee66b3280350def01b9368983289c0bc3490dfd807f289ad"
+    },
+    {
+      "path": "tools/script_bootstrap.py",
+      "sha256": "364fdb1fb54edb2e077ab5db9a6d22cbb30ea2fa95acd58b6e1f99bb2645bade"
+    },
+    {
+      "path": "tools/signal_words.py",
+      "sha256": "ac128675a7df2ae2be42babe6df4679852f371a7938289a24645d9e3f155b65b"
+    },
+    {
+      "path": "tools/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tools/utils/csv_fields.py",
+      "sha256": "28b60075372d9eaa1a7772d85729106c9f24bd0daf6850f3035ab091c7fbc82d"
+    },
+    {
+      "path": "tools/utils/korean_josa.py",
+      "sha256": "411394837b70a77d3c89b032f61858d9aaa2fe77e4f824dd8fcdcc32c8900237"
+    },
+    {
+      "path": "tools/utils/log.py",
+      "sha256": "e57ae5f03005967ed95b8683cc6b1622fe1e50cf17824b699c952c9a23d15916"
+    },
+    {
+      "path": "tools/utils/path_utils.py",
+      "sha256": "80d5b8baf6c6cb03fc623c3eb684b6e5e7179d17240eb7d4edea1a44a11cce7a"
+    },
+    {
+      "path": "tools/utils/spec_footnotes.py",
+      "sha256": "58039fbb71b169d80082834355c6ffb806b8a447d0484f7ff6dbdd783ed90997"
+    },
+    {
+      "path": "tools/utils/spec_master.py",
+      "sha256": "bd2683108e211fec7e95f4115c211e718eec171c8558f12a8868935b27c3d783"
+    },
+    {
+      "path": "tools/utils/spec_master_auditing.py",
+      "sha256": "4f130be99357d930a7aaf6b5d65b92e689bb8732afd823dd4075876284f60966"
+    },
+    {
+      "path": "tools/utils/spec_master_lookup.py",
+      "sha256": "0e39e10e93e492804e4db916bdf81526b3d17f5ad9b93cc8038af194fdc3c6fa"
+    },
+    {
+      "path": "tools/utils/spec_master_mapping.py",
+      "sha256": "d7ebc39ea5921cd422565aa6020837e138b19dcdf9b3196fd4631cee8e11e31d"
+    },
+    {
+      "path": "tools/utils/spec_master_repairs.py",
+      "sha256": "65167e86b03a6791b5031be62c68ebb1b8e3e2d69c1f5f519f38833e3e0f8a0a"
+    },
+    {
+      "path": "tools/utils/spec_master_row_helpers.py",
+      "sha256": "f0967465f156bf4f975abb3fc4d7ea2b4c5da9d9404d3273616094196c1d0480"
+    },
+    {
+      "path": "tools/utils/spec_master_shared.py",
+      "sha256": "233164e720ed5d39003fdf3c165a9723d1a43bea91d9bbec8c7754529afea85a"
+    },
+    {
+      "path": "tools/utils/targets.py",
+      "sha256": "a495084aa2ed5fa758c7d26dc6ab9b7fe762868ab6e873cbc243e382dfbdf99f"
+    },
+    {
+      "path": "tools/utils/variable_resolver.py",
+      "sha256": "7042f3c7a8ad2aacb6d87b5028b68d60acefbd3c25a4a1f66223dbcf21c0260d"
+    },
+    {
+      "path": "tools/web/__init__.py",
+      "sha256": "39cba33dc8fe560c2c3a92fc266404b14bc9df2ca50f72fd5898a18491a92d94"
+    },
+    {
+      "path": "tools/web/app_component.py",
+      "sha256": "f7eadf0457320e233b1b8a5ca9120609f2eec2a7bff5ea6d8da411e15303de62"
+    },
+    {
+      "path": "tools/web/app_controls.py",
+      "sha256": "d4a02e827bef0400310232920d609b3cfa0b41632ffdf3655bf4c84647b9c4a0"
+    },
+    {
+      "path": "tools/web/app_download.py",
+      "sha256": "18a7749b784f5fe9ddf28b759153998faf23136a2d07fbd02e245f665fc99903"
+    },
+    {
+      "path": "tools/web/auto_resume_component.py",
+      "sha256": "99b7c3d1d112393c963897a24e1432d046aee90c05066c7984b14df741738d9a"
+    },
+    {
+      "path": "tools/web/base_art_operation.py",
+      "sha256": "694fc59450b9f2ec6674f48a3161c72d56f546faa84d408a544e43aebd9f925e"
+    },
+    {
+      "path": "tools/web/base_art_reference.py",
+      "sha256": "e22858b0983b888f9349867690b6497a16d0c02603a2d408748baa60b206c15b"
+    },
+    {
+      "path": "tools/web/callout_alignment.py",
+      "sha256": "92047c48facfd5156b556b008c3c0900c24a6bf8318696d498dbf08a0f72362a"
+    },
+    {
+      "path": "tools/web/callout_ir.py",
+      "sha256": "105e1097ce476de238a8df4da53b16f9ba83309c40b07ed3ea895b3d60486f39"
+    },
+    {
+      "path": "tools/web/caption_frame_admission.py",
+      "sha256": "62aec0f3278fdc4f34900178775477705ae81a1c6b85d35d85112527d31e23df"
+    },
+    {
+      "path": "tools/web/component_admission.py",
+      "sha256": "271b50f85f1e887dc3fed6e4e94bcc19593d9e62e1b260b252e27f1bfe193f24"
+    },
+    {
+      "path": "tools/web/component_carriers.py",
+      "sha256": "98042be9f1abda6df1b107a21eb5779d1e6b5a14ff0cc6021f82f64f63b55a6f"
+    },
+    {
+      "path": "tools/web/composite_hashing.py",
+      "sha256": "ba34a9f03d5106eab12037dd0d7d84a6d87a6984943c9eda1ffbd0534c13e3a4"
+    },
+    {
+      "path": "tools/web/composite_manifest.py",
+      "sha256": "50183dc218f7e47b8dfa526c4710112e53438eca6042b5af1fb53a5e2a047d72"
+    },
+    {
+      "path": "tools/web/composite_presentation.py",
+      "sha256": "555781b6c3a1bd9127058e16ddbef36f2f0edb3ec7703948d9063f844e3583a9"
+    },
+    {
+      "path": "tools/web/document_assets.py",
+      "sha256": "28a8ce6981b60ce1e33d2c864077edb0708ccf030a4e7a26f0a52af4d1b18fa1"
+    },
+    {
+      "path": "tools/web/document_ir.py",
+      "sha256": "095affe6f8eae234a484f1d4e05d18c7cf5918edc58d6b24aa1429a177c8e679"
+    },
+    {
+      "path": "tools/web/embedded_components.py",
+      "sha256": "bdb93c7b559e6174898f9cf5f61daff817cc4961cfee14bec0b31426996ae804"
+    },
+    {
+      "path": "tools/web/fcc_component.py",
+      "sha256": "f78fc4585595b05e8a2a42aa343a6c6935030efea0f6f130a1ffd297ca67071f"
+    },
+    {
+      "path": "tools/web/fcc_markup.py",
+      "sha256": "16e38dd430c64b34e3dcca3e8217d9df5a7e34c09164074584d8e0a78c5447f0"
+    },
+    {
+      "path": "tools/web/figure_captions.py",
+      "sha256": "9f9386d75600ba7febb5b62d250e430aa042867b3f491e72503104e3d929bd02"
+    },
+    {
+      "path": "tools/web/frozen_ai_document.py",
+      "sha256": "a52965ac5f5cd50e6d62a260ff57364774b1b68bb195f31ec910a762ef4d409a"
+    },
+    {
+      "path": "tools/web/frozen_ai_flow.py",
+      "sha256": "7fef5636eb3fde5e8babc10c08e7089452f855541e643e023c5edc183d3474f1"
+    },
+    {
+      "path": "tools/web/frozen_ai_media_components.py",
+      "sha256": "67112d8abeff8c78a8d8d013d3daeabead6b02754ec5b068a555b5899ef7264a"
+    },
+    {
+      "path": "tools/web/frozen_ai_source.py",
+      "sha256": "68548a1f99b701ce7ad4d041ed77a73e3c6e7a65cd56e939c8020dd3880bce94"
+    },
+    {
+      "path": "tools/web/frozen_ai_table_components.py",
+      "sha256": "cdd624a806a1d168eb3770439f2dbe7f8634974e5fa537b37dc5b654f3b5d04b"
+    },
+    {
+      "path": "tools/web/frozen_ai_web.py",
+      "sha256": "9dab06dde0048e8f598d2ef2061ffc231a0910904bf0a7ef4109d4c198ace5c5"
+    },
+    {
+      "path": "tools/web/frozen_web_component_coverage.py",
+      "sha256": "51673738ed8aeaf8d6daad581384be94ad5c9fe1ccd0b663e3960caec0b67d8d"
+    },
+    {
+      "path": "tools/web/inbox_component.py",
+      "sha256": "e70ac1440aaff9a65adb4a40c978d7e288ff5fa671b49f5d74f03155f391cfc7"
+    },
+    {
+      "path": "tools/web/key_combinations_component.py",
+      "sha256": "25df58a8cb28db1660df6f023b651ca7137ce62b5d35506aa2d2e323a65082c3"
+    },
+    {
+      "path": "tools/web/language_inventory.py",
+      "sha256": "4148db03c31148e82c2f84166913e010802bcdfb93b4c72fd7fc1d33907e29bb"
+    },
+    {
+      "path": "tools/web/language_release_evidence.py",
+      "sha256": "a24b9f2780a04a741f276844fdfb1f8c90f35192a1e3dafeaa530b8851120bc6"
+    },
+    {
+      "path": "tools/web/lcd_component.py",
+      "sha256": "f20eace9623c8bbadcff4e107545ef5aa578b05783e4c15d87beb63be0fd8e20"
+    },
+    {
+      "path": "tools/web/lcd_mode_component.py",
+      "sha256": "2bc5038191826f757ed537697a66791e71621cc97cafd8677422e5112569e16e"
+    },
+    {
+      "path": "tools/web/manual_table_components.py",
+      "sha256": "746e5e4e5cf2651b4b7acc0764101a1ade509af571c2150c378fc1efaddf2805"
+    },
+    {
+      "path": "tools/web/operation_component.py",
+      "sha256": "8f3183bcf5dc7ded78d3d187e81ed417fc4b5f5ace7815f5e77ca6963cb70ef0"
+    },
+    {
+      "path": "tools/web/overview_component.py",
+      "sha256": "60f6a9ff3562bbf5ef1383cc1c8963f5f7937e2123dd8e07633ff40895bac288"
+    },
+    {
+      "path": "tools/web/prepared_style_audit.py",
+      "sha256": "394ff8906cd4ca793f55a1bf931bceedcc8d98cefa0e5be7e2ae7b4e00e347dc"
+    },
+    {
+      "path": "tools/web/presentation.py",
+      "sha256": "f4c2b7c2b3f22ef62a763406f1d2333e41ad9c23f9c70c2ad6bf1d52933df1d6"
+    },
+    {
+      "path": "tools/web/presentation_contract.py",
+      "sha256": "ccf72919137a37bf7071950f7c36e3d4aafee805a89b203db0e71f9da2123825"
+    },
+    {
+      "path": "tools/web/reference_components.py",
+      "sha256": "273b67a7ccb1bf431d5e4e46bf519c5617a30d1c158da60125346ecd6cd8def0"
+    },
+    {
+      "path": "tools/web/reference_figure_component.py",
+      "sha256": "c81accfb2d13d9961c6b28d0b383fde306574f9e760fa42f9c40e1c846c4418b"
+    },
+    {
+      "path": "tools/web/reference_table_component.py",
+      "sha256": "3aa8ba8dfe6cbe635f12aff63b2b59e78bb5b7b22374943ab978e960891217eb"
+    },
+    {
+      "path": "tools/web/spec_component.py",
+      "sha256": "c5bd8dae11f74ab71d851facfef0639d46a0288da59c1c4df56ef95855313895"
+    },
+    {
+      "path": "tools/web/stylesheets.py",
+      "sha256": "804d410de026380a89b986c89ec9772a12ad0d7eb1b204ee6b7d3ea43e948fc3"
+    },
+    {
+      "path": "tools/web/symbol_components.py",
+      "sha256": "3c1f11c6d37e9bc567fc5643caa1a27d07c5fd46a6b525d3fe28cdc9e9535668"
+    },
+    {
+      "path": "tools/web/symbol_pairs.py",
+      "sha256": "d4ad4248fa57368629d9ca4645bee10dca3871e258cf617bf31ee304fc26e5b2"
+    },
+    {
+      "path": "tools/web/table_ir.py",
+      "sha256": "df46f8b20eb52808ef61d19a3c57d1877e4544e092a1f23046a0e45d4eac10af"
+    },
+    {
+      "path": "tools/web/troubleshooting_component.py",
+      "sha256": "7a88f435cfe568b277ff07726a26d1499a4d1ba98c08d3282d5520b84210113a"
+    },
+    {
+      "path": "tools/web/warranty_component.py",
+      "sha256": "eed66266702da8942a02927d2012ccdc7410bd0a5899fe7b71abf06d5a7adb4a"
+    },
+    {
+      "path": "tools/word/__init__.py",
+      "sha256": "3b49c3055d5aca34188eab27d9fb0ce8f57ce8eb32c779ff3fe2c95805b9d9ec"
+    },
+    {
+      "path": "tools/word/bundle_common.py",
+      "sha256": "973fed3d955d1b20a7ec0e36a4e90cc14056cc3c2dc761d8fc89e807098db723"
+    },
+    {
+      "path": "tools/word/bundle_docx_pandoc.py",
+      "sha256": "b6c5227d434d6b7089fc74f40b807bffd23beea6082aeb2c28a2e4958b5e4bb7"
+    },
+    {
+      "path": "tools/word/bundle_html.py",
+      "sha256": "e7dbfa32e562ffec5c539d0bce1f75033554736a363245b75a1b481fdc35dad0"
+    },
+    {
+      "path": "tools/word/bundle_html_images.py",
+      "sha256": "97b10402b6c3d48154f7700dba8f2f8ba9b3c09cbb449d69a71607ebd0cd81df"
+    },
+    {
+      "path": "tools/word/bundle_html_models.py",
+      "sha256": "e97e0eb02f279b4b3e5914813e94499240635c728a6de08b0ec84098298509f1"
+    },
+    {
+      "path": "tools/word/bundle_html_only.py",
+      "sha256": "682e6e1f737653735a770922c55be598e3a07fb198e1d7bc61738c216e8399f7"
+    },
+    {
+      "path": "tools/word/bundle_html_render.py",
+      "sha256": "14ae6c809d06169ccae996f84a9ae6c0db6a86348287349eef6b793323a3406a"
+    },
+    {
+      "path": "tools/word/bundle_html_rewrite.py",
+      "sha256": "578340fdfc9fc6a20c95441b154c77e6d47d8d88fb65a600fead1ba52cc0fa00"
+    },
+    {
+      "path": "tools/word/inbox_component.py",
+      "sha256": "c2e81e58dd10d39952e0d6e0b50cbcc5a748b8c3fba1ad816c6c0e63063ba6d3"
+    }
+  ],
+  "derivation_chain": {
+    "path": "source/derivation_chain.json",
+    "sha256": "eec16c584e00b0a45e1a6e05e1b0b42823e6bf9110f7e4fa6ffc88865650bcd6",
+    "original_input_hash_matches_receipt": true,
+    "single_language_output_hash_matches_receipt": true
+  },
+  "symbol_asset_admission": {
+    "schema_version": "auto-manual-symbol-asset-admission/v1",
+    "locales": {
+      "en": [
+        {
+          "drawing_indices": [
+            5441,
+            5442,
+            5443,
+            5444,
+            5445
+          ],
+          "glyph_bbox": [
+            3033,
+            1857,
+            3059,
+            1881
+          ],
+          "caption_bbox": [
+            3080,
+            1858,
+            3178,
+            1878
+          ],
+          "row_bbox": [
+            3029,
+            1855,
+            3179,
+            1882
+          ],
+          "caption_text": "The position for connecting the protection ground cable.",
+          "physical_page": 1,
+          "caption_sha256": "741a1f79cbe957a3cae251a047a427d9bc4d3e05977cd9e200fed2f445335998",
+          "asset_ref": "assets/symbol-protective-ground.svg",
+          "asset_sha256": "09fd8ebd72b333fca815548d116746b3d4d8f96e7652a7e3ecf9e45c1758d50e",
+          "shared_symbol_key": "protective-ground/circle-jats05a-native-f11037ba"
+        },
+        {
+          "drawing_indices": [
+            1632,
+            1633,
+            1634
+          ],
+          "glyph_bbox": [
+            3031,
+            1883,
+            3059,
+            1908
+          ],
+          "caption_bbox": [
+            3080,
+            1884,
+            3178,
+            1908
+          ],
+          "row_bbox": [
+            3029,
+            1882,
+            3179,
+            1910
+          ],
+          "caption_text": "Caution! Risk of danger. Failure to observe the warning messages may result in injury.",
+          "physical_page": 1,
+          "caption_sha256": "fb50b8bb41b56da7352e73d283d3c19285df5a9263050d4448565d349f87b8bf",
+          "asset_ref": "assets/symbol-danger.svg",
+          "asset_sha256": "d5068b08ba9ab33ccb06254e19e242bbffb432e9d463fa25bf475f5aa98d6957",
+          "shared_symbol_key": "warning/native-jats05a-f11037ba"
+        },
+        {
+          "drawing_indices": [
+            5225,
+            5226,
+            5227
+          ],
+          "glyph_bbox": [
+            3191,
+            1857,
+            3218,
+            1881
+          ],
+          "caption_bbox": [
+            3234,
+            1858,
+            3337,
+            1881
+          ],
+          "row_bbox": [
+            3189,
+            1855,
+            3339,
+            1882
+          ],
+          "caption_text": "Refer to the operation instructions.",
+          "physical_page": 1,
+          "caption_sha256": "beb9805f4e2701f73ef2136155ad8a088a791ea19b60bcdd767d1e6ccb0a223a",
+          "asset_ref": "assets/symbol-read-instructions.svg",
+          "asset_sha256": "1d2087064f92538d3b0762607056ac268f1d1c24e8f446c66626ac35c4e43584",
+          "shared_symbol_key": "read-manual/book-information"
+        },
+        {
+          "drawing_indices": [
+            5222,
+            5223,
+            5224
+          ],
+          "glyph_bbox": [
+            3191,
+            1883,
+            3218,
+            1908
+          ],
+          "caption_bbox": [
+            3234,
+            1884,
+            3337,
+            1908
+          ],
+          "row_bbox": [
+            3189,
+            1882,
+            3339,
+            1910
+          ],
+          "caption_text": "Caution! Risk of electric shock.",
+          "physical_page": 1,
+          "caption_sha256": "c29f0e400adf3547c38401a625a52b0f1c26fee852a8d466b65f9c54e073a768",
+          "asset_ref": "assets/symbol-electric-shock.svg",
+          "asset_sha256": "a76bd208ea017906cdcb5624307cdf4b4bb092816d45ef3943a4b3367c837d3f",
+          "shared_symbol_key": "electric-shock/bolt-triangle-tinted"
+        }
+      ]
+    }
+  },
+  "generation_tools": {
+    "native": {
+      "engineering_git_sha": "24ce040c20475f901188df409bcaaf428b557317",
+      "native_svg_py_sha256": "71ebda0955bdb920e948f85a3173e21f3f5f3b0e1989078ac3a189783c1b9f2b",
+      "method": "Existing native_symbol_svg on exact unchanged original native page and declared drawing_indices; candidate is never substituted for original authority."
+    },
+    "svg_cleanup": "source/svg_cleanup_tool.json",
+    "native_fresh_gate_uses_current_engineering_repo_separately_from_frozen_render_dependencies": true
+  },
+  "layout_revision": {
+    "supersedes_source_package": "manual_sources/JA-TS05A-INSTALL/US/en/git-20261118-c777011a-install-web-r1",
+    "source_commit": "82e5625b09ac45c73f48db27003d7093199ee686",
+    "operator_authority": "2026-11-18 chat: batch-wide oversized small figures and phone artwork correction; all original source/history remains local only",
+    "source_stylesheet": "source/geometry.css",
+    "figure_max_widths": {
+      "led-panel": "28rem",
+      "grid-lugs": "24rem",
+      "backup-distribution-lugs": "22rem",
+      "backup-plug-lugs": "22rem",
+      "load-output-lugs": "24rem",
+      "app-store-badges": "14rem",
+      "app-download-qr": "9rem",
+      "app-iot-button": "24rem",
+      "app-add-device": "16rem",
+      "app-backup-reserve": "36rem",
+      "app-ups": "36rem",
+      "app-storm-countdown": "32rem"
+    },
+    "original_assets_content": "all exact bytes unchanged; original PDF local clone, same existing LFS oid; original troubleshooting source-note preserved",
+    "local_only": true,
+    "validation": "source/layout_revision_validation.json"
+  },
+  "route": "JA-TS05A-INSTALL/US/en/md",
+  "legacy_default": true,
+  "publish_target": {
+    "route": "JA-TS05A-INSTALL/US/en/md",
+    "manual": "manual_jats05ainstall_us_en.md",
+    "language_scope": "single",
+    "legacy_default": true,
+    "legacy_route": "JA-TS05A-INSTALL/US/md",
+    "legacy_aliases": [
+      "manual_jats05ainstall_us_en"
+    ]
+  },
+  "source_note_removals": [
+    {
+      "block_id": "p30_installation_issues:block-0006",
+      "id": "ATS-INSTALL-P30-NOTE-REMOVED",
+      "operator_decision": "2026-11-30 operator: 「按最新 PDF 更新这几本网页」「2 删+ 去掉」 -- remove the two editorial NOTE boxes; keep the affected rows as printed. Supersedes the NOTE part of the 2026-11-18 choice 「保留原文，并注明原稿问题」.",
+      "page_id": "p30_installation_issues",
+      "physical_page": 30,
+      "removed_text": "NOTE — Source PDF note: The Load Circuit Identification row repeats the preceding routing solution in the original PDF. The wording is retained as printed.",
+      "source_issue": "ATS-INSTALL-P30-REPEATED-SOLUTION",
+      "status": "operator-approved"
+    },
+    {
+      "block_id": "p31_operations_app_alerts:block-0005",
+      "id": "ATS-INSTALL-P31-NOTE-REMOVED",
+      "operator_decision": "2026-11-30 operator: 「按最新 PDF 更新这几本网页」「2 删+ 去掉」 -- remove the two editorial NOTE boxes; keep the affected rows as printed. Supersedes the NOTE part of the 2026-11-18 choice 「保留原文，并注明原稿问题」.",
+      "page_id": "p31_operations_app_alerts",
+      "physical_page": 31,
+      "removed_text": "NOTE — Source PDF note: Some corrective measures contain duplicated or concatenated wording in the original PDF. These entries are retained as printed.",
+      "source_issue": "ATS-INSTALL-P31-CONCATENATED-TEXT",
+      "status": "operator-approved"
+    }
+  ],
+  "revision_of": {
+    "version": "git-20261118-c777011a-install-web-r2",
+    "git_ref": "03d7a8359c74e469cf624392251d1dfd70b7f238",
+    "git_ref_note": "Local-only source commit, not present in any remote (code-as-doc/reviews/single_language_web_batch_2026-11-18.md).",
+    "stored_bundle": {
+      "repository": "Bingboom/Hello-Docs",
+      "commit": "8eb906d7288c9ff9bd38cc9c760f60fa257cda6a",
+      "last_changed_in": "8eac7bd2760e3b55ffe428d13d6fd19b24899efb",
+      "path": "docs/publish/sources/web/JA-TS05A-INSTALL/US/en/md"
+    },
+    "stored_manifest_sha256": "9c2a191a5de0bdb7c92d5f133b58cf6bba554b4c7ff81152ea308460f9ee71e0",
+    "provenance": "base/provenance.json"
+  },
+  "change_scope": {
+    "removed": [
+      "ATS-INSTALL-P30-NOTE-REMOVED (physical page 30)",
+      "ATS-INSTALL-P31-NOTE-REMOVED (physical page 31)"
+    ],
+    "native_copy_changed": false,
+    "artwork_changed": false,
+    "other_blocks": "byte-identical payloads and hashes to the published r2 IR"
+  },
+  "source_files_not_in_git": {
+    "note": "Neither source PDF is committed; both resolve through external-source pointers (published_docs, approved by the operator 2026-12-01).",
+    "pointers": [
+      "source/original.pdf.source-pointer.json",
+      "source/single_language.pdf.source-pointer.json"
+    ],
+    "original_source": "f11037ba531ce334a630227ec4e5554248aa56967d600f1f7cbf1b70ca034e53",
+    "derived_single_language_source": "c777011ae93931fbd9e17dc73de997ff78bec768b82d449295d4507bc55cbd84"
+  },
+  "validation_boundary": "Stored-bundle byte verification against provenance and the r2 receipt, cold derivation and replay parity, prepared-document shared-style admission, strict Sphinx and 1280/390 browser renders of the troubleshooting section."
+}

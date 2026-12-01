@@ -922,6 +922,11 @@
         }
       }
     },
+    "data/manual_sources/JBP-1000B-SIL/US/git-20261130-7afcb2a1-en-note-removed": {
+      "approval": "operator chat 2026-11-30 (MA row to be added by coordinator)",
+      "registered": "2026-11-30",
+      "known_drift": {}
+    },
     "data/manual_sources/JBP-3600A/JP/ja/git-20261014-56860f2f": {
       "approval": "MA-303（见 source/approval.json）",
       "registered": "2026-10-19",
@@ -5472,6 +5477,11 @@
       "registered": "2026-11-12",
       "known_drift": {}
     },
+    "manual_sources/JA-TS05A-INSTALL/US/en/git-20261130-c777011a-install-web-r3": {
+      "approval": "operator chat 2026-11-30 (MA row to be added by coordinator)",
+      "registered": "2026-11-30",
+      "known_drift": {}
+    },
     "manual_sources/JBP-1000A/US/en/git-20261113-a69ce9e1-m000575": {
       "approval": "review candidate; no release authorization",
       "registered": "2026-11-13",
@@ -5773,6 +5783,11 @@
       "registered": "2026-11-03",
       "known_drift": {}
     },
+    "manual_sources/JE-1000E-SIL/US/en/git-20261130-0f03a8a3-source-conversion": {
+      "approval": "operator chat 2026-11-30 (MA row to be added by coordinator)",
+      "registered": "2026-11-30",
+      "known_drift": {}
+    },
     "manual_sources/JE-1000E-WH/JP/ja/git-20261008-efb663e3": {
       "approval": "存量：2026-10-19 建档前已入库，批准依据未逐包回溯",
       "registered": "2026-10-19",
@@ -5944,6 +5959,11 @@
     "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed": {
       "approval": "存量：2026-10-19 建档前已入库，批准依据未逐包回溯",
       "registered": "2026-10-19",
+      "known_drift": {}
+    },
+    "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion": {
+      "approval": "operator chat 2026-11-30 (MA row to be added by coordinator)",
+      "registered": "2026-11-30",
       "known_drift": {}
     },
     "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013": {
@@ -12164,6 +12184,11 @@
     "manual_sources/JHP-2000A/US/en/git-20261110-5b60448e-layout-fixes": {
       "approval": "Operator screenshot-directed layout repair 2026-11-10; review candidate only, no merge or publication grant",
       "registered": "2026-11-10",
+      "known_drift": {}
+    },
+    "manual_sources/JHP-2000A/US/en/git-20261130-ca2e2a73-m000427-release": {
+      "approval": "operator chat 2026-11-30 (MA row to be added by coordinator)",
+      "registered": "2026-11-30",
       "known_drift": {}
     },
     "manual_sources/JHP-3000D/US/en/git-20261103-34fedc15-source-alignment-release": {

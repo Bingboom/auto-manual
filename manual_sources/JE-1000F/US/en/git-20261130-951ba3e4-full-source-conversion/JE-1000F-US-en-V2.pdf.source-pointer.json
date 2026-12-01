@@ -1,0 +1,15 @@
+{
+  "schema_version": "external-source-pointer/v1",
+  "storage_role": "published_docs",
+  "file_name": "JE-1000F-US-en-V2.pdf",
+  "sha256": "951ba3e4d234f2f39162e04df3baaa97a47ba59bf40e98f1f02d1eaa6798984d",
+  "size_bytes": 4622489,
+  "feishu": {
+    "table_id": "tbljbjaXaTD6V9PO",
+    "record_id": "reczz28Sj9nxxBKS",
+    "field_name": "单语言",
+    "file_token": "MrUabOOabo5YQdxugdYc0u9lnH5"
+  },
+  "local_relpath": "JE-1000F-US-en-V2.pdf",
+  "notes": "Feishu-verified 说明书转网页 单语言 attachment 【Jackery Explorer 1000】说明书-EN.pdf (child material 16-0102-000404); token bytes verified by the coordinator 2026-12-01."
+}

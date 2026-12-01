@@ -1,0 +1,1563 @@
+{
+  "schema_version": "auto-manual-frozen-web-source/v1",
+  "target": {
+    "model": "JHP-2000A",
+    "region": "US",
+    "languages": [
+      "en"
+    ],
+    "technical_version": "git-20261130-ca2e2a73-m000427-release",
+    "printed_manual_version": "V2"
+  },
+  "original_source": {
+    "filename": "JHP-2000A-US-en-16-0102-000427.pdf",
+    "operator_filename": "16-0102-000427_Jackery_HomePower_2000_Plus_EN.pdf",
+    "sha256": "ca2e2a73ec9a7edefb22f131c192ab9f631b37cf2a8c7caac75dc1a96a84e3c6",
+    "size": 3172367,
+    "page_count": 24,
+    "printed_version": "V2",
+    "text_layer": false,
+    "pdf_title": "16-0102-000427 Jackery HomePower 2000 Plus EN"
+  },
+  "design_original": {
+    "filename": "16-0102-000349 Jackery HomePower 2000 Plus V2 Portable Power Station User Manual 电子版说明书.pdf",
+    "sha256": "08bccf09606e37698d88bbe353843b99741fbe80858cf907d94021fc8330a82d",
+    "size": 21430104,
+    "page_count": 64,
+    "stored_in_package": false,
+    "role": "the record's 说明书文件 attachment: the V2 electronic edition (电子版说明书; English pp. 1-23, French pp. 24-43, Spanish pp. 44-63, back cover p. 64; Adobe Illustrator 30.4, with text layer), not the print master. Identity reference only, not a Web input. Its English text layer was compared line by line with the authoritative PDF: no English wording difference; only the TOC differs (it also lists the French and Spanish sections) and the back-cover address block sits on its last page."
+  },
+  "base_record": {
+    "base": "WGVwb2HctauRi7sEiKqcIzTRn1c",
+    "table": "tbljbjaXaTD6V9PO (说明书转网页)",
+    "record_id": "reczz28SlRGJgwo3",
+    "material_number": "16-0102-000427",
+    "customer_model": "JHP-2000A",
+    "read_only": true
+  },
+  "physical_page_map": {
+    "print_cover": 1,
+    "preface": 2,
+    "toc": 3,
+    "en_body": [
+      4,
+      23
+    ],
+    "back_cover": 24
+  },
+  "web_roots": {
+    "en": "web/en"
+  },
+  "route": "JHP-2000A/US/en/md",
+  "source_authority": "16-0102-000427 「16-0102-000427_Jackery_HomePower_2000_Plus_EN.pdf」 (说明书转网页 record reczz28SlRGJgwo3), supersedes 16-0102-000349 for this route by operator instruction 2026-11-30. Outlined text: unchanged lines keep the reviewed 16-0102-000349 transcription after a page-by-page comparison; changed lines were read on 300/1200 dpi renders. All model facts come from this PDF.",
+  "operator_instruction": "2026-11-30, after the US English PDF-vs-Web audit: 「按最新 PDF 更新这几本网页」; 2026-12-01 after the 1280/390 renders: 「1 通过 2 可以 3 保留 4 保留 5 接受 授权合入」.",
+  "reference_editions": [
+    "manual_sources/JHP-2000A-RC/US/en/git-20261027-e27d4db5",
+    "data/manual_sources/JHP-3600A/US/git-20261012-541ca8a5-reviewed"
+  ],
+  "live_bitable_dependency": false,
+  "phase2_enrolled": false,
+  "legacy_default": true,
+  "publication_status": "operator-authorized-git-only-release",
+  "build_boundary": "JHP-2000A US is not a phase2 target. build_content.py binds the transcription to shared ComponentSpecs; rebuild.py replays them through manual-ir/v2 and the shared Web/MyST pipeline with the prepared-document shared-style gate and symbol admission.",
+  "repo_inputs": [],
+  "inputs": [
+    {
+      "path": "JHP-2000A-US-en-16-0102-000427.pdf.source-pointer.json",
+      "size": 697,
+      "sha256": "2b5ee3139d090825a2b04343e2e983de73998b7ddc9dcdf2a3ac5470883cf1b5"
+    },
+    {
+      "path": "README.md",
+      "size": 3063,
+      "sha256": "b243e8e68e21a51bc230e96eb05fea84db6978cdb3d1308763d38f7e30da2fd6"
+    },
+    {
+      "path": "assets/ac-output.png",
+      "size": 109179,
+      "sha256": "6fec1ac22203336f113f8c4391e4fb50deec5fa0d3d5380785492e3d29546538"
+    },
+    {
+      "path": "assets/app-add.png",
+      "size": 44245,
+      "sha256": "cd34978e05167fe11e7c5d8669a847653e3e21895c8a639c1dfdfa5c0b8f36c2"
+    },
+    {
+      "path": "assets/app-panel.png",
+      "size": 22376,
+      "sha256": "df9ae0c22d084f1a2a3a898f0f90bbc6c3316f9740b8c441a34eb7653d0359a9"
+    },
+    {
+      "path": "assets/app-qr.png",
+      "size": 18551,
+      "sha256": "f8fe05d56d7f347b2a9f617fa05d78a327614f5e5193d6144d204f3c4920e72f"
+    },
+    {
+      "path": "assets/app-results.png",
+      "size": 60148,
+      "sha256": "cb89cee1b1e2aaf590158076889ef0decc53fa44cc61e8c4f2cb9d19ff7bee32"
+    },
+    {
+      "path": "assets/app-store.png",
+      "size": 9190,
+      "sha256": "705497e4343cbce908f2cd8b3eab5f7ffebbe1f2dae0ce6cbcf9986b58d3f7a3"
+    },
+    {
+      "path": "assets/battery-accessories.png",
+      "size": 25540,
+      "sha256": "ec0434ada813c38c59c2dedff5bac25979d83954fa056c7460956dbe232626a6"
+    },
+    {
+      "path": "assets/battery-stack.png",
+      "size": 105024,
+      "sha256": "553028a759833a3aec95a848197e350b64fb2c588f1a10631986496cf5d3e72d"
+    },
+    {
+      "path": "assets/button-ac1.svg",
+      "size": 2211,
+      "sha256": "026012f257d1b0cfccf88cec4d956c2f1c3cbcb1e775b7c1eadc619562749043"
+    },
+    {
+      "path": "assets/button-dc-usb.svg",
+      "size": 2936,
+      "sha256": "3355388bad2221362a63dfad0c04fb9c15f521866166144cd3a644bde14e5864"
+    },
+    {
+      "path": "assets/button-light.svg",
+      "size": 4583,
+      "sha256": "7a231b162a2c5f5ec573d4d4853f34d92f4e462e0df9ae3064dbd02787c9d885"
+    },
+    {
+      "path": "assets/button-power.svg",
+      "size": 2319,
+      "sha256": "457285c35d6deb52a01bf2e86a430cdbbd1553299a6eac652a372427bfa6c2ed"
+    },
+    {
+      "path": "assets/charging-ac.png",
+      "size": 100716,
+      "sha256": "125c36e551d7b8240c7271e6ad7849ee49f6926d559ce628e1d43eba50b4be8d"
+    },
+    {
+      "path": "assets/charging-car.png",
+      "size": 160262,
+      "sha256": "399e454699e9aa99ed22a228902e0eeed5afa678755853d70825efd3c5c1432b"
+    },
+    {
+      "path": "assets/charging-solar.png",
+      "size": 242308,
+      "sha256": "7ed22e7ab60b37b01535b46579f968bc652729e2ab691363c7e61ba054dc09c4"
+    },
+    {
+      "path": "assets/dc-usb-output.png",
+      "size": 120664,
+      "sha256": "23dcd40ef96c7d8e454a4ea10aafedb2b0df898f8d85143222e3adcb1eb50b33"
+    },
+    {
+      "path": "assets/energy-saving.png",
+      "size": 113911,
+      "sha256": "28bf22e153ba1a9b08aff692c5574dc0879ff4ab73d278bc1dd7e5b41af6762e"
+    },
+    {
+      "path": "assets/fcc-mark.svg",
+      "size": 1927,
+      "sha256": "eeb4731c3bf989a31adc56b161f96690332624f7c8649f16a0d17a1d7eb743fe"
+    },
+    {
+      "path": "assets/inbox-cable.png",
+      "size": 5164,
+      "sha256": "d0ff7ad9f6d444508d20f5684ca31fa61ab933e9582055a6eef445c4f632fec8"
+    },
+    {
+      "path": "assets/inbox-documents.png",
+      "size": 2427,
+      "sha256": "c00bb31cc79085b714ad06708672c1826e8807af8ce2c3e4eac972f7106ad7e6"
+    },
+    {
+      "path": "assets/inbox-unit.png",
+      "size": 9305,
+      "sha256": "1c8016f0921cddc9472f5ffa52e3f2ce51e47ed1592c6e52d730ecb22e9f9523"
+    },
+    {
+      "path": "assets/inbox-usb-c-cable.png",
+      "size": 4641,
+      "sha256": "7df89f2c1f7b55199479e778c50eeb840390e6e216b749162902ac126a5911ae"
+    },
+    {
+      "path": "assets/lcd-ac-power.svg",
+      "size": 40265,
+      "sha256": "3f94c9fd8da2838f7045a9fa6bf8d4323e49c89f2e902568090cdee45af4b54a"
+    },
+    {
+      "path": "assets/lcd-ac-wall-charging.svg",
+      "size": 20856,
+      "sha256": "98bb2b1e0b450c2aba9ed67dc8720143e0842926a508cc58a1d78dd7d097901d"
+    },
+    {
+      "path": "assets/lcd-battery-power.svg",
+      "size": 47580,
+      "sha256": "463a1423db307feeb0045dbe94a9844b65ffcde9977db8de1c5993c046469aa4"
+    },
+    {
+      "path": "assets/lcd-battery-saving.svg",
+      "size": 79735,
+      "sha256": "62aed02141aeb524018912255695791d15fad5284d9fa7278519c9740f708da3"
+    },
+    {
+      "path": "assets/lcd-bluetooth.svg",
+      "size": 74124,
+      "sha256": "90a33061760cdab8805f469402b6626853cd2c0601e369f7456311fd2ea1307a"
+    },
+    {
+      "path": "assets/lcd-car-charging.svg",
+      "size": 21190,
+      "sha256": "edfa039bb25ab255780d5f878858dce6d80718120c48dc966935f95a38e6a4ea"
+    },
+    {
+      "path": "assets/lcd-charging-plan.svg",
+      "size": 98187,
+      "sha256": "0ed7eacc074d1516e347043115f76c449995dda1bc21105a466a0adf22531c7b"
+    },
+    {
+      "path": "assets/lcd-charging-power-limit.svg",
+      "size": 20152,
+      "sha256": "6d7c907187b1b0ea97bd670c6b3a90155af16e7591846285c288e6e2f2c14db3"
+    },
+    {
+      "path": "assets/lcd-connected-batteries.svg",
+      "size": 18259,
+      "sha256": "c9441adcd69a6dad8ccbe7c252aad8f2842730b3e40b2d34ecabd99eb5945286"
+    },
+    {
+      "path": "assets/lcd-discharge-timer.svg",
+      "size": 17849,
+      "sha256": "53df7605349e05193b7f7bc2ff31293cf4167124e00cd95928172eb93f2331ff"
+    },
+    {
+      "path": "assets/lcd-energy-saving.svg",
+      "size": 18589,
+      "sha256": "c4610562ac824c0353f3279259d4bb26db71175f6c2bb1131fba18b76cbb2b2b"
+    },
+    {
+      "path": "assets/lcd-fault-code.svg",
+      "size": 48598,
+      "sha256": "4be378f0248b6d1faa6dab9b8c3237952bf248b73bc11d63d1cd3ab91c88fff0"
+    },
+    {
+      "path": "assets/lcd-high-temperature.svg",
+      "size": 19192,
+      "sha256": "221525284964ff56e3e1378c762d383f2422b448146344565c0d8397859e816e"
+    },
+    {
+      "path": "assets/lcd-input-power.svg",
+      "size": 99046,
+      "sha256": "30441e8c3690c5ff96ea18c58e05b6f224697783d63e04052cf4a8dbfa4c3660"
+    },
+    {
+      "path": "assets/lcd-low-battery.svg",
+      "size": 750,
+      "sha256": "386af7c839615aca02f89eb76e60e8ecbee75679eac500349e944dfce1523841"
+    },
+    {
+      "path": "assets/lcd-low-temperature.svg",
+      "size": 19189,
+      "sha256": "1e7e9414dbff27921c1be77b5d87757edda199b922c37f2c02e71b751f7e2dc3"
+    },
+    {
+      "path": "assets/lcd-map.png",
+      "size": 69135,
+      "sha256": "c6afba4efc01002d910a2a868fa169cb72546126b098c1197481f9e12f8f6716"
+    },
+    {
+      "path": "assets/lcd-output-power.svg",
+      "size": 45321,
+      "sha256": "d7610ab6fac80a2cfc25560f23a0f7e991dc80c9d7b8be8d995f379a69c23e9e"
+    },
+    {
+      "path": "assets/lcd-output-voltage-frequency.svg",
+      "size": 23386,
+      "sha256": "42299faa81e2c3e27822c226ddb7c7a77b5d6745c0fd64ff83dbbe729a83311a"
+    },
+    {
+      "path": "assets/lcd-quiet-charging.svg",
+      "size": 9664,
+      "sha256": "b2e9476117ef2438af6cfae5211f84ec47f28eca91c44a6f21999a097a61f22d"
+    },
+    {
+      "path": "assets/lcd-remaining-battery-percentage.svg",
+      "size": 53348,
+      "sha256": "4c193d86cf13bc2f9b41a3da4a1dee9af7427976c5039115a2641aa3b7c283d7"
+    },
+    {
+      "path": "assets/lcd-remaining-charge-time.svg",
+      "size": 96544,
+      "sha256": "65a7ad2a1b4bfb353872fc4ed429c86b206337928bc55166424eb186260a15dd"
+    },
+    {
+      "path": "assets/lcd-remaining-discharge-time.svg",
+      "size": 48483,
+      "sha256": "24f44a724c11c7d63aeb242b56e9ccf9e62b584046cd3f1f63d06bd4ae2e5e9e"
+    },
+    {
+      "path": "assets/lcd-screen.png",
+      "size": 30520,
+      "sha256": "dfe151b665099ef6017b85fed98b3d9d8309baf3a0eeaf5156a7dac519b102be"
+    },
+    {
+      "path": "assets/lcd-self-powered.svg",
+      "size": 76313,
+      "sha256": "6264e35ea700fb8ec93473700101202e7d5548ebd7e80bf4e9ebd3907b20aaf4"
+    },
+    {
+      "path": "assets/lcd-solar-charging.svg",
+      "size": 21382,
+      "sha256": "657388b672258ec078a4903dcca49845215fcf90f766a3b627cf38085ac55308"
+    },
+    {
+      "path": "assets/lcd-tou.svg",
+      "size": 19305,
+      "sha256": "3e109b30c2752883cb0d8c2f3925d690a49eaa71a102ebc34157b3d505d4fbe6"
+    },
+    {
+      "path": "assets/lcd-ups.svg",
+      "size": 19558,
+      "sha256": "cbf71a47a1f900e63e2ff4e3a772af6f135b9d9f6223297598bb378263ae9b9e"
+    },
+    {
+      "path": "assets/lcd-wifi.svg",
+      "size": 74003,
+      "sha256": "2e6ed961723e02a85d355869482f2f66863576de9482fb0a9650ddfbd3ded2a5"
+    },
+    {
+      "path": "assets/led-light.png",
+      "size": 87185,
+      "sha256": "5974b0f8bdf974e4ac7df22aa54587a038a7526d86e0874691f0c054dc2a743a"
+    },
+    {
+      "path": "assets/overview-front.png",
+      "size": 75523,
+      "sha256": "54ca3c896cc6cb9bcca2249d035db0f6b98335694b038e538baa9ae7a761e55e"
+    },
+    {
+      "path": "assets/overview-left.png",
+      "size": 20968,
+      "sha256": "9faa4ff53c3c85de20957365aae670404345880592fb1bbaca363a8e88f6eb94"
+    },
+    {
+      "path": "assets/overview-right.png",
+      "size": 31188,
+      "sha256": "d435c32114d45959ce4b591a60bc79ad7a779d3a4bb0c028d747a1e9f4b1b745"
+    },
+    {
+      "path": "assets/power-on-off.png",
+      "size": 93606,
+      "sha256": "7597f85282d8e4141b9034feb6b3298f8369e91a331179444c27aec1551e9369"
+    },
+    {
+      "path": "assets/source-clock.png",
+      "size": 1092,
+      "sha256": "d053bfe5c019a16e5e82df537376a0563ea0a45fc4d38cff5e2b3e72ecc2a987"
+    },
+    {
+      "path": "assets/source-contact-frame.png",
+      "size": 13768,
+      "sha256": "6ca82d03ba821f57f15f256bcfdc3c7887b9e1fbd6296adfeee1ca31e721db79"
+    },
+    {
+      "path": "assets/source-danger-frame.png",
+      "size": 5145,
+      "sha256": "ea00186ab16ce0677047036e411906617e41c1d4a79bdd9130dd920271eab452"
+    },
+    {
+      "path": "assets/source-grounding-frame.png",
+      "size": 5428,
+      "sha256": "97496a29a39536483c07b215a83920af29d6de6a6c2d189ad1c34d0832c33cc4"
+    },
+    {
+      "path": "assets/source-risk-frame.png",
+      "size": 5264,
+      "sha256": "fc9914ec1846df4cbbac228859c2c980d73a72e8c0600087ef61da0602e94861"
+    },
+    {
+      "path": "assets/source-signal-glyph.png",
+      "size": 904,
+      "sha256": "dd9e7bc2c90948eae7cf300913e997563ed75a370919a53ae64dbc267c103a36"
+    },
+    {
+      "path": "assets/symbol-01.svg",
+      "size": 4481,
+      "sha256": "0f41fe5ea49fb7a830cab90d2a5473587dd8a0c04db775b42953f58dbea3fb0a"
+    },
+    {
+      "path": "assets/symbol-02.svg",
+      "size": 4961,
+      "sha256": "1d2087064f92538d3b0762607056ac268f1d1c24e8f446c66626ac35c4e43584"
+    },
+    {
+      "path": "assets/symbol-03.svg",
+      "size": 4992,
+      "sha256": "a76bd208ea017906cdcb5624307cdf4b4bb092816d45ef3943a4b3367c837d3f"
+    },
+    {
+      "path": "assets/symbol-04.svg",
+      "size": 5934,
+      "sha256": "6a513fe0122fec428c55a3f840c34ed7afdea311f7f1dd9b6e6fd807d087bf55"
+    },
+    {
+      "path": "assets/symbol-05.svg",
+      "size": 6183,
+      "sha256": "3ef06cba72b60935ea421b1b59ff41e1ca9c4c6597b8d8ce1d4ae1904ee68fa0"
+    },
+    {
+      "path": "assets/symbol-06.svg",
+      "size": 4856,
+      "sha256": "5316063a33173d4231610b72babd30cb2282d1fd9d76263bf70e9577352e3910"
+    },
+    {
+      "path": "assets/symbol-07.svg",
+      "size": 6538,
+      "sha256": "5ad4fa830a5b4f9bf23af4c09493fc2610f8fda94ea6fcf925288d1cb6491f33"
+    },
+    {
+      "path": "assets/symbol-08.svg",
+      "size": 5630,
+      "sha256": "4a82cdd8683e595eb3c9f63ecce457ca53cc5ea6c3f5906ecd7e1d8a4b3be01f"
+    },
+    {
+      "path": "assets/symbol-09.svg",
+      "size": 6300,
+      "sha256": "a58074f90ef83ab647ae94215dc0e3315cb9d113aaa4e104a6b26dc3b241d899"
+    },
+    {
+      "path": "assets/symbol-10.svg",
+      "size": 6007,
+      "sha256": "00ce194f2bd6b45d8b61766ee0e15d21b51a49992b4c0e3165953c8c779a79b1"
+    },
+    {
+      "path": "assets/symbol-11.png",
+      "size": 7672,
+      "sha256": "6883f899f43ac0642f43b8f9cf4118a394c1382ee409f4498544f90ba37b56a5"
+    },
+    {
+      "path": "assets/ups.png",
+      "size": 116477,
+      "sha256": "6103de9017f4c657aee85cc791a6666ef605b6173df607dd0486cd1f2313c460"
+    },
+    {
+      "path": "build_content.py",
+      "size": 37326,
+      "sha256": "ae9c061063e44d7f2e665d79f744442237662ad02291fa71a39034ccb174f161"
+    },
+    {
+      "path": "derive_release.py",
+      "size": 22187,
+      "sha256": "144f6058ed4b36f13557ec6166d63a32408b74cec9064b85e8572552319fd4b0"
+    },
+    {
+      "path": "rebuild.py",
+      "size": 6845,
+      "sha256": "02d99b1b501dc5a1b69d04ddde188a455b9df26b4441a811c317ae99a8236e04"
+    },
+    {
+      "path": "refresh_manifest.py",
+      "size": 2950,
+      "sha256": "15b7b81a389b66e4fd96f37b12f6196afafdcaeb8a75fc0d0e3c4fbcce1c4164"
+    },
+    {
+      "path": "source/approval.json",
+      "size": 16194,
+      "sha256": "50f20c97b3dc490d060ad9bfac5f422d38c1774d8aa9800c4a6b9655add3516e"
+    },
+    {
+      "path": "source/asset_decisions.json",
+      "size": 66374,
+      "sha256": "ff115a050be63297d3f269aebb5ec97ce0363b1f0d579b9f46c25ae9db4f8e46"
+    },
+    {
+      "path": "source/asset_recipe.json",
+      "size": 35599,
+      "sha256": "4352323043cc0ab2948bb6dc87e57f26f6de235c66f58fecb262eddb0e6e4be0"
+    },
+    {
+      "path": "source/differences-audit.json",
+      "size": 6777,
+      "sha256": "2309dca07a63e82f48f9c5fdb5da93724f95ef4c1cc00f341be3a34ee4590338"
+    },
+    {
+      "path": "source/differences.md",
+      "size": 3168,
+      "sha256": "385c1a6e2cad010ad30a93a8fa33f12b132ff135c161c9f03c6e0a08f0833549"
+    },
+    {
+      "path": "source/discovery.md",
+      "size": 4017,
+      "sha256": "01f012a310d17cb4f7d39ed7f3ef7dcaf666c062633d674be701a40ac21d59b7"
+    },
+    {
+      "path": "source/en/content.json",
+      "size": 276319,
+      "sha256": "4223ab9c9894c409f89ecaaa795d35d177d2dfdf8a36c90945a59d393c2d7acc"
+    },
+    {
+      "path": "source/geometry.css",
+      "size": 7920,
+      "sha256": "bf24e9a8f1329b19e51f10de2a2f3ed284402f0c08b0e417fc25dea1c71363f8"
+    },
+    {
+      "path": "source/layout-positions.css",
+      "size": 1104,
+      "sha256": "c1eb62e17571ba20ae58ddb673f2820320aed265e6806b1f13cefec4b6404ed4"
+    },
+    {
+      "path": "source/transcription.json",
+      "size": 79905,
+      "sha256": "c4fe1dbe53a69a8b60f2760ba793989be372127582784b9f5eefb393c901878b"
+    },
+    {
+      "path": "source_layout_jhp2000a.py",
+      "size": 6576,
+      "sha256": "1090fc6dc2bd485d94781dbccfb2c1aeaf23b61bc9b44884b628a31ea98e3315"
+    },
+    {
+      "path": "source_manifest.json",
+      "size": 41663,
+      "sha256": "51da51e10415c457926afdeeff4a87a1ffa6da310ef31fd4fa64d8d09fbe037d"
+    },
+    {
+      "path": "web/en/_static/source_geometry.css",
+      "size": 7920,
+      "sha256": "bf24e9a8f1329b19e51f10de2a2f3ed284402f0c08b0e417fc25dea1c71363f8"
+    },
+    {
+      "path": "web/en/_static/web_manual.css",
+      "size": 128198,
+      "sha256": "7ba403d5b052b08a1391903c72f51dcc392af9944283bfa3426fc32693b1a8c9"
+    },
+    {
+      "path": "web/en/assets/ac-output.png",
+      "size": 109179,
+      "sha256": "6fec1ac22203336f113f8c4391e4fb50deec5fa0d3d5380785492e3d29546538"
+    },
+    {
+      "path": "web/en/assets/app-add.png",
+      "size": 44245,
+      "sha256": "cd34978e05167fe11e7c5d8669a847653e3e21895c8a639c1dfdfa5c0b8f36c2"
+    },
+    {
+      "path": "web/en/assets/app-panel.png",
+      "size": 22376,
+      "sha256": "df9ae0c22d084f1a2a3a898f0f90bbc6c3316f9740b8c441a34eb7653d0359a9"
+    },
+    {
+      "path": "web/en/assets/app-qr.png",
+      "size": 18551,
+      "sha256": "f8fe05d56d7f347b2a9f617fa05d78a327614f5e5193d6144d204f3c4920e72f"
+    },
+    {
+      "path": "web/en/assets/app-results.png",
+      "size": 60148,
+      "sha256": "cb89cee1b1e2aaf590158076889ef0decc53fa44cc61e8c4f2cb9d19ff7bee32"
+    },
+    {
+      "path": "web/en/assets/app-store.png",
+      "size": 9190,
+      "sha256": "705497e4343cbce908f2cd8b3eab5f7ffebbe1f2dae0ce6cbcf9986b58d3f7a3"
+    },
+    {
+      "path": "web/en/assets/battery-accessories.png",
+      "size": 25540,
+      "sha256": "ec0434ada813c38c59c2dedff5bac25979d83954fa056c7460956dbe232626a6"
+    },
+    {
+      "path": "web/en/assets/battery-stack.png",
+      "size": 105024,
+      "sha256": "553028a759833a3aec95a848197e350b64fb2c588f1a10631986496cf5d3e72d"
+    },
+    {
+      "path": "web/en/assets/button-ac1.svg",
+      "size": 2211,
+      "sha256": "026012f257d1b0cfccf88cec4d956c2f1c3cbcb1e775b7c1eadc619562749043"
+    },
+    {
+      "path": "web/en/assets/button-dc-usb.svg",
+      "size": 2936,
+      "sha256": "3355388bad2221362a63dfad0c04fb9c15f521866166144cd3a644bde14e5864"
+    },
+    {
+      "path": "web/en/assets/button-light.svg",
+      "size": 4583,
+      "sha256": "7a231b162a2c5f5ec573d4d4853f34d92f4e462e0df9ae3064dbd02787c9d885"
+    },
+    {
+      "path": "web/en/assets/button-power.svg",
+      "size": 2319,
+      "sha256": "457285c35d6deb52a01bf2e86a430cdbbd1553299a6eac652a372427bfa6c2ed"
+    },
+    {
+      "path": "web/en/assets/charging-ac.png",
+      "size": 100716,
+      "sha256": "125c36e551d7b8240c7271e6ad7849ee49f6926d559ce628e1d43eba50b4be8d"
+    },
+    {
+      "path": "web/en/assets/charging-car.png",
+      "size": 160262,
+      "sha256": "399e454699e9aa99ed22a228902e0eeed5afa678755853d70825efd3c5c1432b"
+    },
+    {
+      "path": "web/en/assets/charging-solar.png",
+      "size": 242308,
+      "sha256": "7ed22e7ab60b37b01535b46579f968bc652729e2ab691363c7e61ba054dc09c4"
+    },
+    {
+      "path": "web/en/assets/dc-usb-output.png",
+      "size": 120664,
+      "sha256": "23dcd40ef96c7d8e454a4ea10aafedb2b0df898f8d85143222e3adcb1eb50b33"
+    },
+    {
+      "path": "web/en/assets/energy-saving.png",
+      "size": 113911,
+      "sha256": "28bf22e153ba1a9b08aff692c5574dc0879ff4ab73d278bc1dd7e5b41af6762e"
+    },
+    {
+      "path": "web/en/assets/fcc-mark.svg",
+      "size": 1927,
+      "sha256": "eeb4731c3bf989a31adc56b161f96690332624f7c8649f16a0d17a1d7eb743fe"
+    },
+    {
+      "path": "web/en/assets/inbox-cable.png",
+      "size": 5164,
+      "sha256": "d0ff7ad9f6d444508d20f5684ca31fa61ab933e9582055a6eef445c4f632fec8"
+    },
+    {
+      "path": "web/en/assets/inbox-documents.png",
+      "size": 2427,
+      "sha256": "c00bb31cc79085b714ad06708672c1826e8807af8ce2c3e4eac972f7106ad7e6"
+    },
+    {
+      "path": "web/en/assets/inbox-unit.png",
+      "size": 9305,
+      "sha256": "1c8016f0921cddc9472f5ffa52e3f2ce51e47ed1592c6e52d730ecb22e9f9523"
+    },
+    {
+      "path": "web/en/assets/inbox-usb-c-cable.png",
+      "size": 4641,
+      "sha256": "7df89f2c1f7b55199479e778c50eeb840390e6e216b749162902ac126a5911ae"
+    },
+    {
+      "path": "web/en/assets/lcd-ac-power.svg",
+      "size": 40265,
+      "sha256": "3f94c9fd8da2838f7045a9fa6bf8d4323e49c89f2e902568090cdee45af4b54a"
+    },
+    {
+      "path": "web/en/assets/lcd-ac-wall-charging.svg",
+      "size": 20856,
+      "sha256": "98bb2b1e0b450c2aba9ed67dc8720143e0842926a508cc58a1d78dd7d097901d"
+    },
+    {
+      "path": "web/en/assets/lcd-battery-power.svg",
+      "size": 47580,
+      "sha256": "463a1423db307feeb0045dbe94a9844b65ffcde9977db8de1c5993c046469aa4"
+    },
+    {
+      "path": "web/en/assets/lcd-battery-saving.svg",
+      "size": 79735,
+      "sha256": "62aed02141aeb524018912255695791d15fad5284d9fa7278519c9740f708da3"
+    },
+    {
+      "path": "web/en/assets/lcd-bluetooth.svg",
+      "size": 74124,
+      "sha256": "90a33061760cdab8805f469402b6626853cd2c0601e369f7456311fd2ea1307a"
+    },
+    {
+      "path": "web/en/assets/lcd-car-charging.svg",
+      "size": 21190,
+      "sha256": "edfa039bb25ab255780d5f878858dce6d80718120c48dc966935f95a38e6a4ea"
+    },
+    {
+      "path": "web/en/assets/lcd-charging-plan.svg",
+      "size": 98187,
+      "sha256": "0ed7eacc074d1516e347043115f76c449995dda1bc21105a466a0adf22531c7b"
+    },
+    {
+      "path": "web/en/assets/lcd-charging-power-limit.svg",
+      "size": 20152,
+      "sha256": "6d7c907187b1b0ea97bd670c6b3a90155af16e7591846285c288e6e2f2c14db3"
+    },
+    {
+      "path": "web/en/assets/lcd-connected-batteries.svg",
+      "size": 18259,
+      "sha256": "c9441adcd69a6dad8ccbe7c252aad8f2842730b3e40b2d34ecabd99eb5945286"
+    },
+    {
+      "path": "web/en/assets/lcd-discharge-timer.svg",
+      "size": 17849,
+      "sha256": "53df7605349e05193b7f7bc2ff31293cf4167124e00cd95928172eb93f2331ff"
+    },
+    {
+      "path": "web/en/assets/lcd-energy-saving.svg",
+      "size": 18589,
+      "sha256": "c4610562ac824c0353f3279259d4bb26db71175f6c2bb1131fba18b76cbb2b2b"
+    },
+    {
+      "path": "web/en/assets/lcd-fault-code.svg",
+      "size": 48598,
+      "sha256": "4be378f0248b6d1faa6dab9b8c3237952bf248b73bc11d63d1cd3ab91c88fff0"
+    },
+    {
+      "path": "web/en/assets/lcd-high-temperature.svg",
+      "size": 19192,
+      "sha256": "221525284964ff56e3e1378c762d383f2422b448146344565c0d8397859e816e"
+    },
+    {
+      "path": "web/en/assets/lcd-input-power.svg",
+      "size": 99046,
+      "sha256": "30441e8c3690c5ff96ea18c58e05b6f224697783d63e04052cf4a8dbfa4c3660"
+    },
+    {
+      "path": "web/en/assets/lcd-low-battery.svg",
+      "size": 750,
+      "sha256": "386af7c839615aca02f89eb76e60e8ecbee75679eac500349e944dfce1523841"
+    },
+    {
+      "path": "web/en/assets/lcd-low-temperature.svg",
+      "size": 19189,
+      "sha256": "1e7e9414dbff27921c1be77b5d87757edda199b922c37f2c02e71b751f7e2dc3"
+    },
+    {
+      "path": "web/en/assets/lcd-map.png",
+      "size": 69135,
+      "sha256": "c6afba4efc01002d910a2a868fa169cb72546126b098c1197481f9e12f8f6716"
+    },
+    {
+      "path": "web/en/assets/lcd-output-power.svg",
+      "size": 45321,
+      "sha256": "d7610ab6fac80a2cfc25560f23a0f7e991dc80c9d7b8be8d995f379a69c23e9e"
+    },
+    {
+      "path": "web/en/assets/lcd-output-voltage-frequency.svg",
+      "size": 23386,
+      "sha256": "42299faa81e2c3e27822c226ddb7c7a77b5d6745c0fd64ff83dbbe729a83311a"
+    },
+    {
+      "path": "web/en/assets/lcd-quiet-charging.svg",
+      "size": 9664,
+      "sha256": "b2e9476117ef2438af6cfae5211f84ec47f28eca91c44a6f21999a097a61f22d"
+    },
+    {
+      "path": "web/en/assets/lcd-remaining-battery-percentage.svg",
+      "size": 53348,
+      "sha256": "4c193d86cf13bc2f9b41a3da4a1dee9af7427976c5039115a2641aa3b7c283d7"
+    },
+    {
+      "path": "web/en/assets/lcd-remaining-charge-time.svg",
+      "size": 96544,
+      "sha256": "65a7ad2a1b4bfb353872fc4ed429c86b206337928bc55166424eb186260a15dd"
+    },
+    {
+      "path": "web/en/assets/lcd-remaining-discharge-time.svg",
+      "size": 48483,
+      "sha256": "24f44a724c11c7d63aeb242b56e9ccf9e62b584046cd3f1f63d06bd4ae2e5e9e"
+    },
+    {
+      "path": "web/en/assets/lcd-screen.png",
+      "size": 30520,
+      "sha256": "dfe151b665099ef6017b85fed98b3d9d8309baf3a0eeaf5156a7dac519b102be"
+    },
+    {
+      "path": "web/en/assets/lcd-self-powered.svg",
+      "size": 76313,
+      "sha256": "6264e35ea700fb8ec93473700101202e7d5548ebd7e80bf4e9ebd3907b20aaf4"
+    },
+    {
+      "path": "web/en/assets/lcd-solar-charging.svg",
+      "size": 21382,
+      "sha256": "657388b672258ec078a4903dcca49845215fcf90f766a3b627cf38085ac55308"
+    },
+    {
+      "path": "web/en/assets/lcd-tou.svg",
+      "size": 19305,
+      "sha256": "3e109b30c2752883cb0d8c2f3925d690a49eaa71a102ebc34157b3d505d4fbe6"
+    },
+    {
+      "path": "web/en/assets/lcd-ups.svg",
+      "size": 19558,
+      "sha256": "cbf71a47a1f900e63e2ff4e3a772af6f135b9d9f6223297598bb378263ae9b9e"
+    },
+    {
+      "path": "web/en/assets/lcd-wifi.svg",
+      "size": 74003,
+      "sha256": "2e6ed961723e02a85d355869482f2f66863576de9482fb0a9650ddfbd3ded2a5"
+    },
+    {
+      "path": "web/en/assets/led-light.png",
+      "size": 87185,
+      "sha256": "5974b0f8bdf974e4ac7df22aa54587a038a7526d86e0874691f0c054dc2a743a"
+    },
+    {
+      "path": "web/en/assets/overview-front.png",
+      "size": 75523,
+      "sha256": "54ca3c896cc6cb9bcca2249d035db0f6b98335694b038e538baa9ae7a761e55e"
+    },
+    {
+      "path": "web/en/assets/overview-left.png",
+      "size": 20968,
+      "sha256": "9faa4ff53c3c85de20957365aae670404345880592fb1bbaca363a8e88f6eb94"
+    },
+    {
+      "path": "web/en/assets/overview-right.png",
+      "size": 31188,
+      "sha256": "d435c32114d45959ce4b591a60bc79ad7a779d3a4bb0c028d747a1e9f4b1b745"
+    },
+    {
+      "path": "web/en/assets/power-on-off.png",
+      "size": 93606,
+      "sha256": "7597f85282d8e4141b9034feb6b3298f8369e91a331179444c27aec1551e9369"
+    },
+    {
+      "path": "web/en/assets/source-clock.png",
+      "size": 1092,
+      "sha256": "d053bfe5c019a16e5e82df537376a0563ea0a45fc4d38cff5e2b3e72ecc2a987"
+    },
+    {
+      "path": "web/en/assets/source-contact-frame.png",
+      "size": 13768,
+      "sha256": "6ca82d03ba821f57f15f256bcfdc3c7887b9e1fbd6296adfeee1ca31e721db79"
+    },
+    {
+      "path": "web/en/assets/source-danger-frame.png",
+      "size": 5145,
+      "sha256": "ea00186ab16ce0677047036e411906617e41c1d4a79bdd9130dd920271eab452"
+    },
+    {
+      "path": "web/en/assets/source-grounding-frame.png",
+      "size": 5428,
+      "sha256": "97496a29a39536483c07b215a83920af29d6de6a6c2d189ad1c34d0832c33cc4"
+    },
+    {
+      "path": "web/en/assets/source-risk-frame.png",
+      "size": 5264,
+      "sha256": "fc9914ec1846df4cbbac228859c2c980d73a72e8c0600087ef61da0602e94861"
+    },
+    {
+      "path": "web/en/assets/source-signal-glyph.png",
+      "size": 904,
+      "sha256": "dd9e7bc2c90948eae7cf300913e997563ed75a370919a53ae64dbc267c103a36"
+    },
+    {
+      "path": "web/en/assets/symbol-01.svg",
+      "size": 4481,
+      "sha256": "0f41fe5ea49fb7a830cab90d2a5473587dd8a0c04db775b42953f58dbea3fb0a"
+    },
+    {
+      "path": "web/en/assets/symbol-02.svg",
+      "size": 4961,
+      "sha256": "1d2087064f92538d3b0762607056ac268f1d1c24e8f446c66626ac35c4e43584"
+    },
+    {
+      "path": "web/en/assets/symbol-03.svg",
+      "size": 4992,
+      "sha256": "a76bd208ea017906cdcb5624307cdf4b4bb092816d45ef3943a4b3367c837d3f"
+    },
+    {
+      "path": "web/en/assets/symbol-04.svg",
+      "size": 5934,
+      "sha256": "6a513fe0122fec428c55a3f840c34ed7afdea311f7f1dd9b6e6fd807d087bf55"
+    },
+    {
+      "path": "web/en/assets/symbol-05.svg",
+      "size": 6183,
+      "sha256": "3ef06cba72b60935ea421b1b59ff41e1ca9c4c6597b8d8ce1d4ae1904ee68fa0"
+    },
+    {
+      "path": "web/en/assets/symbol-06.svg",
+      "size": 4856,
+      "sha256": "5316063a33173d4231610b72babd30cb2282d1fd9d76263bf70e9577352e3910"
+    },
+    {
+      "path": "web/en/assets/symbol-07.svg",
+      "size": 6538,
+      "sha256": "5ad4fa830a5b4f9bf23af4c09493fc2610f8fda94ea6fcf925288d1cb6491f33"
+    },
+    {
+      "path": "web/en/assets/symbol-08.svg",
+      "size": 5630,
+      "sha256": "4a82cdd8683e595eb3c9f63ecce457ca53cc5ea6c3f5906ecd7e1d8a4b3be01f"
+    },
+    {
+      "path": "web/en/assets/symbol-09.svg",
+      "size": 6300,
+      "sha256": "a58074f90ef83ab647ae94215dc0e3315cb9d113aaa4e104a6b26dc3b241d899"
+    },
+    {
+      "path": "web/en/assets/symbol-10.svg",
+      "size": 6007,
+      "sha256": "00ce194f2bd6b45d8b61766ee0e15d21b51a49992b4c0e3165953c8c779a79b1"
+    },
+    {
+      "path": "web/en/assets/symbol-11.png",
+      "size": 7672,
+      "sha256": "6883f899f43ac0642f43b8f9cf4118a394c1382ee409f4498544f90ba37b56a5"
+    },
+    {
+      "path": "web/en/assets/ups.png",
+      "size": 116477,
+      "sha256": "6103de9017f4c657aee85cc791a6666ef605b6173df607dd0486cd1f2313c460"
+    },
+    {
+      "path": "web/en/conf.py",
+      "size": 835,
+      "sha256": "aa710cb3c754b2c239f587e2f901fe7433ec79355a2426e652f7d77209fbda2c"
+    },
+    {
+      "path": "web/en/index.md",
+      "size": 96,
+      "sha256": "19a045054f17bbcc2f3f3f8554e511f617fbd21dedb477760cc014b8c9ed01a1"
+    },
+    {
+      "path": "web/en/manual.ir.json",
+      "size": 569946,
+      "sha256": "9f4cf3dfa5d08a1f6a5732a2ff46134a37788311b41d25df0996537282b1a2f1"
+    },
+    {
+      "path": "web/en/manual_jhp2000a_us_en.md",
+      "size": 84816,
+      "sha256": "fbcf1ff82824c5f29bac0cc33ac56cd8d9ca6701d6fe8433343c61b316d0468f"
+    }
+  ],
+  "component_map": [
+    {
+      "printed": "chapter title strips (IMPORTANT … APP SETUP) and ● subsection titles",
+      "shared": "h2 / h3 headings (shared theme)"
+    },
+    {
+      "printed": "IMPORTANT preface paragraphs and * notes",
+      "shared": "plain paragraphs"
+    },
+    {
+      "printed": "WARNING box (risk of fire …) with precaution bullets; grounding WARNING; DANGER indoor-use box",
+      "shared": "HB-CALLOUT-STRIP warning / danger"
+    },
+    {
+      "printed": "OPERATING INSTRUCTIONS / SAVE THESE INSTRUCTIONS bullets; USER MAINTENANCE INSTRUCTIONS",
+      "shared": "h3/h4 headings, plain list and paragraph"
+    },
+    {
+      "printed": "Symbol/Meaning signal table (WARNING, CAUTION, NOTE, TIP)",
+      "shared": "HB-TABLE-SYMBOL-SIGNAL"
+    },
+    {
+      "printed": "two Symbol/Meaning pictogram tables (6 + 5)",
+      "shared": "HB-TABLE-SYMBOL-ICON with source-bound symbol admission"
+    },
+    {
+      "printed": "FCC panel",
+      "shared": "HB-SPECIAL-FCC (shared FCC mark)"
+    },
+    {
+      "printed": "WHAT'S IN THE BOX cards and TIPS",
+      "shared": "HB-SPECIAL-INBOX"
+    },
+    {
+      "printed": "front / left / right leader-label views",
+      "shared": "HB-SPECIAL-REFERENCE-FIGURE complete source panels, labels in alt and IR"
+    },
+    {
+      "printed": "numbered LCD map",
+      "shared": "HB-SPECIAL-REFERENCE-FIGURE"
+    },
+    {
+      "printed": "①–㉖ LCD icon/name/description table",
+      "shared": "HB-TABLE-LCD-ICON (numbered)"
+    },
+    {
+      "printed": "POWER, AC, DC 12V/USB, ENERGY SAVING, LED operation panels",
+      "shared": "HB-SPECIAL-REFERENCE-FIGURE + hb-text-panel copy + ordered list"
+    },
+    {
+      "printed": "CAUTION / NOTE side-label boxes",
+      "shared": "HB-CALLOUT-STRIP caution / note"
+    },
+    {
+      "printed": "LCD SCREEN art + mode table",
+      "shared": "HB-TABLE-LCD-MODE"
+    },
+    {
+      "printed": "KEY COMBINATION table with button art",
+      "shared": "HB-TABLE-KEY-COMBINATIONS with shared button carrier"
+    },
+    {
+      "printed": "AC AND DC OUTPUT RESUME FUNCTION table",
+      "shared": "HB-TABLE-AUTO-RESUME"
+    },
+    {
+      "printed": "UPS, battery pack, AC/solar/car charging panels and sold-separately strip",
+      "shared": "HB-SPECIAL-REFERENCE-FIGURE"
+    },
+    {
+      "printed": "SOLD SEPARATELY pills",
+      "shared": "hb-sold-separately (with hb-heading-label-pair beside a title)"
+    },
+    {
+      "printed": "STORAGE panel",
+      "shared": "hb-text-panel with list"
+    },
+    {
+      "printed": "TROUBLESHOOTING table",
+      "shared": "HB-TABLE-TROUBLESHOOTING"
+    },
+    {
+      "printed": "SPECIFICATIONS group tables",
+      "shared": "HB-TABLE-SPEC ×4"
+    },
+    {
+      "printed": "trademark and ① footnote",
+      "shared": "plain paragraphs"
+    },
+    {
+      "printed": "WARRANTY lead, titled cards, 3/2 YEARS cards",
+      "shared": "HB-WARRANTY-LEAD, heading + HB-WARRANTY-SECTION ×5, HB-WARRANTY-YEARS"
+    },
+    {
+      "printed": "App badges + QR; 2.1 + glyph",
+      "shared": "HB-SPECIAL-APP download / inline-control"
+    },
+    {
+      "printed": "App screenshots and control-panel diagram",
+      "shared": "HB-SPECIAL-REFERENCE-FIGURE (phone frames kept)"
+    }
+  ],
+  "shared_component_exceptions": [
+    {
+      "kind": "table",
+      "page_id": "symbols",
+      "language": "en",
+      "text_sha256": "e22173db30dfd320863667321cedb9743a587e879336d4ea8760289c59bc079f",
+      "reason": "Own-source white signal glyph; shared badges/table classes, native labels and meanings; WARNING/CAUTION only as printed."
+    }
+  ],
+  "web_exclusions": [
+    "print cover (physical1), explicitly excluded by operator",
+    "paper TOC (physical3), print-only navigation",
+    "printed page numbers"
+  ],
+  "source_concerns": [
+    {
+      "page": 10,
+      "line_id": "lcd.d18.b2",
+      "issue": "「Blink:」 printed in regular weight; every other On/Blink/Off lead-in is bold",
+      "disposition": "preserved verbatim; source owner review"
+    },
+    {
+      "page": 8,
+      "line_id": "lcd.d2.b1",
+      "issue": "「On:  Bluetooth Connected.」 double space and capital C (Wi-Fi row: 「connected」)",
+      "disposition": "preserved verbatim (whitespace collapses on the Web); source owner review"
+    },
+    {
+      "page": 7,
+      "line_id": "ov.r.dcin.v2",
+      "issue": "car input 「11-16V⎓8A Max, Double to 8A Max」 (spec.in.r2.v2 「11V-16V⎓8A Max, Double to 8A Max」): the doubled value equals the single value, and the two places format the range differently",
+      "disposition": "preserved verbatim; source owner review"
+    },
+    {
+      "page": 20,
+      "line_id": "spec.out.r1.v1",
+      "issue": "「2400W Rated per port, 2400W in Total」 for 4 × AC Output",
+      "disposition": "preserved verbatim; source owner review"
+    },
+    {
+      "page": 4,
+      "line_id": "op.b2.s1",
+      "issue": "space before the closing bracket 「45°C )」 in both temperature lines; double space after 「Discharging temperature:」",
+      "disposition": "preserved verbatim; source owner review"
+    },
+    {
+      "page": 19,
+      "line_id": "ts.f8.m",
+      "issue": "「Contact Jackery Customer Support」 has no full stop (FE row has one)",
+      "disposition": "preserved verbatim; source owner review"
+    },
+    {
+      "page": 23,
+      "line_id": "app.s43.h",
+      "issue": "「4.3 To reset Wi-Fi & Bluetooth：」 the colon is a full-width CJK colon (U+FF1A, AdobeSongStd-Light in the text layer); 4.1/4.2 end in a bold ASCII colon",
+      "disposition": "preserved verbatim (U+FF1A); source owner review"
+    },
+    {
+      "page": 11,
+      "line_id": "opr.power.eco",
+      "issue": "「AC or USB power button」 while the product's buttons are AC1/AC2 and DC/USB",
+      "disposition": "preserved verbatim; source owner review"
+    },
+    {
+      "page": 19,
+      "line_id": "ts.fc.m1",
+      "issue": "「HP2000 Plus」 (also ts.fc.m2) is the only abbreviated product name; this edition's preface does not define an abbreviation and the rest of the manual prints 「(Jackery) HomePower 2000 Plus」",
+      "disposition": "preserved verbatim; source owner review"
+    },
+    {
+      "page": 2,
+      "line_id": "pre.p3",
+      "issue": "16-0102-000427 p2 is a 1537×558 raster covering only the top 134 pt; it is cut through the line 「Please note that no further notifications will be given in case of any update, revision, or」, so 「termination. For the latest version of the product manuals, visit support.jackery.com.」 and pre.n1 「* The images are for reference purposes only. Please refer to the actual product.」 are not visible",
+      "disposition": "production defect in the PDF; Web keeps the published 16-0102-000349 wording (operator decision 2026-12-01: keep)"
+    },
+    {
+      "page": 15,
+      "line_id": "ups.caut4",
+      "issue": "「…to a wall outlet.Do not connect…」 has no space after the full stop",
+      "disposition": "preserved verbatim (operator decision 2026-12-01: keep as printed)"
+    },
+    {
+      "page": 13,
+      "line_id": "opr.eco.warn",
+      "issue": "typographic apostrophe 「device’s」 while opr.eco.p1 prints a straight 「device's」",
+      "disposition": "preserved verbatim (operator decision 2026-12-01: keep as printed)"
+    }
+  ],
+  "symbol_asset_admission": {
+    "schema_version": "auto-manual-symbol-asset-admission/v1",
+    "locales": {
+      "en": [
+        {
+          "asset_ref": "assets/symbol-01.svg",
+          "asset_sha256": "0f41fe5ea49fb7a830cab90d2a5473587dd8a0c04db775b42953f58dbea3fb0a",
+          "physical_page": 5,
+          "drawing_indices": [
+            1220,
+            1221,
+            1222
+          ],
+          "glyph_bbox": [
+            37.16,
+            313.23,
+            60.94,
+            334.51
+          ],
+          "caption_bbox": [
+            73,
+            312,
+            180,
+            335
+          ],
+          "row_bbox": [
+            36.15999984741211,
+            311.0,
+            181.0,
+            336.0
+          ],
+          "caption_text": "Alerts individuals to information that must be read to avoid potential hazards or risks.",
+          "caption_sha256": "34a2b1675d3de749337bff60e62bed04b216e37551bbf76b19e3d7c7233d3e5b",
+          "shared_symbol_key": "warning/outline-triangle-tinted",
+          "max_mean_channel_error": 0.014248
+        },
+        {
+          "asset_ref": "assets/symbol-02.svg",
+          "asset_sha256": "1d2087064f92538d3b0762607056ac268f1d1c24e8f446c66626ac35c4e43584",
+          "physical_page": 5,
+          "drawing_indices": [
+            1911,
+            1912,
+            1913
+          ],
+          "glyph_bbox": [
+            37.39,
+            346.66,
+            60.71,
+            364.73
+          ],
+          "caption_bbox": [
+            74,
+            349,
+            180,
+            362
+          ],
+          "row_bbox": [
+            36.38999938964844,
+            345.6600036621094,
+            181.0,
+            365.7300109863281
+          ],
+          "caption_text": "Read the user manual before operation.",
+          "caption_sha256": "b6cdbcba552d812588a8885beb3aee84431cb4495c23447a3fdae99e3f48762b",
+          "shared_symbol_key": "read-manual/book-information",
+          "max_mean_channel_error": 0.012577
+        },
+        {
+          "asset_ref": "assets/symbol-03.svg",
+          "asset_sha256": "a76bd208ea017906cdcb5624307cdf4b4bb092816d45ef3943a4b3367c837d3f",
+          "physical_page": 5,
+          "drawing_indices": [
+            1846,
+            1847,
+            1848
+          ],
+          "glyph_bbox": [
+            37.63,
+            375.04,
+            61.43,
+            396.34
+          ],
+          "caption_bbox": [
+            74,
+            380,
+            180,
+            392
+          ],
+          "row_bbox": [
+            36.630001068115234,
+            374.0400085449219,
+            181.0,
+            397.3399963378906
+          ],
+          "caption_text": "Risk of electric shock",
+          "caption_sha256": "12506784ab96954625d45adf268d7020e5c50a40ce0ebeb0d955ea5c094091a3",
+          "shared_symbol_key": "electric-shock/bolt-triangle-tinted",
+          "max_mean_channel_error": 0.001048
+        },
+        {
+          "asset_ref": "assets/symbol-04.svg",
+          "asset_sha256": "6a513fe0122fec428c55a3f840c34ed7afdea311f7f1dd9b6e6fd807d087bf55",
+          "physical_page": 5,
+          "drawing_indices": [
+            1849,
+            1850,
+            1851,
+            1852,
+            1853,
+            1854,
+            1855
+          ],
+          "glyph_bbox": [
+            37.63,
+            405.79,
+            61.43,
+            427.09
+          ],
+          "caption_bbox": [
+            74,
+            410,
+            180,
+            422
+          ],
+          "row_bbox": [
+            36.630001068115234,
+            404.7900085449219,
+            181.0,
+            428.0899963378906
+          ],
+          "caption_text": "Battery charging",
+          "caption_sha256": "00d19d39ae470f4ee28ef24d552ab6326d8dc8586bb2bbdf925f3e97e7282a9c",
+          "shared_symbol_key": "battery-charging/flame-battery-triangle-tinted",
+          "max_mean_channel_error": 0.002045
+        },
+        {
+          "asset_ref": "assets/symbol-05.svg",
+          "asset_sha256": "3ef06cba72b60935ea421b1b59ff41e1ca9c4c6597b8d8ce1d4ae1904ee68fa0",
+          "physical_page": 5,
+          "drawing_indices": [
+            1856,
+            1857,
+            1858,
+            1859
+          ],
+          "glyph_bbox": [
+            37.46,
+            435.87,
+            61.92,
+            457.36
+          ],
+          "caption_bbox": [
+            74,
+            441,
+            180,
+            453
+          ],
+          "row_bbox": [
+            36.459999084472656,
+            434.8699951171875,
+            181.0,
+            458.3599853515625
+          ],
+          "caption_text": "Explosive material",
+          "caption_sha256": "f97f0035974309e780e869d3f93f2f5e5b736b95ef953ce936452b8ece079319",
+          "shared_symbol_key": "explosive-material/burst-triangle-tinted",
+          "max_mean_channel_error": 0.002323
+        },
+        {
+          "asset_ref": "assets/symbol-06.svg",
+          "asset_sha256": "5316063a33173d4231610b72babd30cb2282d1fd9d76263bf70e9577352e3910",
+          "physical_page": 5,
+          "drawing_indices": [
+            1920,
+            1921,
+            1922,
+            1923,
+            1924,
+            1925,
+            1926,
+            1927
+          ],
+          "glyph_bbox": [
+            36.59,
+            468.05,
+            61.05,
+            489.55
+          ],
+          "caption_bbox": [
+            74,
+            474,
+            180,
+            486
+          ],
+          "row_bbox": [
+            35.59000015258789,
+            467.04998779296875,
+            181.0,
+            490.54998779296875
+          ],
+          "caption_text": "Heavy object",
+          "caption_sha256": "77cffacded37f3774291e9f2cbd0c9d27295f682ce645120548fe16cd82c7d1f",
+          "shared_symbol_key": "heavy-object/person-load-triangle-tinted",
+          "max_mean_channel_error": 0.001469
+        },
+        {
+          "asset_ref": "assets/symbol-07.svg",
+          "asset_sha256": "5ad4fa830a5b4f9bf23af4c09493fc2610f8fda94ea6fcf925288d1cb6491f33",
+          "physical_page": 5,
+          "drawing_indices": [
+            1831,
+            1832,
+            1833
+          ],
+          "glyph_bbox": [
+            195.08,
+            314.38,
+            215.22,
+            334.52
+          ],
+          "caption_bbox": [
+            226,
+            318,
+            338,
+            330
+          ],
+          "row_bbox": [
+            194.0800018310547,
+            313.3800048828125,
+            339.0,
+            335.5199890136719
+          ],
+          "caption_text": "Do not dismantle the product.",
+          "caption_sha256": "5534bc8531cfeeb2d7f34ba3e79b83b87e0c32b060cc67709ddc56e7dc9b1fb7",
+          "shared_symbol_key": "do-not-dismantle/screwdriver-prohibited",
+          "max_mean_channel_error": 0.002765
+        },
+        {
+          "asset_ref": "assets/symbol-08.svg",
+          "asset_sha256": "4a82cdd8683e595eb3c9f63ecce457ca53cc5ea6c3f5906ecd7e1d8a4b3be01f",
+          "physical_page": 5,
+          "drawing_indices": [
+            1914,
+            1915,
+            1916,
+            1917,
+            1918,
+            1919
+          ],
+          "glyph_bbox": [
+            195.1,
+            344.09,
+            216.36,
+            365.35
+          ],
+          "caption_bbox": [
+            226,
+            349,
+            338,
+            361
+          ],
+          "row_bbox": [
+            194.10000610351562,
+            343.0899963378906,
+            339.0,
+            366.3500061035156
+          ],
+          "caption_text": "Keep the product away from fire.",
+          "caption_sha256": "f865f4872b89258d71728c78a45c90b6a0ff4c374c422727c47cbb2e51a45bc1",
+          "shared_symbol_key": "no-open-flame/fire-match-prohibited",
+          "max_mean_channel_error": 0.000884
+        },
+        {
+          "asset_ref": "assets/symbol-09.svg",
+          "asset_sha256": "a58074f90ef83ab647ae94215dc0e3315cb9d113aaa4e104a6b26dc3b241d899",
+          "physical_page": 5,
+          "drawing_indices": [
+            1928,
+            1929,
+            1930,
+            1931
+          ],
+          "glyph_bbox": [
+            195.1,
+            375.22,
+            216.36,
+            396.49
+          ],
+          "caption_bbox": [
+            226,
+            379,
+            338,
+            391
+          ],
+          "row_bbox": [
+            194.10000610351562,
+            374.2200012207031,
+            339.0,
+            397.489990234375
+          ],
+          "caption_text": "Keep away from children.",
+          "caption_sha256": "a37dbca2abecef6e97c3f32469745c6682f71bdd4c7a3334afc44a5f22364d64",
+          "shared_symbol_key": "keep-away-from-children/adult-child-prohibited",
+          "max_mean_channel_error": 0.002348
+        },
+        {
+          "asset_ref": "assets/symbol-10.svg",
+          "asset_sha256": "00ce194f2bd6b45d8b61766ee0e15d21b51a49992b4c0e3165953c8c779a79b1",
+          "physical_page": 5,
+          "drawing_indices": [
+            1834,
+            1835,
+            1836,
+            1837,
+            1838,
+            1839,
+            1840,
+            1841,
+            1842
+          ],
+          "glyph_bbox": [
+            195.26,
+            405.56,
+            215.34,
+            427.99
+          ],
+          "caption_bbox": [
+            223,
+            405,
+            340,
+            428
+          ],
+          "row_bbox": [
+            194.25999450683594,
+            404.0,
+            341.0,
+            429.0
+          ],
+          "caption_text": "This symbol indicates that a lithium-ion (Li-ion) battery is inside the product and should be disposed of or recycled properly.",
+          "caption_sha256": "f5d9e4bd958506b97aaaa22abe4bd3b69799e57e38b78ee51e95d7e9ddd21b29",
+          "shared_symbol_key": "li-ion/recycle-li-ion-native-dark",
+          "max_mean_channel_error": 0.010011
+        },
+        {
+          "asset_ref": "assets/symbol-11.png",
+          "asset_sha256": "6883f899f43ac0642f43b8f9cf4118a394c1382ee409f4498544f90ba37b56a5",
+          "physical_page": 5,
+          "drawing_indices": [
+            1843,
+            1844,
+            1845
+          ],
+          "glyph_bbox": [
+            196.88,
+            449.66,
+            214.31,
+            474.45
+          ],
+          "caption_bbox": [
+            223,
+            432,
+            340,
+            494
+          ],
+          "row_bbox": [
+            195.8800048828125,
+            431.0,
+            341.0,
+            495.0
+          ],
+          "caption_text": "This symbol indicates that the product shall not be disposed of as household waste, and should be delivered to a designated collection facility for recycling. Proper disposal and recycling can help protect the environment. For more information about the disposal and recycling of this product, contact your local community, disposal service, or dealer.",
+          "caption_sha256": "a80f486c48c61d997c04a47f2310a437433a6ab11f3b78912970320902e72578",
+          "shared_symbol_key": "weee/crossed-bin-bar",
+          "max_mean_channel_error": 0.016269
+        }
+      ]
+    }
+  },
+  "revision_of": "manual_sources/JHP-2000A/US/en/git-20261110-5b60448e-layout-fixes",
+  "revision_scope": [
+    "p6 WHAT'S IN THE BOX: Four cards instead of three: new card 3 「USB-C Cable」 (art reused byte-identical from the same-family JHP-1000B US card); 「Documents」 becomes card 4. The print sets 「USB-C Cable」 in a heavier weight than the other card labels; the shared Inbox component keeps one label style.",
+    "p13 ENERGY SAVING MODE: New WARNING box after the NOTE (shared warning callout). Printed with a typographic apostrophe 「device’s」.",
+    "p14 AC AND DC OUTPUT RESUME FUNCTION: Moved from physical p15 to p14; wording and table unchanged.",
+    "p15 UNINTERRUPTIBLE POWER SUPPLY (UPS): New WARNING box (data servers / medical devices; three-item list; pacemaker) printed between the Bypass Mode paragraph and the CAUTION box; CAUTION gains a fourth bullet on single-unit / cascade connection, kept as printed including the missing space in 「outlet.Do」.",
+    "p24 Contact panel: The QR code now encodes 「160102000427」 (16-0102-000349 encoded 「160102000349」); the contact panel is re-rendered from the new PDF with the unchanged recipe rectangle and text strips."
+  ],
+  "publication_eligible": true,
+  "included_physical_pages": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "complete_source_review": "Every page of 16-0102-000427 compared with 16-0102-000349: 300 dpi renders with a ±2 px tolerant pixel diff (pp1, 3, 4, 7-12, 16-23 show no content difference; the old file's missing ①/※/： glyphs now render and match the transcription), global Tesseract word diff against the transcription, and visual 300/1200 dpi reads of pp2, 6, 13, 14, 15, 24. QR codes decoded with OpenCV.",
+  "derived_from": {
+    "package": "manual_sources/JHP-2000A/US/en/git-20261110-5b60448e-layout-fixes",
+    "source_manifest_sha256": "b30f456b560a2395245d26a32fd7fda7aff3e60eb5703b38d9a642b37630558c",
+    "reason": "Newer authoritative PDF 16-0102-000427; base is the registered layout candidate (LED step alignment and full QR border, both operator-requested on 2026-11-10) so those fixes are not regressed."
+  },
+  "published_edition": "manual_sources/JHP-2000A/US/en/git-20261103-5b60448e-full-source-alignment-release",
+  "content_changes": [
+    {
+      "physical_page": 6,
+      "area": "WHAT'S IN THE BOX",
+      "change": "Four cards instead of three: new card 3 「USB-C Cable」 (art reused byte-identical from the same-family JHP-1000B US card); 「Documents」 becomes card 4. The print sets 「USB-C Cable」 in a heavier weight than the other card labels; the shared Inbox component keeps one label style."
+    },
+    {
+      "physical_page": 13,
+      "area": "ENERGY SAVING MODE",
+      "change": "New WARNING box after the NOTE (shared warning callout). Printed with a typographic apostrophe 「device’s」."
+    },
+    {
+      "physical_page": 14,
+      "area": "AC AND DC OUTPUT RESUME FUNCTION",
+      "change": "Moved from physical p15 to p14; wording and table unchanged."
+    },
+    {
+      "physical_page": 15,
+      "area": "UNINTERRUPTIBLE POWER SUPPLY (UPS)",
+      "change": "New WARNING box (data servers / medical devices; three-item list; pacemaker) printed between the Bypass Mode paragraph and the CAUTION box; CAUTION gains a fourth bullet on single-unit / cascade connection, kept as printed including the missing space in 「outlet.Do」."
+    },
+    {
+      "physical_page": 24,
+      "area": "Contact panel",
+      "change": "The QR code now encodes 「160102000427」 (16-0102-000349 encoded 「160102000349」); the contact panel is re-rendered from the new PDF with the unchanged recipe rectangle and text strips."
+    }
+  ],
+  "transcription_cross_check": "16-0102-000427 has outlined text (no text layer). Unchanged lines are the parent transcription of 16-0102-000349, confirmed against 16-0102-000427 by a tolerant 300 dpi pixel comparison of every page and an independent Tesseract word comparison; changed and added lines were read on 300/1200 dpi renders. Parent method: The PDF carries a text layer (embedded Gilroy fonts; App screenshots on pages 22-23 are raster images). Each line was taken from that text layer, read against 150/300 dpi page renders, and cross-checked word by word and number by number against an independent Tesseract 5 OCR pass of the 300 dpi renders; every disagreement was re-read on a 300 dpi clip. The JHP-2000A-RC US V2 transcription (same platform) supplied the line ids; every line was compared against this PDF and changed where this PDF prints differently. One entry is one printed logical line or paragraph: print line wraps are joined with a single space and line-end hyphenation (communica-tions) is joined. Text-layer ligatures (fi, fl, ff) are written as plain letters, the typographic apostrophe is kept as printed. Ids are stable keys that build_content.py binds to shared components. strong lists the spans printed in bold; subscript lists spans printed as subscripts (V with subscript OC). Text inside product art, LCD art and App screenshots stays in the artwork; leader labels and figure captions are listed as fig.* lines and bound as embedded labels. The DC symbol is recorded as U+2393, list bullets and middle-dot list markers are list structure, not text. The paper table of contents (physical 3) is not transcribed; it stays in the PDF."
+}

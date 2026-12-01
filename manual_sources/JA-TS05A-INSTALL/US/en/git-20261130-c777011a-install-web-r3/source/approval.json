@@ -1,0 +1,50 @@
+{
+  "target": {
+    "model": "JA-TS05A-INSTALL",
+    "region": "US",
+    "languages": [
+      "en"
+    ],
+    "technical_version": "git-20261130-c777011a-install-web-r3",
+    "printed_manual_version": null
+  },
+  "source_sha256": "c777011ae93931fbd9e17dc73de997ff78bec768b82d449295d4507bc55cbd84",
+  "authority_date": "2026-11-30",
+  "operator_quotes": [
+    "按最新 PDF 更新这几本网页",
+    "2 删+ 去掉"
+  ],
+  "authority_context": "Said by the operator in the coordinator session after a PDF-vs-Web audit of the US English Web manuals. It supersedes the 2026-11-18 choice 「保留原文，并注明原稿问题」 only for the two visible NOTE annotations; the affected rows keep their source wording as printed.",
+  "decisions": [
+    {
+      "id": "ATS-INSTALL-P30-NOTE-REMOVED",
+      "source_issue": "ATS-INSTALL-P30-REPEATED-SOLUTION",
+      "physical_page": 30,
+      "choice": "remove the editorial NOTE box",
+      "effect": "The Load Circuit Identification troubleshooting row stays as printed; the adjacent \"Source PDF note\" NOTE is removed."
+    },
+    {
+      "id": "ATS-INSTALL-P31-NOTE-REMOVED",
+      "source_issue": "ATS-INSTALL-P31-CONCATENATED-TEXT",
+      "physical_page": 31,
+      "choice": "remove the editorial NOTE box",
+      "effect": "The App alert corrective measures stay as printed; the adjacent \"Source PDF note\" NOTE is removed."
+    }
+  ],
+  "source_pdf": {
+    "role": "Exact English single-language PDF; identical to the published version's derived_single_language_source.",
+    "material_code": "16-0102-000008",
+    "file_name": "JA-TS05A-INSTALL_16-0102-000008.pdf",
+    "sha256": "c777011ae93931fbd9e17dc73de997ff78bec768b82d449295d4507bc55cbd84",
+    "physical_pages": 33,
+    "feishu_table": "说明书转网页",
+    "feishu_record_id": "reczz28SlRGJgyuo"
+  },
+  "visual_acceptance": {
+    "status": "accepted",
+    "date": "2026-12-01",
+    "operator_quote": "1 通过 2 可以 3 保留 4 保留 5 接受 授权合入",
+    "scope": "1280/390 renders of the troubleshooting section",
+    "context": "Relayed by the coordinator session; visual acceptance passed and merge authorized (MA row added by the coordinator)."
+  }
+}
