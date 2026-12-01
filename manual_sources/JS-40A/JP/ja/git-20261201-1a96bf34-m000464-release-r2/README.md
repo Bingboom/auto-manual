@@ -15,7 +15,7 @@ The package authority is unchanged: `source/original.pdf` (external source point
 
 ## Status
 
-`source/approval.json` records the decision. `visual_acceptance.status` is `pending`, so the manifest and IR carry `operator-approved-content-pending-visual-acceptance`. After the operator accepts the 1280/390 renders, set it to `accepted` with the quote and date, then rerun `derive_release.py`.
+`source/approval.json` records the decision. `visual_acceptance.status` is `accepted` (operator 「1 通过 2 保留」, 2026-12-01, after the 1280/390 renders), so the manifest and IR carry `operator-approved-git-only-release`. Decision 2 keeps the contact QR from authority physical page 28, although the Japanese single-language PDF has none.
 
 ## Rebuild and verify
 

@@ -29,7 +29,7 @@
   "printed_manual_version": null,
   "language_scope": "single",
   "source_authority": "Operator-designated material list in current Feishu publication table; current 竖版说明书 attachment byte-verified on2026-11-12. Japanese source text governs; no translation and no product facts imported from references.",
-  "publication_status": "operator-approved-content-pending-visual-acceptance",
+  "publication_status": "operator-approved-git-only-release",
   "publication_eligible": true,
   "pending_source_review": [],
   "web_roots": {
@@ -138,8 +138,8 @@
   "inputs": [
     {
       "path": "README.md",
-      "size": 2374,
-      "sha256": "cc7a37bf78b6b2bc6fb77ff88d4d2281523291af540a1134e44bba362663e891"
+      "size": 2423,
+      "sha256": "9f7ebd5793924fa937f567006078c2227fbb1a20b5c787d2313f7f4631bb7af3"
     },
     {
       "path": "assets/contact-qr.png",
@@ -213,8 +213,8 @@
     },
     {
       "path": "source/approval.json",
-      "size": 2244,
-      "sha256": "b89d4feceddb55e99778617cea69800821d81c8967b7398543c2ad524ad9cdc2"
+      "size": 2785,
+      "sha256": "3866c844cd35fe01d32849e6c050757a0ef0fd6e1dfbd40e662a07601e6cda8d"
     },
     {
       "path": "source/art-donor-000348-recipe.json",
@@ -368,8 +368,8 @@
     },
     {
       "path": "web/ja/manual.ir.json",
-      "size": 162965,
-      "sha256": "6b640a92ee588ec3d4853da2c8741d4bab9c5950021aa36a141cc2dd50bd90f9"
+      "size": 163529,
+      "sha256": "aa1c51f66249a6cd6483eed4315c00049a56bd3e7ded89451c2cd066ab6b234d"
     },
     {
       "path": "web/ja/manual_js40a_jp_ja.md",

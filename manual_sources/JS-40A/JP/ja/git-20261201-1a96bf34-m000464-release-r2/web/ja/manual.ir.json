@@ -2161,6 +2161,13 @@
           "comparison_physical_page": 6,
           "choice": "3 删",
           "effect": "Remove the panel 「Manufacturer/Factory: Shenzhen Hello Tech Energy Co.,Ltd.」 with its English factory address. The current Japanese single-language PDF ends its back page with 株式会社Jackery Japan and has no such block. No other copy, layout or artwork changes."
+        },
+        {
+          "id": "JS40A-JP-P28-CONTACT-QR-KEPT",
+          "item": "contact QR at the end of the page",
+          "authority_physical_page": 28,
+          "choice": "2 保留",
+          "effect": "The contact QR stays as published (source: authority PDF physical page 28), although the current Japanese single-language PDF has none."
         }
       ],
       "comparison_pdf": {
@@ -2179,8 +2186,11 @@
         "of_merge_authorization": "MA-433"
       },
       "visual_acceptance": {
-        "status": "pending",
-        "scope": "1280/390 renders of the end of the page (before/after)"
+        "status": "accepted",
+        "date": "2026-12-01",
+        "operator_quote": "1 通过 2 保留",
+        "scope": "1280/390 renders of the end of the page (before/after)",
+        "context": "Relayed by the coordinator session: 1 = visual acceptance passed; 2 = keep the contact QR. MA row handled by the coordinator."
       }
     },
     "page_count": 6,
@@ -2361,7 +2371,7 @@
         ]
       }
     },
-    "publication_status": "operator-approved-content-pending-visual-acceptance",
+    "publication_status": "operator-approved-git-only-release",
     "source_block_removals": [
       {
         "id": "JS40A-JP-P28-MANUFACTURER-REMOVED",
