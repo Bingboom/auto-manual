@@ -42,10 +42,10 @@
     "feishu_field": "user manual"
   },
   "visual_acceptance": {
-    "status": "pending",
-    "date": null,
-    "operator_quote": null,
+    "status": "accepted",
+    "date": "2026-12-01",
+    "operator_quote": "通过 授权合入",
     "scope": "1280/390 renders of the end of the page (before/after)",
-    "context": "Awaiting the operator's visual acceptance via the coordinator session."
+    "context": "Relayed by the coordinator session: visual acceptance passed and merge authorized. MA row handled by the coordinator."
   }
 }

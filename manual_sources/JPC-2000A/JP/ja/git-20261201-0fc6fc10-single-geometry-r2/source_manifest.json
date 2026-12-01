@@ -1038,8 +1038,8 @@
     },
     {
       "path": "source/approval.json",
-      "size": 2552,
-      "sha256": "6e0926ef7f9c7e31a575e07b3b73b760b048c52abfe261fbb8bb1529e7b4199b"
+      "size": 2625,
+      "sha256": "fd9283cd6f8c536ee4e0b9f6542687601c3a78dc37b1f3b059fbab345050f352"
     },
     {
       "path": "web/ja/_static/source_geometry.css",
@@ -1118,8 +1118,8 @@
     },
     {
       "path": "web/ja/manual.ir.json",
-      "size": 168517,
-      "sha256": "cc43901c7893be62146a26de2fe329f588a62452ec4e7d69573e6a195e3923a3"
+      "size": 168500,
+      "sha256": "5c794912031589fbe9e0444c7c5722b251002b6473584de9d3d2ea2bce270a0d"
     },
     {
       "path": "web/ja/manual_jpc2000a_jp_ja.md",
@@ -1177,7 +1177,7 @@
       "status": "operator-approved"
     }
   ],
-  "publication_status": "operator-approved-content-pending-visual-acceptance",
+  "publication_status": "operator-approved-git-only-release",
   "revision_of": {
     "version": "git-20261118-0fc6fc10-single-geometry-r1",
     "git_ref": "a3c40586d31176ffd0464013eda41da80b8b4673",
