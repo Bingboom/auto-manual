@@ -1,0 +1,1529 @@
+[
+ {
+  "slot": "overview-front",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "one AC output button and the 瞬間最大3000W rating on this PDF; JE-1000G front has AC1/AC2 buttons; JE-1000G content raster difference 2.69%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 8,
+  "bbox": [
+   26,
+   334,
+   346,
+   501
+  ],
+  "final_path": "assets/overview-front.png",
+  "sha256": "3976ab41d3d87ed6f396a57d7190e38290e9f651eafa08987d76adff324a6399",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "overview-right",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "ハンドル label and 最大約1450W rating on this PDF; JE-1000G right view labels 持ち手; JE-1000G content raster difference 2.46%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 9,
+  "bbox": [
+   26,
+   47,
+   346,
+   205
+  ],
+  "final_path": "assets/overview-right.png",
+  "sha256": "b6ae844646b17689e11a15c889e26c5487b6ec19c990a0accd9f8d0e46603a9f",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "power-on-off",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "product drawing shows the single AC button of JE-1000F; JE-1000G panel shows AC1/AC2; JE-1000G content raster difference 1.18%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 12,
+  "bbox": [
+   28.1,
+   75,
+   340.8,
+   207
+  ],
+  "strip": [
+   [
+    158.8,
+    154.6,
+    322.6,
+    204.6
+   ]
+  ],
+  "final_path": "assets/power-on-off.png",
+  "sha256": "b230d762ed8bfc01efe6074dbec02beb1f0a7072d52e58d201b07fa8bda20621",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "ac-output",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "single AC button and no AC1/AC2 note on this PDF; complete panel; JE-1000G content raster difference 1.50%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 12,
+  "bbox": [
+   28.1,
+   284.5,
+   340.8,
+   495.9
+  ],
+  "strip": [
+   [
+    39.5,
+    292.6,
+    210.9,
+    307.3
+   ]
+  ],
+  "final_path": "assets/ac-output.png",
+  "sha256": "0e1822b247dfd0d078a9ee45271795703b553010840af12bcbabd313528661ab",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "frequency",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "LCD readouts differ from the JE-1000G panel; JE-1000G content raster difference 0.98%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 13,
+  "bbox": [
+   28,
+   108.5,
+   340.8,
+   208.5
+  ],
+  "final_path": "assets/frequency.png",
+  "sha256": "6548092073fdcb9f11233b4e7821dff50a067ca82469b59b5ec6b0b1c18ca715",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "dc-usb-output",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "product drawing shows the single AC button of JE-1000F; JE-1000G content raster difference 0.37%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 13,
+  "bbox": [
+   28,
+   234.5,
+   340.8,
+   408.6
+  ],
+  "strip": [
+   [
+    38.3,
+    241.8,
+    209.9,
+    256.5
+   ]
+  ],
+  "final_path": "assets/dc-usb-output.png",
+  "sha256": "5db54d13f5da270258a672cd63c99dfd52412ea1ae18b8d6ab0f27d986389808",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "energy-saving",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "product drawing shows the single AC button of JE-1000F (the zoomed button keeps its printed AC1 silk-screen); JE-1000G content raster difference 0.27%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 14,
+  "bbox": [
+   29.1,
+   350,
+   341.9,
+   465.2
+  ],
+  "final_path": "assets/energy-saving.png",
+  "sha256": "690d53e6d23b350809934d37964dc3c7f2363953956e4ad805acf8e9a4717f59",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "led-light",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "panel geometry and product drawing differ from JE-1000G; JE-1000G content raster difference 3.78%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 15,
+  "bbox": [
+   27.2,
+   189.9,
+   339.9,
+   328.3
+  ],
+  "strip": [
+   [
+    37.5,
+    194,
+    333,
+    221
+   ],
+   [
+    250,
+    238,
+    334,
+    320
+   ]
+  ],
+  "final_path": "assets/led-light.png",
+  "sha256": "089a1b79b78d2bf27036ca0f731eb5bbe6f4fa2488410b37aef7ddbe65647eb3",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "lcd-screen",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "product drawing differs from JE-1000G; JE-1000G content raster difference 4.25%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 15,
+  "bbox": [
+   30,
+   355,
+   150,
+   470
+  ],
+  "final_path": "assets/lcd-screen.png",
+  "sha256": "cac39ffb09c1cb583d95a3a2a1df0f612b3326a5456064912207ac7d021bbe49",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "ups",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "product drawing (single AC) and wall outlet differ from JE-1000G; JE-1000G content raster difference 0.96%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 16,
+  "bbox": [
+   28.3,
+   271.5,
+   342.5,
+   495.4
+  ],
+  "strip": [
+   [
+    148,
+    414,
+    331,
+    458
+   ]
+  ],
+  "final_path": "assets/ups.png",
+  "sha256": "b3dc2ef3445b6007a959434ef35286340a6fcc597ad618dbd0a40af414b540a6",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "charging-ac",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "product drawing differs from JE-1000G; JE-1000G content raster difference 3.81%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 18,
+  "bbox": [
+   26,
+   101,
+   339.7,
+   232.2
+  ],
+  "final_path": "assets/charging-ac.png",
+  "sha256": "7f06315cdeca2c46b66ede9a62c3777256ce6e844b83139667155cf1be813672",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "charging-solar-200",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "product drawing differs from JE-1000G; JE-1000G content raster difference 3.19%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 19,
+  "bbox": [
+   26,
+   86.5,
+   339.7,
+   239.3
+  ],
+  "final_path": "assets/charging-solar-200.png",
+  "sha256": "be2c13793ab8efb341e88a31f374a8f876c7fdf39cd315a7bef73ecae813651e",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "charging-solar-100air",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "product drawing and crop differ from JE-1000G; JE-1000G content raster difference 7.18%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 19,
+  "bbox": [
+   27,
+   310.6,
+   340.7,
+   497.2
+  ],
+  "final_path": "assets/charging-solar-100air.png",
+  "sha256": "792d53016438fbe3d6b9b97a35618b081ef35da5800267ece56d23a49cfa116d",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "charging-car",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "product drawing differs from JE-1000G; JE-1000G content raster difference 3.48%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 20,
+  "bbox": [
+   25.7,
+   334.9,
+   338.8,
+   494.9
+  ],
+  "final_path": "assets/charging-car.png",
+  "sha256": "2a0245fef5e1ffe21f86128539fbcd1cffd3deadd064246b96e28619fdd386ca",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "app-qr",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "QR modules differ from the JE-1000G QR (1,016 pixels off by more than 80/255 after alignment); JE-1000G content raster difference 1.90%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 25,
+  "bbox": [
+   218.5,
+   98.5,
+   267,
+   147
+  ],
+  "final_path": "assets/app-qr.png",
+  "sha256": "362275bec1067856ec8cbf7b39941269688d1fc116ba85693bb24cfa80315809",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "app-panel",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "extract target original complete panel at 3x",
+  "reason": "control-panel leader labels (主電源ボタン / DC/USB出力ボタン / AC出力ボタン) differ from JE-1000G (AC1/AC2); JE-1000G content raster difference 4.01%. The replaced JE-1000F JP package art is textless redraws with HTML labels (native-*.svg), not complete source panels",
+  "physical_page": 25,
+  "bbox": [
+   30.2,
+   358.4,
+   343.2,
+   420.2
+  ],
+  "final_path": "assets/app-panel.png",
+  "sha256": "af5fee721aa9b0f9d1e238b871e947a3967eef1859526d5828e1ef900518b4b7",
+  "background": "retain complete panel, leader lines, captions, phone frames; in-panel body copy removed by strip and carried as native text"
+ },
+ {
+  "slot": "lcd-map",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "numbered LCD map; the replaced JE-1000F JP package file (content-cropped 4x raster mean difference 0.23% against this PDF, page 9)",
+  "physical_page": 9,
+  "bbox": [
+   40,
+   300,
+   330,
+   490
+  ],
+  "source_path": "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets/pdf-lcd-overview.svg",
+  "final_path": "assets/lcd-map.svg",
+  "sha256": "2bd62ac6c645f1f054e98a84b015948d31424c2c2f67ef94e85c09bf56ad90f7",
+  "background": "as stored"
+ },
+ {
+  "slot": "app-store",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "App Store / Google Play badges: same badge art (content-cropped 3x raster mean difference 1.55%, no pixel off by more than 80/255)",
+  "physical_page": 25,
+  "bbox": [
+   30,
+   98.5,
+   92,
+   140.5
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/app-store.png",
+  "final_path": "assets/app-store.png",
+  "sha256": "bf95fa8004fbc1a96f7d60aabf042d833c5262420376c94991d60b01cc7159d6",
+  "background": "as stored"
+ },
+ {
+  "slot": "app-add",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "App steps 2.1/2.2 phone frames: same App screens (0.54% content raster difference; residue is sub-pixel anti-aliasing of the 3x render)",
+  "physical_page": 25,
+  "bbox": [
+   98,
+   206.5,
+   258,
+   355.5
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/app-add.png",
+  "final_path": "assets/app-add.png",
+  "sha256": "d0ae1efe186d1bc895258b640aace539d5e1652b54074d414bd5c3b0c36655cb",
+  "background": "as stored"
+ },
+ {
+  "slot": "app-results",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "App steps 2.3-2.5 phone frames: same App screens, device name Explorer 1000 New (0.26% content raster difference; residue is sub-pixel anti-aliasing)",
+  "physical_page": 26,
+  "bbox": [
+   68,
+   101.5,
+   305.5,
+   243.5
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/app-results.png",
+  "final_path": "assets/app-results.png",
+  "sha256": "e76d00e5b20015bf3ea24a4ab03349d22594c38e2a45c3525501c5dc6644b963",
+  "background": "as stored"
+ },
+ {
+  "slot": "lcd-wifi",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   59.2,
+   39.3,
+   71.3,
+   48.4
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-wifi.svg",
+  "original_source_path": "manual_sources/JHP-1000A/US/en/git-20261028-cb256e64/assets/lcd-wifi.svg",
+  "final_path": "assets/lcd-wifi.svg",
+  "sha256": "025d98167b1d82c46378737406d51e7e8914c540d866b95aff23c6c6f95eada2",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-bluetooth",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   59.6,
+   58.8,
+   70.1,
+   70.8
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-bluetooth.svg",
+  "original_source_path": "manual_sources/JHP-1000A/US/en/git-20261028-cb256e64/assets/lcd-bluetooth.svg",
+  "final_path": "assets/lcd-bluetooth.svg",
+  "sha256": "d91583fcbb705f49a1931c4c4340f77bd090db2939cb097fdd59531c9471103c",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-quiet-charging",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   60.3,
+   101.4,
+   71.4,
+   112.5
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-quiet-charging.svg",
+  "original_source_path": "manual_sources/JHP-1000A/US/en/git-20261028-cb256e64/assets/lcd-quiet-charging.svg",
+  "final_path": "assets/lcd-quiet-charging.svg",
+  "sha256": "dc2fb2e4f6c647f41c161918788e02007f90b66a56528dd43cbc12597b73accd",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-charging-plan",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   59.8,
+   150.8,
+   70.2,
+   161.8
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-charging-plan.svg",
+  "original_source_path": "manual_sources/JE-2000F/US/en/git-20261028-c8ace563/assets/lcd-charging-plan.svg",
+  "final_path": "assets/lcd-charging-plan.svg",
+  "sha256": "ee3e513df75e5c962001fc8fc83477a6eff9602a019bb4c9aba61325abc596d7",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-self-powered",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   59.4,
+   205.5,
+   72.2,
+   217.4
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-self-powered.svg",
+  "original_source_path": "manual_sources/JE-2000F/US/en/git-20261028-c8ace563/assets/lcd-self-powered.svg",
+  "final_path": "assets/lcd-self-powered.svg",
+  "sha256": "4a2467cc1e741ec3c947ebdf9d2ebe776a3248effa54e1919219ed67df1370f1",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-tou",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   56.8,
+   272.9,
+   73.1,
+   284.3
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-tou.svg",
+  "original_source_path": "manual_sources/JE-2000F/US/en/git-20261028-c8ace563/assets/lcd-tou.svg",
+  "final_path": "assets/lcd-tou.svg",
+  "sha256": "3e109b30c2752883cb0d8c2f3925d690a49eaa71a102ebc34157b3d505d4fbe6",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-ups",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   57.1,
+   349.6,
+   72.9,
+   360.6
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-ups.svg",
+  "original_source_path": "manual_sources/JHP-1000B-RC/US/en/git-20261027-af8a0775/assets/lcd-ups.svg",
+  "final_path": "assets/lcd-ups.svg",
+  "sha256": "bc1ddb55dc7ed9695b5620f62768432c83ff11ec0c678e0161797a79ed1a7ff2",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-ac-power",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   57.7,
+   390.1,
+   73.3,
+   403.2
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-ac-power.svg",
+  "original_source_path": "manual_sources/JHP-1000A/US/en/git-20261028-cb256e64/assets/lcd-ac-power.svg",
+  "final_path": "assets/lcd-ac-power.svg",
+  "sha256": "7cd383960a42799d6bcd4f537e4f77ee69a6e0fe8fbc70b7a8cb2cbfd35213a3",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-output-voltage-frequency",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   48.7,
+   410.2,
+   82.4,
+   418.1
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-output-voltage-frequency.svg",
+  "original_source_path": "data/manual_sources/JE-1500C/TW/git-20261010-477dfbd7-reviewed/assets/lcd-09.svg",
+  "final_path": "assets/lcd-output-voltage-frequency.svg",
+  "sha256": "997e2759c6817ed17033e107f1fb6853419f002ca85e913f040c1bb560c2cc23",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-input-power",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   51.0,
+   425.4,
+   79.4,
+   440.5
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-input-power.svg",
+  "original_source_path": "manual_sources/JE-1500D/US/en/git-20261027-772c3698/assets/lcd-11-input-power.svg",
+  "final_path": "assets/lcd-input-power.svg",
+  "sha256": "6ff2944dca1d3f766ee569bbaad813fd04e0e128c63890882c75337278c14f3c",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-remaining-charge-time",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   53.9,
+   444.9,
+   76.5,
+   455.9
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-remaining-charge-time.svg",
+  "original_source_path": "manual_sources/JE-1500D/US/en/git-20261027-772c3698/assets/lcd-12-remaining-charge-time.svg",
+  "final_path": "assets/lcd-remaining-charge-time.svg",
+  "sha256": "736391c9eb538f41f59ec95901e6cf53fdd7173ad66f113442803da3443bbabd",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-ac-wall-charging",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   58.9,
+   460.8,
+   69.7,
+   472.9
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-ac-wall-charging.svg",
+  "original_source_path": "manual_sources/JE-2000F/US/en/git-20261028-c8ace563/assets/lcd-ac-wall-charging.svg",
+  "final_path": "assets/lcd-ac-wall-charging.svg",
+  "sha256": "42a1fac988e8fe1986b7d9f01cec679b1c83b73b79b41307c275027e7eb315ff",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-car-charging",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 10,
+  "glyph_bbox": [
+   59.6,
+   479.1,
+   69.6,
+   491.2
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-car-charging.svg",
+  "original_source_path": "manual_sources/JE-2000F/US/en/git-20261028-c8ace563/assets/lcd-car-charging.svg",
+  "final_path": "assets/lcd-car-charging.svg",
+  "sha256": "7a720e75d1430cf07f269ab8db29dad0192ce31440f0d804051913c96acd2e47",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-solar-charging",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   60.4,
+   38.6,
+   72.3,
+   50.4
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-solar-charging.svg",
+  "original_source_path": "manual_sources/JHP-1000A/US/en/git-20261028-cb256e64/assets/lcd-solar-charging.svg",
+  "final_path": "assets/lcd-solar-charging.svg",
+  "sha256": "a73f5be85d5d7b12e7025064db34ffe6f55622dd7bb0c49d7172ba55929124a0",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-battery-saving",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   61.2,
+   78.5,
+   72.0,
+   90.1
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-battery-saving.svg",
+  "original_source_path": "manual_sources/JE-2000F/US/en/git-20261028-c8ace563/assets/lcd-battery-saving.svg",
+  "final_path": "assets/lcd-battery-saving.svg",
+  "sha256": "bb303c07618a58406921e437c1e8c8dc95120570e331a5a25862c5506fde8466",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-charging-power-limit",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   60.7,
+   127.4,
+   72.5,
+   138.7
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-charging-power-limit.svg",
+  "original_source_path": "manual_sources/JE-2000F/US/en/git-20261028-c8ace563/assets/lcd-charging-power-limit.svg",
+  "final_path": "assets/lcd-charging-power-limit.svg",
+  "sha256": "c87ba48c6fe71374039cfeff6beaedfea341f201bcbc365f8c4366795ba5ab22",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-battery-power",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   56.9,
+   159.0,
+   76.3,
+   178.3
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-battery-power.svg",
+  "original_source_path": "data/manual_sources/JE-1500C/TW/git-20261010-477dfbd7-reviewed/assets/lcd-15.svg",
+  "final_path": "assets/lcd-battery-power.svg",
+  "sha256": "463a1423db307feeb0045dbe94a9844b65ffcde9977db8de1c5993c046469aa4",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-low-battery",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   59.7,
+   199.7,
+   73.4,
+   207.9
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-low-battery.svg",
+  "original_source_path": "manual_sources/JHP-1000A/US/en/git-20261028-cb256e64/assets/lcd-low-battery.svg",
+  "final_path": "assets/lcd-low-battery.svg",
+  "sha256": "78125119f55459a2604f9eba335c8aff512add4f620f0965029ad1110f60423c",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-remaining-battery-percentage",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   52.8,
+   230.1,
+   80.4,
+   244.4
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-remaining-battery-percentage.svg",
+  "original_source_path": "manual_sources/JE-1500D/US/en/git-20261027-772c3698/assets/lcd-18-remaining-battery.svg",
+  "final_path": "assets/lcd-remaining-battery-percentage.svg",
+  "sha256": "223ed59f409c3738fed9f1de1bc9ec961227c2f918b9dc5be612d5921ed9e50b",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-discharge-timer",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   60.2,
+   262.8,
+   73.0,
+   277.2
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-discharge-timer.svg",
+  "original_source_path": "manual_sources/JE-2000F/US/en/git-20261028-c8ace563/assets/lcd-discharge-timer.svg",
+  "final_path": "assets/lcd-discharge-timer.svg",
+  "sha256": "88fd2e5b31ea1a49bfd11583fe951379a7c0056ce5d14f9624aa4b1d98da558d",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-energy-saving",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   59.1,
+   301.1,
+   74.1,
+   311.3
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-energy-saving.svg",
+  "original_source_path": "manual_sources/JE-2000F/US/en/git-20261028-c8ace563/assets/lcd-energy-saving.svg",
+  "final_path": "assets/lcd-energy-saving.svg",
+  "sha256": "43db1b7306e1283590e4bd8992c0b6d207932909d53963ed20fcec9c6992c2d5",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-high-temperature",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   62.6,
+   331.9,
+   70.6,
+   343.4
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-high-temperature.svg",
+  "original_source_path": "manual_sources/JHP-2000A-RC/US/en/git-20261027-e27d4db5/assets/lcd-high-temperature.svg",
+  "final_path": "assets/lcd-high-temperature.svg",
+  "sha256": "fa84a3714248370fd5ae0d392e37be607d9fe948f8d2fd7c884609bdb4073dc4",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-low-temperature",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   62.6,
+   362.8,
+   70.6,
+   374.4
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-low-temperature.svg",
+  "original_source_path": "manual_sources/JHP-2000A-RC/US/en/git-20261027-e27d4db5/assets/lcd-low-temperature.svg",
+  "final_path": "assets/lcd-low-temperature.svg",
+  "sha256": "29e4842f2bbd8e2ef8e6349366e676babc70681c93c5595cfc36e3bd5bf8eb76",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-fault-code",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   57.8,
+   393.1,
+   75.3,
+   409.3
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-fault-code.svg",
+  "original_source_path": "manual_sources/JE-1500B/US/en/git-20261027-bb5a455b/assets/lcd-fault-code.svg",
+  "final_path": "assets/lcd-fault-code.svg",
+  "sha256": "caa74781023649074ad104ead1e56449d19cc3e7f478afce208f2ebd0979f9be",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-output-power",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   50.5,
+   425.5,
+   82.7,
+   442.5
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-output-power.svg",
+  "original_source_path": "manual_sources/JE-5000A/US/en/git-20261028-804ebe78/assets/lcd-22-output-power.svg",
+  "final_path": "assets/lcd-output-power.svg",
+  "sha256": "e131ca507aa0255619a9e81d946610c8dfdc43b5a11decde4a86be52355801d5",
+  "background": "transparent"
+ },
+ {
+  "slot": "lcd-remaining-discharge-time",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 11,
+  "glyph_bbox": [
+   50.9,
+   460.9,
+   82.3,
+   472.6
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/lcd-remaining-discharge-time.svg",
+  "original_source_path": "manual_sources/JE-1500D/US/en/git-20261027-772c3698/assets/lcd-23-remaining-discharge-time.svg",
+  "final_path": "assets/lcd-remaining-discharge-time.svg",
+  "sha256": "f0d00ad7132ba49d9b59a34dab464271d67299d7d9baefbdec8829c022503f36",
+  "background": "transparent"
+ },
+ {
+  "slot": "button-power",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 16,
+  "glyph_bbox": [
+   48.9,
+   58.2,
+   72.2,
+   81.6
+  ],
+  "source_path": "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets/shared-buttons/power.svg",
+  "final_path": "assets/button-power.svg",
+  "sha256": "457285c35d6deb52a01bf2e86a430cdbbd1553299a6eac652a372427bfa6c2ed",
+  "background": "transparent"
+ },
+ {
+  "slot": "button-ac",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 16,
+  "glyph_bbox": [
+   106.3,
+   58.2,
+   129.6,
+   81.5
+  ],
+  "source_path": "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets/shared-buttons/ac.svg",
+  "final_path": "assets/button-ac.svg",
+  "sha256": "74bcd0bb2a825ff4d7831dbdb368f4d13cdf5cf1d741e349f8bc649ee1898839",
+  "background": "transparent"
+ },
+ {
+  "slot": "button-dc-usb",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 16,
+  "glyph_bbox": [
+   106.3,
+   96.4,
+   129.6,
+   119.7
+  ],
+  "source_path": "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets/shared-buttons/dc_usb.svg",
+  "final_path": "assets/button-dc-usb.svg",
+  "sha256": "3355388bad2221362a63dfad0c04fb9c15f521866166144cd3a644bde14e5864",
+  "background": "transparent"
+ },
+ {
+  "slot": "button-light",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 16,
+  "glyph_bbox": [
+   106.3,
+   170.8,
+   129.6,
+   194.1
+  ],
+  "source_path": "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets/shared-buttons/led.svg",
+  "final_path": "assets/button-light.svg",
+  "sha256": "9bfcc75dae807c470b6a6647de0112a986804e82abfede0c93cc2b100dcd3268",
+  "background": "transparent"
+ },
+ {
+  "slot": "inbox-unit",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 8,
+  "glyph_bbox": [
+   47.3,
+   109.1,
+   120.6,
+   163
+  ],
+  "source_path": "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets/inbox-unit.svg",
+  "final_path": "assets/inbox-unit.svg",
+  "sha256": "2dd28c518faee1c01f62c1fc272fde47101cb43af8c13b133d0576d6273bd3d4",
+  "background": "transparent"
+ },
+ {
+  "slot": "inbox-documents",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets",
+   "every tracked SVG under manual_sources/ and data/manual_sources/ already compared for the JE-1000G JP release"
+  ],
+  "decision": "reuse existing file byte-identically",
+  "reason": "passes the fixed 2% glyph comparison against this PDF; derive_assets.py recomputes the comparison on every run",
+  "physical_page": 8,
+  "glyph_bbox": [
+   272.4,
+   102.3,
+   311.1,
+   155.2
+  ],
+  "source_path": "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets/inbox-documents.svg",
+  "final_path": "assets/inbox-documents.svg",
+  "sha256": "56fc08a6c7056ee343aac2684164a4e0bebb8693c378734533e939bb0ba47402",
+  "background": "transparent"
+ },
+ {
+  "slot": "recycle-li-ion",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "native vector extraction from this PDF",
+  "reason": "no existing file within 2% (JE-1000G mark sits at different geometry; extracted from this PDF)",
+  "physical_page": 4,
+  "glyph_bbox": [
+   36,
+   64.4,
+   56.5,
+   84.2
+  ],
+  "final_path": "assets/recycle-li-ion.svg",
+  "sha256": "581eda5d80449ff64eae74a6f42886c7a6b70706195db1b07e55132255b17f4c",
+  "background": "transparent"
+ },
+ {
+  "slot": "weee",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "native vector extraction from this PDF",
+  "reason": "crossed bin with bar of this PDF; extracted",
+  "physical_page": 4,
+  "glyph_bbox": [
+   38.8,
+   161,
+   56.3,
+   185.8
+  ],
+  "final_path": "assets/weee.svg",
+  "sha256": "7cb6c6a7ffe59d3b79c587d9980a8ccc4cd8d9394c4bc0cc9b7bccd1817cf17b",
+  "background": "transparent"
+ },
+ {
+  "slot": "weee-battery",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "native vector extraction from this PDF",
+  "reason": "second crossed bin (no bar) of the 電池および蓄電池 panel, new in this edition; no existing match",
+  "physical_page": 4,
+  "glyph_bbox": [
+   192.8,
+   111.9,
+   215.4,
+   135.7
+  ],
+  "final_path": "assets/weee-battery.svg",
+  "sha256": "340c6f48d7c35bb86df7636788cce647971b6cf9de0105de694fdb2f99794746",
+  "background": "transparent"
+ },
+ {
+  "slot": "inbox-ac-cable",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "native vector extraction from this PDF",
+  "reason": "existing JP cable files exceed 2% (same finding as JE-1000G)",
+  "physical_page": 8,
+  "glyph_bbox": [
+   162.9,
+   97.1,
+   210.9,
+   165.2
+  ],
+  "final_path": "assets/inbox-ac-cable.svg",
+  "sha256": "cd4bc10996d7b051f41d3e0ee8cbdfe8379b8870eb6aa5df38bda522df61f4bd",
+  "background": "transparent"
+ },
+ {
+  "slot": "energy-12h",
+  "searched": [
+   "manual_sources/JE-1000F/JP/ja/git-20260930-d88b32fe-jp-reviewed/web/ja/assets",
+   "manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols/assets",
+   "manual_sources/JE-1500D/JP/ja/git-20261019-6ddeef54-v2/assets",
+   "manual_sources/JE-1000F/US/en/git-20261130-951ba3e4-full-source-conversion/assets"
+  ],
+  "decision": "native vector extraction from this PDF",
+  "reason": "the replaced package energy-12h.svg is a hand-drawn approximation (circle + text) that fails the fixed 2% comparison; no shared 12H file exists",
+  "physical_page": 14,
+  "glyph_bbox": [
+   304.4,
+   298.2,
+   318.4,
+   307.4
+  ],
+  "final_path": "assets/energy-12h.svg",
+  "sha256": "eba53b3258e98ce23e7552b94e675b9758d837adf09c48ebcd5044f3cbb51eb1",
+  "background": "transparent"
+ },
+ {
+  "slot": "symbol-01",
+  "searched": [
+   "docs/renderers/web/assets/shared/symbols/manifest.json"
+  ],
+  "decision": "bind operator-confirmed canonical_groups canonical (byte copy)",
+  "reason": "symbol admission row in source_manifest.json (2% comparison or caption release, SCG-20261103)",
+  "physical_page": 3,
+  "glyph_bbox": [
+   38,
+   303,
+   61.5,
+   324
+  ],
+  "source_path": "docs/renderers/web/assets/shared/symbols/native-v1/symbol_warning_triangle.svg",
+  "final_path": "assets/symbol-01.svg",
+  "sha256": "0f41fe5ea49fb7a830cab90d2a5473587dd8a0c04db775b42953f58dbea3fb0a",
+  "background": "transparent"
+ },
+ {
+  "slot": "symbol-02",
+  "searched": [
+   "docs/renderers/web/assets/shared/symbols/manifest.json"
+  ],
+  "decision": "bind operator-confirmed canonical_groups canonical (byte copy)",
+  "reason": "symbol admission row in source_manifest.json (2% comparison or caption release, SCG-20261103)",
+  "physical_page": 3,
+  "glyph_bbox": [
+   38.5,
+   343.5,
+   61,
+   361
+  ],
+  "source_path": "docs/renderers/web/assets/shared/symbols/native-v1/symbol_read_manual.svg",
+  "final_path": "assets/symbol-02.svg",
+  "sha256": "1d2087064f92538d3b0762607056ac268f1d1c24e8f446c66626ac35c4e43584",
+  "background": "transparent"
+ },
+ {
+  "slot": "symbol-03",
+  "searched": [
+   "docs/renderers/web/assets/shared/symbols/manifest.json"
+  ],
+  "decision": "bind operator-confirmed canonical_groups canonical (byte copy)",
+  "reason": "symbol admission row in source_manifest.json (2% comparison or caption release, SCG-20261103)",
+  "physical_page": 3,
+  "glyph_bbox": [
+   40,
+   380.5,
+   60,
+   401
+  ],
+  "source_path": "docs/renderers/web/assets/shared/symbols/native-v1/symbol_no_open_flame.svg",
+  "final_path": "assets/symbol-03.svg",
+  "sha256": "4a82cdd8683e595eb3c9f63ecce457ca53cc5ea6c3f5906ecd7e1d8a4b3be01f",
+  "background": "transparent"
+ },
+ {
+  "slot": "symbol-04",
+  "searched": [
+   "docs/renderers/web/assets/shared/symbols/manifest.json"
+  ],
+  "decision": "bind operator-confirmed canonical_groups canonical (byte copy)",
+  "reason": "symbol admission row in source_manifest.json (2% comparison or caption release, SCG-20261103)",
+  "physical_page": 3,
+  "glyph_bbox": [
+   40,
+   420.7,
+   60,
+   441
+  ],
+  "source_path": "docs/renderers/web/assets/shared/symbols/native-v1/symbol_keep_away_from_children.svg",
+  "final_path": "assets/symbol-04.svg",
+  "sha256": "a58074f90ef83ab647ae94215dc0e3315cb9d113aaa4e104a6b26dc3b241d899",
+  "background": "transparent"
+ },
+ {
+  "slot": "symbol-05",
+  "searched": [
+   "docs/renderers/web/assets/shared/symbols/manifest.json"
+  ],
+  "decision": "bind operator-confirmed canonical_groups canonical (byte copy)",
+  "reason": "symbol admission row in source_manifest.json (2% comparison or caption release, SCG-20261103)",
+  "physical_page": 3,
+  "glyph_bbox": [
+   40,
+   462,
+   59,
+   481.5
+  ],
+  "source_path": "docs/renderers/web/assets/shared/symbols/native-v1/symbol_do_not_dismantle.svg",
+  "final_path": "assets/symbol-05.svg",
+  "sha256": "5ad4fa830a5b4f9bf23af4c09493fc2610f8fda94ea6fcf925288d1cb6491f33",
+  "background": "transparent"
+ },
+ {
+  "slot": "symbol-06",
+  "searched": [
+   "docs/renderers/web/assets/shared/symbols/manifest.json"
+  ],
+  "decision": "bind operator-confirmed canonical_groups canonical (byte copy)",
+  "reason": "symbol admission row in source_manifest.json (2% comparison or caption release, SCG-20261103)",
+  "physical_page": 3,
+  "glyph_bbox": [
+   195.5,
+   304,
+   213.5,
+   322.5
+  ],
+  "source_path": "docs/renderers/web/assets/shared/symbols/native-v1/h1-jp-unplug.svg",
+  "final_path": "assets/symbol-06.svg",
+  "sha256": "929b4c29510c6360c244a2000a47b265549270d571e78f91fe4d06e45db9cdaf",
+  "background": "transparent"
+ },
+ {
+  "slot": "symbol-07",
+  "searched": [
+   "docs/renderers/web/assets/shared/symbols/manifest.json"
+  ],
+  "decision": "bind operator-confirmed canonical_groups canonical (byte copy)",
+  "reason": "symbol admission row in source_manifest.json (2% comparison or caption release, SCG-20261103)",
+  "physical_page": 3,
+  "glyph_bbox": [
+   195,
+   342,
+   213.6,
+   360.4
+  ],
+  "source_path": "docs/renderers/web/assets/shared/symbols/native-v1/je1000d-jp-00c43a89-symbol-03.svg",
+  "final_path": "assets/symbol-07.svg",
+  "sha256": "585a0c72abdb9fc1d69d31554d249730f1361dfc49a501423dd0204e0637a387",
+  "background": "transparent"
+ },
+ {
+  "slot": "symbol-08",
+  "searched": [
+   "docs/renderers/web/assets/shared/symbols/manifest.json"
+  ],
+  "decision": "bind operator-confirmed canonical_groups canonical (byte copy)",
+  "reason": "symbol admission row in source_manifest.json (2% comparison or caption release, SCG-20261103)",
+  "physical_page": 3,
+  "glyph_bbox": [
+   195,
+   383.5,
+   213.6,
+   402
+  ],
+  "source_path": "docs/renderers/web/assets/shared/symbols/native-v1/je1000d-jp-00c43a89-symbol-05.svg",
+  "final_path": "assets/symbol-08.svg",
+  "sha256": "4728b4a0ab80e8376ff756d9af98d92c1906d3461e44eb4905899b6212cc003c",
+  "background": "transparent"
+ },
+ {
+  "slot": "symbol-09",
+  "searched": [
+   "docs/renderers/web/assets/shared/symbols/manifest.json"
+  ],
+  "decision": "bind operator-confirmed canonical_groups canonical (byte copy)",
+  "reason": "symbol admission row in source_manifest.json (2% comparison or caption release, SCG-20261103)",
+  "physical_page": 3,
+  "glyph_bbox": [
+   195,
+   422,
+   215,
+   442
+  ],
+  "source_path": "docs/renderers/web/assets/shared/symbols/native-v1/h1-jp-mandatory.svg",
+  "final_path": "assets/symbol-09.svg",
+  "sha256": "15085233115a91f206f200ae9f6e83fff442666c8db13ba61a76bea84575c7c2",
+  "background": "transparent"
+ },
+ {
+  "slot": "symbol-10",
+  "searched": [
+   "docs/renderers/web/assets/shared/symbols/manifest.json"
+  ],
+  "decision": "bind operator-confirmed canonical_groups canonical (byte copy)",
+  "reason": "symbol admission row in source_manifest.json (2% comparison or caption release, SCG-20261103)",
+  "physical_page": 3,
+  "glyph_bbox": [
+   195,
+   463,
+   215,
+   483
+  ],
+  "source_path": "docs/renderers/web/assets/shared/symbols/native-v1/h1-jp-prohibited.svg",
+  "final_path": "assets/symbol-10.svg",
+  "sha256": "62ab4ebf16c135818b65e1a9e78f5638ee063a331c43883a9e72af66ee39738d",
+  "background": "transparent"
+ }
+]

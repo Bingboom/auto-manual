@@ -1,0 +1,15 @@
+{
+  "schema_version": "external-source-pointer/v1",
+  "storage_role": "published_docs",
+  "file_name": "JE-1000F-JP-JA.pdf",
+  "sha256": "f6570286d5467dfe9e58faefe2e05be88e19bfd236e92731259570440b95daa2",
+  "size_bytes": 6803814,
+  "feishu": {
+    "table_id": "tbljbjaXaTD6V9PO",
+    "record_id": "reczz28SfbsHcVX8",
+    "field_name": "单语言",
+    "file_token": "ONRfbCF69oL8E8xOyYicVrgJnAg"
+  },
+  "local_relpath": "JE-1000F-JP-JA.pdf",
+  "notes": "Feishu-verified 说明书转网页 单语言 attachment 【Jackery ポータブル電源 1000 New】说明书-JP.pdf (child material 16-0102-000373); token bytes verified by the coordinator 2026-12-01."
+}
