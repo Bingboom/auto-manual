@@ -8,8 +8,8 @@
     },
     {
       "path": "README.md",
-      "size": 3535,
-      "sha256": "fef541b63070ba8fe75afa6b2b6085882dd298f6f56a4ffb04c60fc36f842f1f"
+      "size": 3453,
+      "sha256": "8177ecd17c37c7bff00cd1ac9b32860b2cbb48712aeac82a3a013c94a56b7920"
     },
     {
       "path": "assets/ac.png",
@@ -273,8 +273,8 @@
     },
     {
       "path": "source/approval.json",
-      "size": 1961,
-      "sha256": "793c887952b030102dd2d7441cdde6e13a1948e9d2902cdfa3fda11b247e258e"
+      "size": 2091,
+      "sha256": "26ad26a9f5c3d139b98cd43f685e931a7d472d33e3bec1b584b5bf2502354dcb"
     },
     {
       "path": "source/asset_decisions.json",
@@ -598,8 +598,8 @@
     },
     {
       "path": "web/en/manual.ir.json",
-      "size": 384317,
-      "sha256": "d0309988a050fea5c54d4b9f8463754aa4431c3c29df46e504166dbba378b778"
+      "size": 384300,
+      "sha256": "e9547625332a166ad8b07c09bb363557f92abc1d636fd78f6f6de4ef6242d691"
     },
     {
       "path": "web/en/manual_jbp1000bsil_us_en.md",
@@ -1621,12 +1621,12 @@
   "live_bitable_dependency": false,
   "phase2_enrolled": false,
   "source_acceptance": {
-    "status": "operator-content-decision; visual acceptance pending",
+    "status": "operator-content-decision; visual acceptance accepted",
     "scope": "English only: remove the POWER ON/OFF note; inherit the LCD line break and shared-style migration of the parent candidate",
     "approval": "source/approval.json"
   },
   "publication_eligible": true,
-  "publication_status": "operator-approved-content-pending-visual-acceptance",
+  "publication_status": "operator-approved-git-only-release",
   "revision_of": {
     "package": "data/manual_sources/JBP-1000B-SIL/US/git-20261110-7afcb2a1-lcd-linebreak",
     "manifest_sha256": "af1d82b9a29e93b82ee2aeff753f5d9a9cf9c17ff8a69bc9121c92582ab3917b"

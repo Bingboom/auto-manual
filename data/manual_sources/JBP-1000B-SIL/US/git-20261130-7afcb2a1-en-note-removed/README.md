@@ -35,4 +35,4 @@ python3 -m unittest tests.test_jbp1000b_sil_us_en_note_removed
 
 ## Release
 
-Visual acceptance status is in `source/approval.json`. After acceptance, set it to `accepted`, then rerun `derive_release.py` and `refresh_manifest.py`. The publication status changes and the inventory is rebound. Then seal the English evidence at the real source commit (input-paths.md §2.2) and assemble only the `en` route.
+The operator accepted the renders on 2026-12-01, including the inherited LCD line break and shared-skin panels (`source/approval.json`). Seal the English evidence at the real source commit (input-paths.md §2.2) and assemble only the `en` route.
