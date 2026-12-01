@@ -60,7 +60,7 @@
   ],
   "live_bitable_dependency": false,
   "phase2_enrolled": false,
-  "publication_status": "candidate-pending-operator-review",
+  "publication_status": "operator-authorized-git-only-release",
   "build_boundary": "This Git-only package replaces the phase2/template-built US page; build.py does not validate this body. build_content.py binds the transcription to shared ComponentSpecs; rebuild.py replays them through manual-ir/v2 and the shared Web/MyST pipeline with the prepared-document shared-style gate and symbol admission.",
   "repo_inputs": [],
   "component_map": [
@@ -693,14 +693,14 @@
   },
   "inputs": [
     {
-      "path": "JE-1000F-US-en-V2.pdf",
-      "size": 4622489,
-      "sha256": "951ba3e4d234f2f39162e04df3baaa97a47ba59bf40e98f1f02d1eaa6798984d"
+      "path": "JE-1000F-US-en-V2.pdf.source-pointer.json",
+      "size": 648,
+      "sha256": "fdb40d7442b7d10d01129dd386c3e2e56bb8ba8a235acb97fe8c1e61f6f44844"
     },
     {
       "path": "README.md",
-      "size": 4080,
-      "sha256": "510e4257618a182b7757641f5a3263a54c7b60153a1e0fa21c1d49c8c6725e26"
+      "size": 4275,
+      "sha256": "dfd078debba743d8cc42c6b531bb2c284b5b13646ba58e205a5babc3d6a6f0e3"
     },
     {
       "path": "assets/ac-output.png",
@@ -1076,6 +1076,11 @@
       "path": "refresh_manifest.py",
       "size": 2863,
       "sha256": "d42cfaef0a934f9198c9cc39ba1cad422d718f0d01ab202391702aec5222d6a6"
+    },
+    {
+      "path": "source/approval.json",
+      "size": 15874,
+      "sha256": "6c75a2e7f20ee115263c7e415a24197e848676fd87b0aed7ceea42b015295a08"
     },
     {
       "path": "source/asset_decisions.json",

@@ -2,12 +2,12 @@
 
 Operator decision, 2026-11-30: 「按最新 PDF 重新转换」 for the two template-built US English Web manuals. This package converts the Jackery Explorer 1000 English manual afresh from its current single-language PDF. It replaces the template-built page on route `JE-1000F/US/en/md` (`manual_je1000f_us.md`, version 2.5, built from `review/JE-1000F-US`). Route, manual file name and legacy metadata (`legacy_default: true`, `legacy_route: JE-1000F/US/md`, `legacy_aliases: [manual_je1000f_us]`) are kept identical so existing links keep working.
 
-**Status: `candidate-pending-operator-review`.** The IR is not publication-eligible until the operator accepts the 1280/390 renders. Release then adds `source/approval.json` (operator quote, `verified_inputs` over the reviewed inputs), sets `publication_status` to `operator-authorized-git-only-release`, reruns `refresh_manifest.py`, `rebuild.py`, the stored render copy and `refresh_manifest.py frozen` (see the JHP-1000A release precedent).
+**Status: `operator-authorized-git-only-release`.** On 2026-12-01 the operator reviewed the 1280/390 renders of the candidate (commit `95f48fd3`) and decided 「1 通过 2 可以 3 保留 4 保留 5 接受 授权合入」: visual acceptance passed, the Feishu source pointer may be written, every printed source error stays verbatim (including the key-combination row-3 label order), the font rendering of 「x」 is accepted, and merge is authorized (MA row recorded by the coordinator). `source/approval.json` binds every reviewed `source/` and `assets/` input, and the IR is publication-eligible. Publication itself is a separate operation.
 
 ## Source authority
 
 - 「【Jackery Explorer 1000】说明书-EN.pdf」, SHA-256 `951ba3e4d234f2f39162e04df3baaa97a47ba59bf40e98f1f02d1eaa6798984d`, 4,622,489 bytes, 22 pages, cover Model JE-1000F / JE-1000F-SG, V2. 说明书转网页 record `reczz28Sj9nxxBKS`, child material 16-0102-000404.
-- The PDF is not committed. Builds read it as `JE-1000F-US-en-V2.pdf` next to this README. The external-source pointer (`JE-1000F-US-en-V2.pdf.source-pointer.json`) still needs the Feishu attachment `table_id`, `field_name` and `file_token`. `refresh_manifest.py` pins the pointer instead of the PDF once it exists.
+- The PDF is not committed. `JE-1000F-US-en-V2.pdf.source-pointer.json` binds it to the 说明书转网页 attachment (table `tbljbjaXaTD6V9PO`, field 单语言). Builds read the PDF as `JE-1000F-US-en-V2.pdf` next to this README when present, and the pointer otherwise; `refresh_manifest.py` pins the pointer.
 - Every glyph is outlined. `source/transcription.json` holds the 498-line transcription, cross-checked with Tesseract in both directions. Wording, punctuation and spelling stay as printed. `source_manifest.json:source_concerns` lists suspected source errors for the source owner.
 - Model facts come only from this PDF. The JHP-1000A US full-source-alignment release supplies structure, component bindings and the source-geometry method; it is the same document family.
 
