@@ -1,0 +1,51 @@
+{
+  "target": {
+    "model": "JPC-2000A",
+    "region": "JP",
+    "languages": [
+      "ja"
+    ],
+    "technical_version": "git-20261201-0fc6fc10-single-geometry-r2",
+    "printed_manual_version": null
+  },
+  "source_sha256": "0fc6fc10013db5ce3ee6a241c0c0e1ca6541af63eaa6bf1e67cf5c17de4ed54f",
+  "authority_date": "2026-12-01",
+  "operator_quotes": [
+    "2 删"
+  ],
+  "authority_context": "Said by the operator in the coordinator session on 2026-12-01: delete the English manufacturer block from the Japanese page, mirroring the JS-40A JP/ja r2 decision 「3 删」. Nothing else changes. The page has no contact QR, so no QR decision applies.",
+  "decisions": [
+    {
+      "id": "JPC2000A-JP-P07-MANUFACTURER-REMOVED",
+      "item": "English manufacturer block at the end of the page",
+      "physical_page": 7,
+      "choice": "2 删",
+      "effect": "Remove 「Manufacturer/Factory: Shenzhen Hello Tech Energy Co.,Ltd.」 and its three English factory-address lines. They were the only Web content of body-source physical page 7, so that IR page is dropped; the page now ends with the サービス warranty card. No other copy, layout or artwork changes."
+    }
+  ],
+  "source_pdf": {
+    "role": "Japanese single-language body source of the published version; unchanged. Local-only retention (code-as-doc/reviews/single_language_web_batch_2026-11-18.md).",
+    "material_code": "38-0001-000637",
+    "display_filename": "38-0001-000637_Jackery_Extreme_Guard_Carrying_Bag_JA.pdf",
+    "sha256": "0fc6fc10013db5ce3ee6a241c0c0e1ca6541af63eaa6bf1e67cf5c17de4ed54f",
+    "size": 2097958,
+    "physical_pages": 7
+  },
+  "operator_master_reference": {
+    "role": "Operator-supplied AI-compatible multilingual master, recorded for identity only. It is not the body source, is not committed and no source pointer was written: this package has no symbol table, so sealing does not resolve an original source.",
+    "display_name": "38-0001-000637 HTO815A-USCAEUUKJP-JAK 说明书 RoHS REACH-Q.pdf",
+    "sha256": "b34b635a690a489ded460d1709479d2ad3a437f3cabb59a23823fea1e3f60c72",
+    "size": 48553448,
+    "feishu_base": "WGVwb2HctauRi7sEiKqcIzTRn1c",
+    "feishu_table": "网页文档 (tblY0i9JUElmuuKb)",
+    "feishu_record_id": "reczz28bBUv1O9r3",
+    "feishu_field": "user manual"
+  },
+  "visual_acceptance": {
+    "status": "pending",
+    "date": null,
+    "operator_quote": null,
+    "scope": "1280/390 renders of the end of the page (before/after)",
+    "context": "Awaiting the operator's visual acceptance via the coordinator session."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "auto-manual-web-publish-target/v2",
+  "model": "JPC-2000A",
+  "region": "JP",
+  "lang": "ja",
+  "version": "git-20261118-0fc6fc10-single-geometry-r1",
+  "built_at": "2026-11-18T11:18:11.242622+00:00",
+  "git_ref": "a3c40586d31176ffd0464013eda41da80b8b4673",
+  "route": "JPC-2000A/JP/ja/md",
+  "manual": "manual_jpc2000a_jp_ja.md",
+  "language_scope": "single",
+  "language_projection_evidence_path": "evidence/language_projection_receipt.json",
+  "language_projection_evidence_sha256": "735956a18ee1bf8cba16d255c2f52e4428c754758644877146b2d6bb7e97bd17",
+  "legacy_default": true,
+  "legacy_route": "JPC-2000A/JP/md",
+  "legacy_aliases": [
+    "manual_jpc2000a_jp_ja"
+  ]
+}

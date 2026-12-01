@@ -1,0 +1,1207 @@
+{
+  "schema_version": "auto-manual-frozen-web-source/v1",
+  "target": {
+    "model": "JPC-2000A",
+    "region": "JP",
+    "languages": [
+      "ja"
+    ],
+    "technical_version": "git-20261201-0fc6fc10-single-geometry-r2"
+  },
+  "original_source": {
+    "filename": "source/original.pdf",
+    "display_filename": "38-0001-000637_Jackery_Extreme_Guard_Carrying_Bag_JA.pdf",
+    "path": "source/original.pdf",
+    "sha256": "0fc6fc10013db5ce3ee6a241c0c0e1ca6541af63eaa6bf1e67cf5c17de4ed54f",
+    "size": 2097958,
+    "physical_page_count": 7
+  },
+  "material": "38-0001-000637",
+  "language_scope": "single",
+  "source_authority": "User instruction 2026-11-17: continue the remaining 28 single-language manuals as Web manuals, skip already converted and deduplicate color editions. Exact supplied Japanese PDF governs, without translation or technical substitution.",
+  "source_role": "geometry-only source-local revision over the approved immutable JP transcription and ComponentSpecs",
+  "publication_eligible": true,
+  "pending_source_review": [],
+  "source_review": {
+    "status": "agent-checked-against-source-page-renders",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "normalizations": [
+      "Printed line wraps joined; print page/language markers, cover and language inventory omitted",
+      "Source model, quantities and technical data retained; no source facts transplanted",
+      "Complete localized figure-panel instructions are retained in accessibility text without adding duplicate visible captions."
+    ]
+  },
+  "included_source_pages": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "excluded_pages": [
+    {
+      "page": 1,
+      "reason": "cover"
+    },
+    {
+      "page": 7,
+      "reason": "English manufacturer block removed by operator decision 2026-12-01 「2 删」"
+    }
+  ],
+  "normalizations": [
+    "Printed line wraps joined; print page/language markers, cover and language inventory omitted",
+    "Source model, quantities and technical data retained; no source facts transplanted",
+    "Complete localized figure-panel instructions are retained in accessibility text without adding duplicate visible captions."
+  ],
+  "web_roots": {
+    "ja": "web/ja"
+  },
+  "component_applicability_review": {
+    "technical_tables": "HB-TABLE-SPEC",
+    "inbox": "HB-SPECIAL-INBOX when present",
+    "mechanical_art": "HB-SPECIAL-REFERENCE-FIGURE with full source boundaries; native surrounding steps",
+    "warranty": "HB-WARRANTY-SECTION when present",
+    "safety": "native numbered/list copy with source heading; no fabricated symbol row"
+  },
+  "live_bitable_dependency": false,
+  "build_boundary": "No new phase2 target registration. This source-local prepared adapter supplies native component flow to the existing Manual IR and shared Web renderer. It does not use a portable-power-specific PDF geometry recipe.",
+  "source_concerns": [
+    "Source heading 6 uses mixed Chinese/Japanese wording; preserved from printed source."
+  ],
+  "repo_inputs": [
+    {
+      "path": "docs/renderers/contracts/component_registry.yaml",
+      "sha256": "8c2313fc7382808efd5fd59e57a14adcd41423fb873498dd6033637647bd6795"
+    },
+    {
+      "path": "docs/renderers/contracts/web_app_components.css",
+      "sha256": "24b5364d0ca23552344685c782db270ddec9e727014aa71441f8a3170b311e6d"
+    },
+    {
+      "path": "docs/renderers/contracts/web_app_control_labels.css",
+      "sha256": "21d1efd3ad4a65196518c6a8ea787d68f45dd22be28cb989e4195cd91758ee94"
+    },
+    {
+      "path": "docs/renderers/contracts/web_base_art_components.css",
+      "sha256": "fafda9bde646de3907ab18a35d712cd4b61e4bcecbf0aca840651f6dd96fe82a"
+    },
+    {
+      "path": "docs/renderers/contracts/web_battery_pack_components.css",
+      "sha256": "a36844c9c4beaa9ea9f93b90ac602d9b62fc44924dff52eb52a0e0dffdf6d7e3"
+    },
+    {
+      "path": "docs/renderers/contracts/web_fcc_components.css",
+      "sha256": "f293ec637ef164e78c793d998d93cfeafe8fae9ef40adf6c1fe36cd0d456e83f"
+    },
+    {
+      "path": "docs/renderers/contracts/web_fcc_statement.css",
+      "sha256": "34cf40b5b37310ec2f44c560a2ab65a2465211221f75f0b746eb83752e7f361c"
+    },
+    {
+      "path": "docs/renderers/contracts/web_inbox_components.css",
+      "sha256": "e9343d659c4a423ac2bdc2b58005ffbf7e3b2e84424d1d37c574c803322532c3"
+    },
+    {
+      "path": "docs/renderers/contracts/web_manual.css",
+      "sha256": "9ee899cc83146bc9cb7cd6228efd48e131c4c9e6f317040921f9871ba6a506fc"
+    },
+    {
+      "path": "docs/renderers/contracts/web_operation_clock.css",
+      "sha256": "8b5229d556bfc4accdcb71f14eb46f88cdab2ff9c31571894e04c18d6a02eabd"
+    },
+    {
+      "path": "docs/renderers/contracts/web_registration_components.css",
+      "sha256": "a112dd88a80191254f946e91947a265680d8a99239f1cb60198e37f2e7acb23c"
+    },
+    {
+      "path": "docs/renderers/contracts/web_safety_components.css",
+      "sha256": "62cf2db468aa672bdd7ef5b8e6264f4905b0d79614c205e2b470a3e5c8807914"
+    },
+    {
+      "path": "docs/renderers/contracts/web_source_panels.css",
+      "sha256": "56dd2c89df20ebea5db2468349c8c6c5ebe97e0987ad2b7367f94029ce918477"
+    },
+    {
+      "path": "docs/renderers/contracts/web_symbols_fcc_components.css",
+      "sha256": "1753be358a168640d2102d6de4ab07d4d8b4605beb31068cdadb7c1050c341a9"
+    },
+    {
+      "path": "tools/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tools/app_ui_promotion.py",
+      "sha256": "88d63a5a11e8af6a723a1ece09992681b05c8bc7dff795fa0088450d65b1e6ee"
+    },
+    {
+      "path": "tools/asset_pipeline/__init__.py",
+      "sha256": "6019d91fb049384c74ea00f4c0cfcedc602160412806fc7a673ed6771af5d331"
+    },
+    {
+      "path": "tools/asset_pipeline/extract.py",
+      "sha256": "634c1b53fbc38b68b5b26d53138d88ac422700d30ab6fcae507972c3c6df863e"
+    },
+    {
+      "path": "tools/asset_pipeline/leaders.py",
+      "sha256": "cdcafbad09e13c4dbafd582110af1f86a7fc0ea4043212ec6eb86a38fc316c5d"
+    },
+    {
+      "path": "tools/asset_pipeline/models.py",
+      "sha256": "76c0df2a039bb68ce57acefd11da4cda59b402438ac61864b3d3665fa128729a"
+    },
+    {
+      "path": "tools/asset_pipeline/native_svg.py",
+      "sha256": "71ebda0955bdb920e948f85a3173e21f3f5f3b0e1989078ac3a189783c1b9f2b"
+    },
+    {
+      "path": "tools/asset_pipeline/package.py",
+      "sha256": "2adba7bdadc21f0a182699c968cc95a2a82f68a67cea3b79c8ae95ce2a01ea68"
+    },
+    {
+      "path": "tools/asset_pipeline/recipe.py",
+      "sha256": "d82e799cfde6157ff61fa6a7668148851850f4919df4f72541c73afa48abd3d2"
+    },
+    {
+      "path": "tools/asset_registry.py",
+      "sha256": "0b16eb8891f9217ea525b1a08ddddcfdb330582dc7eeca00ed48669e8158f63c"
+    },
+    {
+      "path": "tools/asset_rewrites.py",
+      "sha256": "ecfdc3c3f5c323ae9158a8b3c6cb10ed70f4f0592785cd469fb51646ab044256"
+    },
+    {
+      "path": "tools/asset_usage.py",
+      "sha256": "dc0c5aaf80aa5e08d3036c1b9169aca7b3416f42cbe99b573e15ff83675f284c"
+    },
+    {
+      "path": "tools/build/__init__.py",
+      "sha256": "8d28989be573663b983fb821c2e4be4870ecc48fb2dbdc5d2e75432dec737e87"
+    },
+    {
+      "path": "tools/build/docs_resolve.py",
+      "sha256": "2e4b9f8c9685f72051a3ae5d8dcd1ca85da9cb0a15801c2521db000f8aae7514"
+    },
+    {
+      "path": "tools/bundle_asset_finalize.py",
+      "sha256": "533c137d7a3e9a33fd9bca598a51ecad9e0079eed898f2afc1163d4f21d8f79b"
+    },
+    {
+      "path": "tools/capability_pages.py",
+      "sha256": "d387690a46dd4f7df1eb1982abe4470fb197407c415df5c7a7549bb91e78ea31"
+    },
+    {
+      "path": "tools/check/__init__.py",
+      "sha256": "23098b9d5a5108269a86fdb13540359f25fd67db99c68424c49aa35d78409f96"
+    },
+    {
+      "path": "tools/check/docs_capability.py",
+      "sha256": "edeabcceae8481fc0d6b08ea27d28f258965e9238aa6302ff873def26bb2df4d"
+    },
+    {
+      "path": "tools/component_specs/__init__.py",
+      "sha256": "92949fd4505309fa00c05ab8ce47bb641e6e7ab0a973befcdccb86fdb6b3aa1e"
+    },
+    {
+      "path": "tools/component_specs/adapters.py",
+      "sha256": "d2473634eee20324ac3db18521520ff3af1f03dd6d45c1699bfc35379539db81"
+    },
+    {
+      "path": "tools/component_specs/app.py",
+      "sha256": "3cb2f3ff415ac5d0cb0cc397d6a8713cd7f409fea811f7d4d113e33f4f1bcf2e"
+    },
+    {
+      "path": "tools/component_specs/app_adapters.py",
+      "sha256": "c1ffc7dffd98a0842f4e361c1c1ae626c9a8e09c8218841b850a15288b1b9183"
+    },
+    {
+      "path": "tools/component_specs/auto_resume.py",
+      "sha256": "2f1eab8d34e4c5209104d2204b1caa56d7551077e78ce3d21d900647c28564e4"
+    },
+    {
+      "path": "tools/component_specs/callout.py",
+      "sha256": "dbf8f9203833c299f77921eee55e12e1e7bf470080253cfd27f02fd538aa897e"
+    },
+    {
+      "path": "tools/component_specs/fcc.py",
+      "sha256": "b92a428d1de1265af6e2f1a8c9fcc98f84decb23de24795e457aee031edee3f0"
+    },
+    {
+      "path": "tools/component_specs/fcc_adapters.py",
+      "sha256": "8c18fa511ba4072c8e6a23a9a62ab265fad6ce83a9d3d45a94e8cee07b81756e"
+    },
+    {
+      "path": "tools/component_specs/fcc_declaration.py",
+      "sha256": "c630126d0896ef7c2298cb737bfa90efd331ff58d5ccb71df6ac9b91675f6582"
+    },
+    {
+      "path": "tools/component_specs/fcc_html.py",
+      "sha256": "47b2184fb1727bf0150759ed4ad247288d1360a735272768dc06401f64695e0a"
+    },
+    {
+      "path": "tools/component_specs/inbox.py",
+      "sha256": "c8b43521005bbc627bc34166a762cd884c869b19b0bade048b3c123a8740d2c7"
+    },
+    {
+      "path": "tools/component_specs/inbox_adapters.py",
+      "sha256": "28e70bd56ab4b26d02c1b0ed8920a470142b6b3a1e2ba87bd82d0e9d5d91f752"
+    },
+    {
+      "path": "tools/component_specs/inbox_html.py",
+      "sha256": "22f1dd195f093e856ddddc1b9a320f96516f1a7e6aa098f6a9317574cc7fcc66"
+    },
+    {
+      "path": "tools/component_specs/key_combinations.py",
+      "sha256": "e7371092ec249c98be54ec2c111218db188bc98fd7269fb786fac439d5adcd61"
+    },
+    {
+      "path": "tools/component_specs/lcd_mode.py",
+      "sha256": "77c5a92ec346a1a176868cece9aefb702862aa72cf02c566fe9599666a3718c5"
+    },
+    {
+      "path": "tools/component_specs/lcd_mode_adapters.py",
+      "sha256": "1f7216378bfab118300833859bb169533db081dc5dec57a3d5aec24eb296fdce"
+    },
+    {
+      "path": "tools/component_specs/manual_table_adapters.py",
+      "sha256": "f04a1bf1f0b1db1426ceac767467c90181b3d2978eccc7d5d5c76b3c137603c7"
+    },
+    {
+      "path": "tools/component_specs/manual_tables.py",
+      "sha256": "c81a8950cfd2c1d6a5b8d6859a3d01af7f4964d4cd2201868cdb22a121d2f172"
+    },
+    {
+      "path": "tools/component_specs/model.py",
+      "sha256": "06aa31c190fc1490c99aee7646c03b006c79b4e70d1a9a7c6cc8e9a1b9c357d7"
+    },
+    {
+      "path": "tools/component_specs/operation.py",
+      "sha256": "875bfdcdcc20ac7276bae53bbac1c1782e9ed793cb97057c1f9bbb58471aa840"
+    },
+    {
+      "path": "tools/component_specs/operation_adapters.py",
+      "sha256": "866930f814195ef82766bf7434c7c60507df8c684c9fd298349678757dc3491e"
+    },
+    {
+      "path": "tools/component_specs/overview.py",
+      "sha256": "c46fbc1c7bb15a972281cba8277763962d053e81c611f05529d25d7dfa971423"
+    },
+    {
+      "path": "tools/component_specs/overview_adapters.py",
+      "sha256": "522dc2f54093e9f6ed6490e96773919b8a8ee59fab9cad1de20c478403396eda"
+    },
+    {
+      "path": "tools/component_specs/overview_html.py",
+      "sha256": "b5e8398832a06d8a20bb5496bd278a63da1bfa85ea6d7764dd651cdea4057ba1"
+    },
+    {
+      "path": "tools/component_specs/overview_instance.py",
+      "sha256": "4563cc96d90085c8eab7454553a3b3c41e532b8a937744862ff7c1a3e23e1e7b"
+    },
+    {
+      "path": "tools/component_specs/overview_instance_validation.py",
+      "sha256": "57fe7fd4a307ea737212755edf8caa116d372b86d0bdd188c0efceb6a3f445d3"
+    },
+    {
+      "path": "tools/component_specs/plain_inventory.py",
+      "sha256": "27fde4d3ab4fc41007614b813f0870a6b648f4d1eef807eb7dff44dfd9616330"
+    },
+    {
+      "path": "tools/component_specs/reference_figure.py",
+      "sha256": "cb0086034f0b21eb8473071723c8852afd5abe0639a9694b12f6d9fcb7ca69c2"
+    },
+    {
+      "path": "tools/component_specs/reference_figure_adapters.py",
+      "sha256": "390c42bf2784349fafdc0032da2b218e2f048cd8f358900d26f46ef4a500bafe"
+    },
+    {
+      "path": "tools/component_specs/reference_table.py",
+      "sha256": "48fbda1db0a40d462f3017c252e89c5526ef683eb7e7b8e36067f4bbaa787bad"
+    },
+    {
+      "path": "tools/component_specs/registry.py",
+      "sha256": "7911481d9e07a2a09647dc7761633286d0f094e42a2914253cb460de75b2720f"
+    },
+    {
+      "path": "tools/component_specs/spec_table.py",
+      "sha256": "00396f5deb7e6da730acf8f8844745ccba6871fd0f3ecf91b7d169108d9310c1"
+    },
+    {
+      "path": "tools/component_specs/theme.py",
+      "sha256": "388f7319f1f6dd3afff7dbf5f46124f6c9272c2e388cd40902516fa85bcf5f2a"
+    },
+    {
+      "path": "tools/component_specs/warranty.py",
+      "sha256": "92c31c7f75e0af54abaa546f65a65a018ace19b78ef01f367964b4a381ff9aec"
+    },
+    {
+      "path": "tools/component_specs/warranty_adapters.py",
+      "sha256": "dd690dfd4435af1161bca5fe130b769082a47dc43e52f23668f3ac0275221aed"
+    },
+    {
+      "path": "tools/component_specs/web_source.py",
+      "sha256": "f26e265af59d5ce5c6420bca2056d8c625220e6ac63c360da49abb2d6d35f30e"
+    },
+    {
+      "path": "tools/config_loader.py",
+      "sha256": "49c44c9be556fdada49847da5cdad2da98e652d5323ed176de3a6d3135291594"
+    },
+    {
+      "path": "tools/config_pages.py",
+      "sha256": "1e4c4b9d2d7feac82f355ab786c1af04efd05e35833c7c213a7b5782fdc79d8d"
+    },
+    {
+      "path": "tools/contract_assets.py",
+      "sha256": "e6af74d1ecc02835611ee177d6c40ef3981fce88414430b50940ac9c85c0ef05"
+    },
+    {
+      "path": "tools/csv_pages/__init__.py",
+      "sha256": "48dc3f1024175a9223a78a2309d80bf0eaeb9395dba3fd227d3651d9071b775b"
+    },
+    {
+      "path": "tools/csv_pages/builder.py",
+      "sha256": "13540ecbc08609a4a5ec451dd57b8c100b3229478be388947fcd0336202bc0f3"
+    },
+    {
+      "path": "tools/csv_pages/renderers.py",
+      "sha256": "3090d4bf991202e879d501ab46aefccd13dc414aa970a9f816e53ad03ba0efd8"
+    },
+    {
+      "path": "tools/csv_pages/renderers_common.py",
+      "sha256": "fdffbbd3b3c4eb7538b444a42e570aa7bd1a9e2095398e2bd9b9d9cd16d5bb3e"
+    },
+    {
+      "path": "tools/csv_pages/renderers_lcd_icons.py",
+      "sha256": "779730fb21864101ef04d5d5ecf1216ed2cbd2f01e8a9171478ecbcd433b1666"
+    },
+    {
+      "path": "tools/csv_pages/renderers_spec.py",
+      "sha256": "7173fc43958ab88e00d440bda93107d68003b268ff19fad6dff26033b26a72a9"
+    },
+    {
+      "path": "tools/csv_pages/renderers_spec_parser.py",
+      "sha256": "72b33ff3679c8f56cdb57ada7eb13cf102a67aa07fbe2c050762b2f51016851a"
+    },
+    {
+      "path": "tools/csv_pages/renderers_symbols.py",
+      "sha256": "faaac13321115688aec2acb6ccbca87da79eb99b3d3b51b15f771282ffc5790a"
+    },
+    {
+      "path": "tools/csv_pages/renderers_troubleshooting.py",
+      "sha256": "62a4e7a7688558254dd972aebe1ebc52fbd8436fc0f38005b5023adda59b213e"
+    },
+    {
+      "path": "tools/data/__init__.py",
+      "sha256": "e763445936fcaa227da02e646c5d463f707ddcee8ca67b09353b15083cfc62bc"
+    },
+    {
+      "path": "tools/data/snapshot.py",
+      "sha256": "857c8ffac6690685531958e337546d7130285d741c67e5330935ffc303c8ac93"
+    },
+    {
+      "path": "tools/data/sync_data_models.py",
+      "sha256": "3e354aa82da9ea1b18ea0702c614cd283f34bbcb1cb3a991e801530079f4866e"
+    },
+    {
+      "path": "tools/draft_engine.py",
+      "sha256": "4d9d295b39acf177d1c936444bab10af7f20765d8f2b55522e2a2c54d3a5273e"
+    },
+    {
+      "path": "tools/gen_index_bundle.py",
+      "sha256": "e5087cb0a25dac7367bcc55e731123dceba1227a18837848cb4d88eb2df9704e"
+    },
+    {
+      "path": "tools/gen_index_bundle_assets.py",
+      "sha256": "794058de6dc0c6fd79e59030e1d7ed02923a8fb5c626266f7c422fe0777f9b0c"
+    },
+    {
+      "path": "tools/gen_index_bundle_cli.py",
+      "sha256": "f44a0876ca59bab5e0e7667b569a19dc0c953648ba6fa676adc6c71767c81fd0"
+    },
+    {
+      "path": "tools/gen_index_bundle_entry.py",
+      "sha256": "223accef1a998e5826ecda324ae4efac552436fa639577f318c0271e0448b783"
+    },
+    {
+      "path": "tools/gen_index_bundle_materialize.py",
+      "sha256": "ab87f086fd4357662891652238378e78050e412212019ec7d05639144100255c"
+    },
+    {
+      "path": "tools/gen_index_bundle_models.py",
+      "sha256": "c6f3f49aba098024edeffd4169e5416072d47ce5b49d979c858a2acdac99257c"
+    },
+    {
+      "path": "tools/gen_index_bundle_page_render.py",
+      "sha256": "27e6ccce678185ed28d13e47038e289d275029c0660e53576630dbc7c40a34e9"
+    },
+    {
+      "path": "tools/gen_index_bundle_paths.py",
+      "sha256": "9f29310dd3798746e59bcb1a0c5367d830cff6cfc8db0aac26b0fde074069415"
+    },
+    {
+      "path": "tools/gen_index_bundle_plan.py",
+      "sha256": "ba119326598d3475ed43cf91d8082f0a824e9b59e595e64e96b4a4f3ef17f48b"
+    },
+    {
+      "path": "tools/gen_index_bundle_runtime.py",
+      "sha256": "07db87c0c55fed7f4d79cc62071fa38592991aab8f1203856955301ea6ac97fb"
+    },
+    {
+      "path": "tools/idml/__init__.py",
+      "sha256": "e3fe7274267d3099566a99d42047051ae3f605be78a63d6cc5bf8fb5ed6690e2"
+    },
+    {
+      "path": "tools/idml/asset_contracts.py",
+      "sha256": "d45a72c6547c1eb15d921817939e247c3baf7ef09287897e621670cc1320f921"
+    },
+    {
+      "path": "tools/idml/control_labels.py",
+      "sha256": "434f89d3fae590f224b17736badf625a9d54077228dfab51454fe05a5e110dcd"
+    },
+    {
+      "path": "tools/idml/latex_page_plan.py",
+      "sha256": "7b66db616c8e1a9c054b8a2094352a22b2319f0ce65b81c53f5a70c92726972a"
+    },
+    {
+      "path": "tools/idml/lcd_reference_profile.py",
+      "sha256": "79e9d6c5dcfd27453b66a0bbf457ee53766bda0acd87c42bd68fa0ec1f2a607e"
+    },
+    {
+      "path": "tools/idml/page_roles.py",
+      "sha256": "f9bf2fddd94c46e571a759d7ca89adbe88868facbbc80ff55bc8ad2e06bc39d4"
+    },
+    {
+      "path": "tools/idml/reference_layout_plan.py",
+      "sha256": "f3afb50928f0a11ca4a700318ef117902b51b0d8d059e35564144b8add7c7dc4"
+    },
+    {
+      "path": "tools/lang_registry.py",
+      "sha256": "fe54a9b8c2a15f9d6bb1ba18267607d7b5fabd0becd55e2e0d9b30c754564814"
+    },
+    {
+      "path": "tools/language_aliases.py",
+      "sha256": "306327df772b177a5d2d4c5a4fd02ae285450460f097d402e42353b6f18301da"
+    },
+    {
+      "path": "tools/language_block_trim.py",
+      "sha256": "c2834ea3f4360ccbb5326e0485246b340444eae1dbd79c003eb255be416cc2e7"
+    },
+    {
+      "path": "tools/lcd_table_layout.py",
+      "sha256": "4f8def9ff8f738f8e4ba4e0ea68284a47ce2f900c864622516ee9253c47fe8ac"
+    },
+    {
+      "path": "tools/localized_copy.py",
+      "sha256": "9b7c1f164ab2c0c46fb8b23b0fbe52e7eaf0e57777d6a86885613d7b5d43ef09"
+    },
+    {
+      "path": "tools/manual_copy_source.py",
+      "sha256": "74fd869bec3840b9526df364b7207ac75d58acf179c362010853a9bd556ae63a"
+    },
+    {
+      "path": "tools/manual_ir/__init__.py",
+      "sha256": "b7def9b7164ee8a76f659041d19743de29712ff398e99ebc2db4cd4ecb0feb7b"
+    },
+    {
+      "path": "tools/manual_ir/builder.py",
+      "sha256": "95e63fe04e93e8609bcb7580509e06d3ce3cefbb5b435281583b050d9a12dba0"
+    },
+    {
+      "path": "tools/manual_ir/components.py",
+      "sha256": "de4fed1ee9735cdb763e65fee7125984c6140f92934b9ad351047682d0fe2f25"
+    },
+    {
+      "path": "tools/manual_ir/document.py",
+      "sha256": "699dd73576a4d3c1e05c3597ff96fa54aed9196f0332eb70449cc6e9d63b7e9d"
+    },
+    {
+      "path": "tools/manual_ir/external_languages.py",
+      "sha256": "3c50eea4ca618ce2b89de638d28bda9137874a8ab60197e448139cb2d0a5326e"
+    },
+    {
+      "path": "tools/manual_ir/flow.py",
+      "sha256": "36b9d1c2c3f29d3754fbb8056ccedac1ea171ef8302123eb22f989f7806444b8"
+    },
+    {
+      "path": "tools/manual_ir/hashing.py",
+      "sha256": "ec6b7cfe9219aaf349b194125607364ef99784aa0ef139db84a5f21fdb787fbb"
+    },
+    {
+      "path": "tools/manual_ir/model.py",
+      "sha256": "ab08ed0fede49aeed565c5bdd28bbd904a68cc738e957e3aee92f1656808500f"
+    },
+    {
+      "path": "tools/manual_ir/serialize.py",
+      "sha256": "054372fd4d7c2fc166fa92115118f77fae372fbe9145f5b7b3828fddfa2c0fc4"
+    },
+    {
+      "path": "tools/manual_ir/source.py",
+      "sha256": "e55cdb2ae8ba181437437672703ab1c4f655867ebcf297fc312ed2a30181cd8e"
+    },
+    {
+      "path": "tools/manual_ir/validate.py",
+      "sha256": "51457cecb374d19bb62aae4323c8210adf2ae0fff00f751236ed9ac4da58c289"
+    },
+    {
+      "path": "tools/manual_ir/web_app_controls.py",
+      "sha256": "dd9d61786e58d10a091986195ae2ccc6fe86132329df6dffec36f28c31cdf861"
+    },
+    {
+      "path": "tools/manual_ir/web_app_download.py",
+      "sha256": "444f3639f7cfda287e653609650e19699cf611f0808ca8767020a6b33904a510"
+    },
+    {
+      "path": "tools/manual_ir/web_callouts.py",
+      "sha256": "dd00d890b0f707e7328de8f7e0567bac290358e62876b7080c9d39e476274f42"
+    },
+    {
+      "path": "tools/manual_ir/web_fcc.py",
+      "sha256": "eb787b59f6890d3c421c8f4e1224566a41f6657e84409bad00fc606eddcbdbe8"
+    },
+    {
+      "path": "tools/manual_ir/web_inbox.py",
+      "sha256": "8593147bc0d88e93fd29decf99430b14cf5da6ab46737b1fecc9c797c28b1c84"
+    },
+    {
+      "path": "tools/manual_ir/web_source.py",
+      "sha256": "865c934376f241008a4cc1f9128004ee02645b620b6b6fae464f0978c7d2949a"
+    },
+    {
+      "path": "tools/manual_ir/web_specs.py",
+      "sha256": "d69ea70640e77c65b0dfbcc9628fe505f7104a2a5913abeb84fa2d991e0a7bba"
+    },
+    {
+      "path": "tools/manual_ir/web_symbols.py",
+      "sha256": "91ffb76efd3cb5908f44acd68ec0d02693cc84a078bd239ac59e6e6a946271db"
+    },
+    {
+      "path": "tools/manual_ir/web_tables.py",
+      "sha256": "b99b778d061834eb4b5a37f45e1324a9865dcc7eec041f3129311fa61eca4402"
+    },
+    {
+      "path": "tools/markdown_bundle.py",
+      "sha256": "187fe75dd2e7df9697b9d6b4f9627ab9b5ad78762887b214339cd9c44b9c6d90"
+    },
+    {
+      "path": "tools/operation_artwork_mode.py",
+      "sha256": "5bd04c699a67b1b2afd9370b9efd3ba7ebfa89d538311341cfda1cb9f7237d80"
+    },
+    {
+      "path": "tools/page_contracts.py",
+      "sha256": "492dc936f4a81170fae9010eaa34a2086b41c7c6fb2aea616a82cac8c2b7fedb"
+    },
+    {
+      "path": "tools/page_manifest.py",
+      "sha256": "b4cbd1a6b0bb1a7eda392f81632686287473827bedd026c376c72b011645db92"
+    },
+    {
+      "path": "tools/page_plan/__init__.py",
+      "sha256": "d41d204a53012008d27eaea403aefddf4074be7feab785c4d078a29caf9beffa"
+    },
+    {
+      "path": "tools/page_plan/adapters.py",
+      "sha256": "c73e709286cecefe312f4cb591772db522b7ac6f619dfe1c66787e21b86407a7"
+    },
+    {
+      "path": "tools/page_plan/model.py",
+      "sha256": "cf77892d9cbcd77afb31e639e95ecf7333361d15214d0ff9c96c15080b03487f"
+    },
+    {
+      "path": "tools/page_plan/projection.py",
+      "sha256": "acc8729f3fc12075cbabae64a8be85687f2198fe82e1a17a6458c5bfe0aa2be9"
+    },
+    {
+      "path": "tools/prepared_component_coverage.py",
+      "sha256": "030c360e75a4857c4d141aa02869b4549936163259a202e65699e1e467e305c0"
+    },
+    {
+      "path": "tools/prepared_component_policy.py",
+      "sha256": "d525e6aba05c43a72478a0aa7c6b59264dcca8732c76f51b9a6f9021124338fb"
+    },
+    {
+      "path": "tools/render_contract.py",
+      "sha256": "30e041e768a2b61ecc10be2a0acbe5b86f06b0435a39dcb85dbcff3ae031a40a"
+    },
+    {
+      "path": "tools/render_contract_schema.py",
+      "sha256": "06ea648cade074e2f5375cc061dfdb72ed90ab49477ff5d3965bb2f1f8837996"
+    },
+    {
+      "path": "tools/rst_inline.py",
+      "sha256": "4a7d0244881a8965b002f0767b57f79e7d71397b4080d497fc663cf5dd152eaf"
+    },
+    {
+      "path": "tools/safe_copy.py",
+      "sha256": "f664fa97244615f4ee66b3280350def01b9368983289c0bc3490dfd807f289ad"
+    },
+    {
+      "path": "tools/script_bootstrap.py",
+      "sha256": "364fdb1fb54edb2e077ab5db9a6d22cbb30ea2fa95acd58b6e1f99bb2645bade"
+    },
+    {
+      "path": "tools/signal_words.py",
+      "sha256": "ac128675a7df2ae2be42babe6df4679852f371a7938289a24645d9e3f155b65b"
+    },
+    {
+      "path": "tools/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tools/utils/csv_fields.py",
+      "sha256": "28b60075372d9eaa1a7772d85729106c9f24bd0daf6850f3035ab091c7fbc82d"
+    },
+    {
+      "path": "tools/utils/korean_josa.py",
+      "sha256": "411394837b70a77d3c89b032f61858d9aaa2fe77e4f824dd8fcdcc32c8900237"
+    },
+    {
+      "path": "tools/utils/log.py",
+      "sha256": "e57ae5f03005967ed95b8683cc6b1622fe1e50cf17824b699c952c9a23d15916"
+    },
+    {
+      "path": "tools/utils/path_utils.py",
+      "sha256": "80d5b8baf6c6cb03fc623c3eb684b6e5e7179d17240eb7d4edea1a44a11cce7a"
+    },
+    {
+      "path": "tools/utils/spec_footnotes.py",
+      "sha256": "58039fbb71b169d80082834355c6ffb806b8a447d0484f7ff6dbdd783ed90997"
+    },
+    {
+      "path": "tools/utils/spec_master.py",
+      "sha256": "bd2683108e211fec7e95f4115c211e718eec171c8558f12a8868935b27c3d783"
+    },
+    {
+      "path": "tools/utils/spec_master_auditing.py",
+      "sha256": "4f130be99357d930a7aaf6b5d65b92e689bb8732afd823dd4075876284f60966"
+    },
+    {
+      "path": "tools/utils/spec_master_lookup.py",
+      "sha256": "0e39e10e93e492804e4db916bdf81526b3d17f5ad9b93cc8038af194fdc3c6fa"
+    },
+    {
+      "path": "tools/utils/spec_master_mapping.py",
+      "sha256": "d7ebc39ea5921cd422565aa6020837e138b19dcdf9b3196fd4631cee8e11e31d"
+    },
+    {
+      "path": "tools/utils/spec_master_repairs.py",
+      "sha256": "65167e86b03a6791b5031be62c68ebb1b8e3e2d69c1f5f519f38833e3e0f8a0a"
+    },
+    {
+      "path": "tools/utils/spec_master_row_helpers.py",
+      "sha256": "f0967465f156bf4f975abb3fc4d7ea2b4c5da9d9404d3273616094196c1d0480"
+    },
+    {
+      "path": "tools/utils/spec_master_shared.py",
+      "sha256": "233164e720ed5d39003fdf3c165a9723d1a43bea91d9bbec8c7754529afea85a"
+    },
+    {
+      "path": "tools/utils/targets.py",
+      "sha256": "a495084aa2ed5fa758c7d26dc6ab9b7fe762868ab6e873cbc243e382dfbdf99f"
+    },
+    {
+      "path": "tools/utils/variable_resolver.py",
+      "sha256": "7042f3c7a8ad2aacb6d87b5028b68d60acefbd3c25a4a1f66223dbcf21c0260d"
+    },
+    {
+      "path": "tools/web/__init__.py",
+      "sha256": "39cba33dc8fe560c2c3a92fc266404b14bc9df2ca50f72fd5898a18491a92d94"
+    },
+    {
+      "path": "tools/web/app_component.py",
+      "sha256": "f7eadf0457320e233b1b8a5ca9120609f2eec2a7bff5ea6d8da411e15303de62"
+    },
+    {
+      "path": "tools/web/app_controls.py",
+      "sha256": "d4a02e827bef0400310232920d609b3cfa0b41632ffdf3655bf4c84647b9c4a0"
+    },
+    {
+      "path": "tools/web/app_download.py",
+      "sha256": "18a7749b784f5fe9ddf28b759153998faf23136a2d07fbd02e245f665fc99903"
+    },
+    {
+      "path": "tools/web/auto_resume_component.py",
+      "sha256": "99b7c3d1d112393c963897a24e1432d046aee90c05066c7984b14df741738d9a"
+    },
+    {
+      "path": "tools/web/base_art_operation.py",
+      "sha256": "694fc59450b9f2ec6674f48a3161c72d56f546faa84d408a544e43aebd9f925e"
+    },
+    {
+      "path": "tools/web/base_art_reference.py",
+      "sha256": "e22858b0983b888f9349867690b6497a16d0c02603a2d408748baa60b206c15b"
+    },
+    {
+      "path": "tools/web/callout_alignment.py",
+      "sha256": "92047c48facfd5156b556b008c3c0900c24a6bf8318696d498dbf08a0f72362a"
+    },
+    {
+      "path": "tools/web/callout_ir.py",
+      "sha256": "105e1097ce476de238a8df4da53b16f9ba83309c40b07ed3ea895b3d60486f39"
+    },
+    {
+      "path": "tools/web/caption_frame_admission.py",
+      "sha256": "62aec0f3278fdc4f34900178775477705ae81a1c6b85d35d85112527d31e23df"
+    },
+    {
+      "path": "tools/web/component_admission.py",
+      "sha256": "271b50f85f1e887dc3fed6e4e94bcc19593d9e62e1b260b252e27f1bfe193f24"
+    },
+    {
+      "path": "tools/web/component_carriers.py",
+      "sha256": "98042be9f1abda6df1b107a21eb5779d1e6b5a14ff0cc6021f82f64f63b55a6f"
+    },
+    {
+      "path": "tools/web/composite_hashing.py",
+      "sha256": "ba34a9f03d5106eab12037dd0d7d84a6d87a6984943c9eda1ffbd0534c13e3a4"
+    },
+    {
+      "path": "tools/web/composite_manifest.py",
+      "sha256": "50183dc218f7e47b8dfa526c4710112e53438eca6042b5af1fb53a5e2a047d72"
+    },
+    {
+      "path": "tools/web/composite_presentation.py",
+      "sha256": "555781b6c3a1bd9127058e16ddbef36f2f0edb3ec7703948d9063f844e3583a9"
+    },
+    {
+      "path": "tools/web/document_assets.py",
+      "sha256": "28a8ce6981b60ce1e33d2c864077edb0708ccf030a4e7a26f0a52af4d1b18fa1"
+    },
+    {
+      "path": "tools/web/document_ir.py",
+      "sha256": "095affe6f8eae234a484f1d4e05d18c7cf5918edc58d6b24aa1429a177c8e679"
+    },
+    {
+      "path": "tools/web/embedded_components.py",
+      "sha256": "bdb93c7b559e6174898f9cf5f61daff817cc4961cfee14bec0b31426996ae804"
+    },
+    {
+      "path": "tools/web/fcc_component.py",
+      "sha256": "f78fc4585595b05e8a2a42aa343a6c6935030efea0f6f130a1ffd297ca67071f"
+    },
+    {
+      "path": "tools/web/fcc_markup.py",
+      "sha256": "16e38dd430c64b34e3dcca3e8217d9df5a7e34c09164074584d8e0a78c5447f0"
+    },
+    {
+      "path": "tools/web/figure_captions.py",
+      "sha256": "9f9386d75600ba7febb5b62d250e430aa042867b3f491e72503104e3d929bd02"
+    },
+    {
+      "path": "tools/web/frozen_ai_document.py",
+      "sha256": "a52965ac5f5cd50e6d62a260ff57364774b1b68bb195f31ec910a762ef4d409a"
+    },
+    {
+      "path": "tools/web/frozen_ai_flow.py",
+      "sha256": "7fef5636eb3fde5e8babc10c08e7089452f855541e643e023c5edc183d3474f1"
+    },
+    {
+      "path": "tools/web/frozen_ai_media_components.py",
+      "sha256": "67112d8abeff8c78a8d8d013d3daeabead6b02754ec5b068a555b5899ef7264a"
+    },
+    {
+      "path": "tools/web/frozen_ai_source.py",
+      "sha256": "68548a1f99b701ce7ad4d041ed77a73e3c6e7a65cd56e939c8020dd3880bce94"
+    },
+    {
+      "path": "tools/web/frozen_ai_table_components.py",
+      "sha256": "cdd624a806a1d168eb3770439f2dbe7f8634974e5fa537b37dc5b654f3b5d04b"
+    },
+    {
+      "path": "tools/web/frozen_ai_web.py",
+      "sha256": "9dab06dde0048e8f598d2ef2061ffc231a0910904bf0a7ef4109d4c198ace5c5"
+    },
+    {
+      "path": "tools/web/frozen_web_component_coverage.py",
+      "sha256": "51673738ed8aeaf8d6daad581384be94ad5c9fe1ccd0b663e3960caec0b67d8d"
+    },
+    {
+      "path": "tools/web/inbox_component.py",
+      "sha256": "e70ac1440aaff9a65adb4a40c978d7e288ff5fa671b49f5d74f03155f391cfc7"
+    },
+    {
+      "path": "tools/web/key_combinations_component.py",
+      "sha256": "25df58a8cb28db1660df6f023b651ca7137ce62b5d35506aa2d2e323a65082c3"
+    },
+    {
+      "path": "tools/web/language_inventory.py",
+      "sha256": "4148db03c31148e82c2f84166913e010802bcdfb93b4c72fd7fc1d33907e29bb"
+    },
+    {
+      "path": "tools/web/language_release_evidence.py",
+      "sha256": "a24b9f2780a04a741f276844fdfb1f8c90f35192a1e3dafeaa530b8851120bc6"
+    },
+    {
+      "path": "tools/web/lcd_component.py",
+      "sha256": "f20eace9623c8bbadcff4e107545ef5aa578b05783e4c15d87beb63be0fd8e20"
+    },
+    {
+      "path": "tools/web/lcd_mode_component.py",
+      "sha256": "2bc5038191826f757ed537697a66791e71621cc97cafd8677422e5112569e16e"
+    },
+    {
+      "path": "tools/web/manual_table_components.py",
+      "sha256": "746e5e4e5cf2651b4b7acc0764101a1ade509af571c2150c378fc1efaddf2805"
+    },
+    {
+      "path": "tools/web/operation_component.py",
+      "sha256": "8f3183bcf5dc7ded78d3d187e81ed417fc4b5f5ace7815f5e77ca6963cb70ef0"
+    },
+    {
+      "path": "tools/web/overview_component.py",
+      "sha256": "60f6a9ff3562bbf5ef1383cc1c8963f5f7937e2123dd8e07633ff40895bac288"
+    },
+    {
+      "path": "tools/web/prepared_style_audit.py",
+      "sha256": "394ff8906cd4ca793f55a1bf931bceedcc8d98cefa0e5be7e2ae7b4e00e347dc"
+    },
+    {
+      "path": "tools/web/presentation.py",
+      "sha256": "f4c2b7c2b3f22ef62a763406f1d2333e41ad9c23f9c70c2ad6bf1d52933df1d6"
+    },
+    {
+      "path": "tools/web/presentation_contract.py",
+      "sha256": "ccf72919137a37bf7071950f7c36e3d4aafee805a89b203db0e71f9da2123825"
+    },
+    {
+      "path": "tools/web/reference_components.py",
+      "sha256": "273b67a7ccb1bf431d5e4e46bf519c5617a30d1c158da60125346ecd6cd8def0"
+    },
+    {
+      "path": "tools/web/reference_figure_component.py",
+      "sha256": "c81accfb2d13d9961c6b28d0b383fde306574f9e760fa42f9c40e1c846c4418b"
+    },
+    {
+      "path": "tools/web/reference_table_component.py",
+      "sha256": "3aa8ba8dfe6cbe635f12aff63b2b59e78bb5b7b22374943ab978e960891217eb"
+    },
+    {
+      "path": "tools/web/shared_symbol_assets.py",
+      "sha256": "ba211428ab26a54f77b13d012e98ec7dc7ff7e464b897074982116b35ba77d2a"
+    },
+    {
+      "path": "tools/web/spec_component.py",
+      "sha256": "c5bd8dae11f74ab71d851facfef0639d46a0288da59c1c4df56ef95855313895"
+    },
+    {
+      "path": "tools/web/stylesheets.py",
+      "sha256": "804d410de026380a89b986c89ec9772a12ad0d7eb1b204ee6b7d3ea43e948fc3"
+    },
+    {
+      "path": "tools/web/symbol_asset_admission.py",
+      "sha256": "7c38c7ed4902b1127ab0a53364318a7247eb75501391a96530168284a36f1a6b"
+    },
+    {
+      "path": "tools/web/symbol_components.py",
+      "sha256": "3c1f11c6d37e9bc567fc5643caa1a27d07c5fd46a6b525d3fe28cdc9e9535668"
+    },
+    {
+      "path": "tools/web/symbol_pairs.py",
+      "sha256": "d4ad4248fa57368629d9ca4645bee10dca3871e258cf617bf31ee304fc26e5b2"
+    },
+    {
+      "path": "tools/web/table_ir.py",
+      "sha256": "df46f8b20eb52808ef61d19a3c57d1877e4544e092a1f23046a0e45d4eac10af"
+    },
+    {
+      "path": "tools/web/troubleshooting_component.py",
+      "sha256": "7a88f435cfe568b277ff07726a26d1499a4d1ba98c08d3282d5520b84210113a"
+    },
+    {
+      "path": "tools/web/warranty_component.py",
+      "sha256": "eed66266702da8942a02927d2012ccdc7410bd0a5899fe7b71abf06d5a7adb4a"
+    },
+    {
+      "path": "tools/word/__init__.py",
+      "sha256": "3b49c3055d5aca34188eab27d9fb0ce8f57ce8eb32c779ff3fe2c95805b9d9ec"
+    },
+    {
+      "path": "tools/word/bundle_common.py",
+      "sha256": "973fed3d955d1b20a7ec0e36a4e90cc14056cc3c2dc761d8fc89e807098db723"
+    },
+    {
+      "path": "tools/word/bundle_docx_pandoc.py",
+      "sha256": "b6c5227d434d6b7089fc74f40b807bffd23beea6082aeb2c28a2e4958b5e4bb7"
+    },
+    {
+      "path": "tools/word/bundle_html.py",
+      "sha256": "e7dbfa32e562ffec5c539d0bce1f75033554736a363245b75a1b481fdc35dad0"
+    },
+    {
+      "path": "tools/word/bundle_html_images.py",
+      "sha256": "97b10402b6c3d48154f7700dba8f2f8ba9b3c09cbb449d69a71607ebd0cd81df"
+    },
+    {
+      "path": "tools/word/bundle_html_models.py",
+      "sha256": "e97e0eb02f279b4b3e5914813e94499240635c728a6de08b0ec84098298509f1"
+    },
+    {
+      "path": "tools/word/bundle_html_only.py",
+      "sha256": "682e6e1f737653735a770922c55be598e3a07fb198e1d7bc61738c216e8399f7"
+    },
+    {
+      "path": "tools/word/bundle_html_render.py",
+      "sha256": "14ae6c809d06169ccae996f84a9ae6c0db6a86348287349eef6b793323a3406a"
+    },
+    {
+      "path": "tools/word/bundle_html_rewrite.py",
+      "sha256": "578340fdfc9fc6a20c95441b154c77e6d47d8d88fb65a600fead1ba52cc0fa00"
+    },
+    {
+      "path": "tools/word/inbox_component.py",
+      "sha256": "c2e81e58dd10d39952e0d6e0b50cbcc5a748b8c3fba1ad816c6c0e63063ba6d3"
+    }
+  ],
+  "shared_component_exceptions": [],
+  "required_components": {
+    "HB-SPECIAL-REFERENCE-FIGURE": 7,
+    "HB-TABLE-SPEC": 1,
+    "HB-SPECIAL-INBOX": 1,
+    "HB-WARRANTY-SECTION": 1
+  },
+  "inputs": [
+    {
+      "path": "README.md",
+      "size": 3405,
+      "sha256": "08f1fdcc9447cc2385cbdf59b84e27fd6f91c7aa83f49141a5e98350b6ec687c"
+    },
+    {
+      "path": "base/_static/source_geometry.css.stored",
+      "size": 1573,
+      "sha256": "54dd77104b74c8e4aff69fb9f4eeb489717aa18fcc3cf3daa019ff85706cfce4"
+    },
+    {
+      "path": "base/_static/web_manual.css.stored",
+      "size": 126890,
+      "sha256": "5afdc1947b423c52850852eccc5bc0f398c820c45909690ff6e5cc7bb266dfdf"
+    },
+    {
+      "path": "base/conf.py.stored",
+      "size": 830,
+      "sha256": "c14bb11d8306315511b4b24b9b1d8ce75d42742bb4b5a30dd208621fc9cad737"
+    },
+    {
+      "path": "base/evidence/frozen_source_manifest.json.stored",
+      "size": 41609,
+      "sha256": "6dc873283b399dae30b5e547e94d2e7567f8cc1fe4e4553e3bfe9634516a7ba3"
+    },
+    {
+      "path": "base/evidence/language_projection_receipt.json.stored",
+      "size": 11012,
+      "sha256": "735956a18ee1bf8cba16d255c2f52e4428c754758644877146b2d6bb7e97bd17"
+    },
+    {
+      "path": "base/index.md.stored",
+      "size": 91,
+      "sha256": "fac6711c80bfbb7a79b197de747c079caf82a2f50753e5efa6c89214a302811b"
+    },
+    {
+      "path": "base/manual.ir.json.stored",
+      "size": 169515,
+      "sha256": "c6956246c62c3472a5e0391344ac071391ec613d254844b83943b36525c412ce"
+    },
+    {
+      "path": "base/manual_jpc2000a_jp_ja.md.stored",
+      "size": 15170,
+      "sha256": "c4c86ec59ba641a6d968686bcc1b0e3f85801bae3a9b17f5494ec34426bd223f"
+    },
+    {
+      "path": "base/provenance.json",
+      "size": 5068,
+      "sha256": "af2fc282bb3d576e0e8c3a929d9dd6f44f486bb0bade1807d5707b0c9fff3572"
+    },
+    {
+      "path": "base/publish_meta.json.stored",
+      "size": 696,
+      "sha256": "2d82b752dfdacaa49a891343c6a7ce2bc1812ff845d844b81a060e9a97ed0fc6"
+    },
+    {
+      "path": "derive_release.py",
+      "size": 7613,
+      "sha256": "7e37b4629760bcaa7309530c71c5049e9146b80e079ea545172f8b5a11ee5081"
+    },
+    {
+      "path": "import_stored_bundle.py",
+      "size": 3795,
+      "sha256": "3cc1d2e5dbb14fec4f45735c1a9272a573de4067cbfd829604f2f923d4159c50"
+    },
+    {
+      "path": "refresh_manifest.py",
+      "size": 5127,
+      "sha256": "e567d0ce0495ca244333c9e0b5b7e3d4da3d5098e258b2bc82eaeb3890ccb0bc"
+    },
+    {
+      "path": "source/approval.json",
+      "size": 2552,
+      "sha256": "6e0926ef7f9c7e31a575e07b3b73b760b048c52abfe261fbb8bb1529e7b4199b"
+    },
+    {
+      "path": "web/ja/_static/source_geometry.css",
+      "size": 1573,
+      "sha256": "54dd77104b74c8e4aff69fb9f4eeb489717aa18fcc3cf3daa019ff85706cfce4"
+    },
+    {
+      "path": "web/ja/_static/web_manual.css",
+      "size": 126890,
+      "sha256": "5afdc1947b423c52850852eccc5bc0f398c820c45909690ff6e5cc7bb266dfdf"
+    },
+    {
+      "path": "web/ja/assets/0a56631ec97a_heating-module-position-ja.png",
+      "size": 68607,
+      "sha256": "0a56631ec97abb4b781f97e8f807441f9d12e097e11d248ec3a1e4231a4ad7b1"
+    },
+    {
+      "path": "web/ja/assets/13dd22583c5f_inbox-guide.png",
+      "size": 14331,
+      "sha256": "13dd22583c5f44efe0ce2eb700dfe7b1ea53e60426b70dd79c54aaf42f74f86d"
+    },
+    {
+      "path": "web/ja/assets/14e3076b38b7_overview.png",
+      "size": 248665,
+      "sha256": "14e3076b38b7f5148642b0c445a4b4568c0ad21281c7f45f39ccf77a9bf51a44"
+    },
+    {
+      "path": "web/ja/assets/263ab1105df5_inbox-module.png",
+      "size": 20255,
+      "sha256": "263ab1105df55c343cc1f31d07b6b5111d14d2898f9ac38858d908fe76899351"
+    },
+    {
+      "path": "web/ja/assets/6883f899f43a_symbol_weee.png",
+      "size": 7672,
+      "sha256": "6883f899f43ac0642f43b8f9cf4118a394c1382ee409f4498544f90ba37b56a5"
+    },
+    {
+      "path": "web/ja/assets/78735e93ce8f_support-bars-ja.png",
+      "size": 88198,
+      "sha256": "78735e93ce8f38bdc1fdb5c86927d6b2fb77ce93d80d790c68853dc554407650"
+    },
+    {
+      "path": "web/ja/assets/80c452955d7b_cold-use.png",
+      "size": 120077,
+      "sha256": "80c452955d7b3ae596bea02a3d7491523f0fd77386c5c49a06a61981f279429c"
+    },
+    {
+      "path": "web/ja/assets/810d8a256c46_inbox-bag.png",
+      "size": 19226,
+      "sha256": "810d8a256c46fde2b3b384157285b92f666fe82b249029f1c30735969888cd61"
+    },
+    {
+      "path": "web/ja/assets/90b798da7847_station-in-bag.png",
+      "size": 109352,
+      "sha256": "90b798da78473195842dd6b808a11963ab488985bb67b8602b79429f198dbca3"
+    },
+    {
+      "path": "web/ja/assets/e3f989837607_connect-usb-ja.png",
+      "size": 75553,
+      "sha256": "e3f989837607dc23b062a9b9d6fbed23f053274b35ab947e5a6ac37cc744e6c4"
+    },
+    {
+      "path": "web/ja/assets/fbd1413feb87_module-switch-ja.png",
+      "size": 20098,
+      "sha256": "fbd1413feb87f5a0fff8e3065baab90c119aeb49a98e0daa5f9d0ca82d01491d"
+    },
+    {
+      "path": "web/ja/conf.py",
+      "size": 830,
+      "sha256": "c14bb11d8306315511b4b24b9b1d8ce75d42742bb4b5a30dd208621fc9cad737"
+    },
+    {
+      "path": "web/ja/index.md",
+      "size": 91,
+      "sha256": "fac6711c80bfbb7a79b197de747c079caf82a2f50753e5efa6c89214a302811b"
+    },
+    {
+      "path": "web/ja/manual.ir.json",
+      "size": 168517,
+      "sha256": "cc43901c7893be62146a26de2fe329f588a62452ec4e7d69573e6a195e3923a3"
+    },
+    {
+      "path": "web/ja/manual_jpc2000a_jp_ja.md",
+      "size": 14920,
+      "sha256": "a4e29b3036ea43577e1af1ac6552f3f963a6ba88dd34042eceabcd69a78532c6"
+    }
+  ],
+  "geometry_revision": {
+    "plan": "source/layout_plan.json",
+    "approved_baseline_ir": "source/approved-baseline.ir.json",
+    "supersedes_version": "git-20261117-0fc6fc10-single-web-r13",
+    "originals_and_history_upload": false,
+    "scope": "geometry and neutral grouping only; source artwork/text/specs unchanged"
+  },
+  "source_storage": "operator-selected-local-only",
+  "route": "JPC-2000A/JP/ja/md",
+  "legacy_default": true,
+  "publish_target": {
+    "route": "JPC-2000A/JP/ja/md",
+    "manual": "manual_jpc2000a_jp_ja.md",
+    "language_scope": "single",
+    "legacy_default": true,
+    "legacy_route": "JPC-2000A/JP/md",
+    "legacy_aliases": [
+      "manual_jpc2000a_jp_ja"
+    ]
+  },
+  "operator_source_decision": {
+    "date": "2026-12-01",
+    "channel": "coordinator session chat",
+    "quotes": [
+      "2 删"
+    ],
+    "handling": "Delete the English manufacturer block (physical page 7) from the Japanese page. Nothing else changes; the page has no contact QR."
+  },
+  "source_block_removals": [
+    {
+      "block_ids": [
+        "source_p07:block-0001",
+        "source_p07:block-0002",
+        "source_p07:block-0003",
+        "source_p07:block-0004"
+      ],
+      "id": "JPC2000A-JP-P07-MANUFACTURER-REMOVED",
+      "operator_decision": "2026-12-01 operator: 「2 删」 -- delete the English manufacturer block from the Japanese page (same handling as JS-40A JP/ja r2 「3 删」). Nothing else changes.",
+      "page_id": "source_p07",
+      "page_source_ref": "source/content.json#physical-page-7",
+      "physical_page": 7,
+      "removed_text": [
+        "Manufacturer/Factory: Shenzhen Hello Tech Energy Co.,Ltd.",
+        "Jiaanda Science and technology industrial park,",
+        "the east side of Huafan Road, Tongsheng Community, Dalang Street,",
+        "Longhua District, Shenzhen, Guangdong, China."
+      ],
+      "status": "operator-approved"
+    }
+  ],
+  "publication_status": "operator-approved-content-pending-visual-acceptance",
+  "revision_of": {
+    "version": "git-20261118-0fc6fc10-single-geometry-r1",
+    "git_ref": "a3c40586d31176ffd0464013eda41da80b8b4673",
+    "git_ref_note": "Local-only source commit, not present in any remote (code-as-doc/reviews/single_language_web_batch_2026-11-18.md).",
+    "stored_bundle": {
+      "repository": "Bingboom/Hello-Docs",
+      "commit": "876e6aefa86af3b248ce1430b41c12b05cd7e95b",
+      "last_changed_in": "8eac7bd2760e3b55ffe428d13d6fd19b24899efb",
+      "path": "docs/publish/sources/web/JPC-2000A/JP/ja/md"
+    },
+    "stored_manifest_sha256": "6dc873283b399dae30b5e547e94d2e7567f8cc1fe4e4553e3bfe9634516a7ba3",
+    "provenance": "base/provenance.json"
+  },
+  "change_scope": {
+    "removed": [
+      "JPC2000A-JP-P07-MANUFACTURER-REMOVED (physical page 7)"
+    ],
+    "native_copy_changed": false,
+    "artwork_changed": false,
+    "other_blocks": "byte-identical payloads and hashes to the published r1 IR"
+  },
+  "source_files_not_in_git": {
+    "note": "The body-source PDF is not committed and keeps the local-only retention selected for the 2026-11-18 batch. No source pointer is needed: the page has no symbol table, so sealing resolves no original source. The operator master is recorded in source/approval.json.",
+    "original_source": "0fc6fc10013db5ce3ee6a241c0c0e1ca6541af63eaa6bf1e67cf5c17de4ed54f"
+  },
+  "validation_boundary": "Stored-bundle byte verification against provenance and the r1 receipt, cold derivation and replay parity, prepared-document shared-style admission, strict Sphinx and 1280/390 browser renders of the end of the page."
+}

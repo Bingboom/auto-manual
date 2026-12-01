@@ -1,0 +1,4933 @@
+{
+  "asset_refs": [
+    "assets/14e3076b38b7_overview.png",
+    "assets/810d8a256c46_inbox-bag.png",
+    "assets/263ab1105df5_inbox-module.png",
+    "assets/13dd22583c5f_inbox-guide.png",
+    "assets/6883f899f43a_symbol_weee.png",
+    "assets/0a56631ec97a_heating-module-position-ja.png",
+    "assets/90b798da7847_station-in-bag.png",
+    "assets/e3f989837607_connect-usb-ja.png",
+    "assets/fbd1413feb87_module-switch-ja.png",
+    "assets/80c452955d7b_cold-use.png",
+    "assets/78735e93ce8f_support-bars-ja.png"
+  ],
+  "bundle_root": "frozen-source",
+  "bundle_sha256": "2275a17d770f2243fcf75b1ae618344a6d4bb37757a5b2aa186bd0971c4fdd92",
+  "content_sha256": "bd4c99a24214c07597a075047794ac208b6487c85f4cee774ff90d575e1eb813",
+  "language": "ja",
+  "layout_params_sha256": "2e514671d371171ec0d6e8e9f66ffc25f41617be3fdd3d8a44bfee8417f5fad7",
+  "metadata": {
+    "asset_sha256": {
+      "assets/0a56631ec97a_heating-module-position-ja.png": "0a56631ec97abb4b781f97e8f807441f9d12e097e11d248ec3a1e4231a4ad7b1",
+      "assets/13dd22583c5f_inbox-guide.png": "13dd22583c5f44efe0ce2eb700dfe7b1ea53e60426b70dd79c54aaf42f74f86d",
+      "assets/14e3076b38b7_overview.png": "14e3076b38b7f5148642b0c445a4b4568c0ad21281c7f45f39ccf77a9bf51a44",
+      "assets/263ab1105df5_inbox-module.png": "263ab1105df55c343cc1f31d07b6b5111d14d2898f9ac38858d908fe76899351",
+      "assets/6883f899f43a_symbol_weee.png": "6883f899f43ac0642f43b8f9cf4118a394c1382ee409f4498544f90ba37b56a5",
+      "assets/78735e93ce8f_support-bars-ja.png": "78735e93ce8f38bdc1fdb5c86927d6b2fb77ce93d80d790c68853dc554407650",
+      "assets/80c452955d7b_cold-use.png": "80c452955d7b3ae596bea02a3d7491523f0fd77386c5c49a06a61981f279429c",
+      "assets/810d8a256c46_inbox-bag.png": "810d8a256c46fde2b3b384157285b92f666fe82b249029f1c30735969888cd61",
+      "assets/90b798da7847_station-in-bag.png": "90b798da78473195842dd6b808a11963ab488985bb67b8602b79429f198dbca3",
+      "assets/e3f989837607_connect-usb-ja.png": "e3f989837607dc23b062a9b9d6fbed23f053274b35ab947e5a6ac37cc744e6c4",
+      "assets/fbd1413feb87_module-switch-ja.png": "fbd1413feb87f5a0fff8e3065baab90c119aeb49a98e0daa5f9d0ca82d01491d"
+    },
+    "block_count": 36,
+    "component_inventory": {
+      "HB-SPECIAL-INBOX": 1,
+      "HB-SPECIAL-REFERENCE-FIGURE": 7,
+      "HB-TABLE-SPEC": 1,
+      "HB-WARRANTY-SECTION": 1
+    },
+    "component_registry": {
+      "components": {
+        "HB-CALLOUT-STRIP": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_notice"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_callout"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "manual_callout_table"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_manual_callout_table"
+            }
+          },
+          "asset_roles": {},
+          "slots": {
+            "body": {
+              "content_kinds": [
+                "rich_text"
+              ],
+              "required": true
+            },
+            "items": {
+              "content_kinds": [
+                "list_items"
+              ],
+              "required": false
+            },
+            "label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "callout_strip",
+            "notice"
+          ],
+          "style_id": "HB-CALLOUT-STRIP",
+          "token_roles": [
+            "component.callout"
+          ],
+          "variants": [
+            "warning",
+            "danger",
+            "caution",
+            "note",
+            "tip"
+          ]
+        },
+        "HB-SPECIAL-APP": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_app"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_app"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_app"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_app"
+            }
+          },
+          "asset_roles": {
+            "control_art": {
+              "locale_policies": [
+                "shared"
+              ],
+              "required": false
+            },
+            "phone_art": {
+              "locale_policies": [
+                "shared"
+              ],
+              "required": false
+            },
+            "qr_art": {
+              "locale_policies": [
+                "shared"
+              ],
+              "required": false
+            },
+            "source_art": {
+              "locale_policies": [
+                "exact"
+              ],
+              "required": false
+            },
+            "store_art": {
+              "locale_policies": [
+                "shared"
+              ],
+              "required": false
+            }
+          },
+          "slots": {
+            "accessibility_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "columns": {
+              "content_kinds": [
+                "ordered_columns"
+              ],
+              "required": false
+            },
+            "interstitial_note": {
+              "content_kinds": [
+                "rich_text"
+              ],
+              "required": false
+            },
+            "labels": {
+              "content_kinds": [
+                "ordered_labels"
+              ],
+              "required": false
+            },
+            "paragraph": {
+              "content_kinds": [
+                "rich_text"
+              ],
+              "required": false
+            },
+            "reference_id": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": false
+            },
+            "step_captions": {
+              "content_kinds": [
+                "ordered_labels"
+              ],
+              "required": false
+            }
+          },
+          "source_kinds": [
+            "app_download",
+            "app_inline_control",
+            "app_add_device"
+          ],
+          "style_id": "HB-SPECIAL-APP",
+          "token_roles": [
+            "component.special.app"
+          ],
+          "variant_adapters": {
+            "download-qr-only": {
+              "idml": {
+                "capability": "not-applicable",
+                "key": "idml_app"
+              },
+              "latex": {
+                "capability": "not-applicable",
+                "key": "hb_latex_app"
+              },
+              "web": {
+                "capability": "rendered",
+                "key": "hb_app"
+              },
+              "word": {
+                "capability": "not-applicable",
+                "key": "word_app"
+              }
+            }
+          },
+          "variants": [
+            "download",
+            "download-qr-only",
+            "inline-control",
+            "add-device"
+          ]
+        },
+        "HB-SPECIAL-FCC": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_fcc"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_fcc"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_fcc"
+            },
+            "word": {
+              "capability": "rendered",
+              "key": "word_fcc"
+            }
+          },
+          "asset_roles": {
+            "compliance_mark": {
+              "locale_policies": [
+                "shared"
+              ],
+              "required": true
+            }
+          },
+          "slots": {
+            "accessibility_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "body_blocks": {
+              "content_kinds": [
+                "ordered_blocks"
+              ],
+              "required": true
+            },
+            "column_break": {
+              "content_kinds": [
+                "block_index"
+              ],
+              "required": true
+            },
+            "opening_copy": {
+              "content_kinds": [
+                "line_items"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "fcc"
+          ],
+          "style_id": "HB-SPECIAL-FCC",
+          "token_roles": [
+            "component.special.fcc"
+          ],
+          "variants": [
+            "two-column"
+          ]
+        },
+        "HB-SPECIAL-INBOX": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_inbox"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_inbox"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_inbox"
+            },
+            "word": {
+              "capability": "rendered",
+              "key": "word_inbox"
+            }
+          },
+          "asset_roles": {
+            "card_1_art": {
+              "locale_policies": [
+                "shared"
+              ],
+              "required": false
+            },
+            "card_2_art": {
+              "locale_policies": [
+                "shared"
+              ],
+              "required": false
+            },
+            "card_3_art": {
+              "locale_policies": [
+                "shared"
+              ],
+              "required": false
+            },
+            "card_art": {
+              "locale_policies": [
+                "shared"
+              ],
+              "multiple": true,
+              "required": false
+            }
+          },
+          "slots": {
+            "accessibility_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "cards": {
+              "content_kinds": [
+                "ordered_cards"
+              ],
+              "required": true
+            },
+            "tip_body": {
+              "content_kinds": [
+                "rich_text"
+              ],
+              "required": true
+            },
+            "tip_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "inbox"
+          ],
+          "style_id": "HB-SPECIAL-INBOX",
+          "token_roles": [
+            "component.special.inbox"
+          ],
+          "variant_adapters": {
+            "responsive-card-grid": {
+              "idml": {
+                "capability": "not-applicable",
+                "key": "idml_inbox"
+              },
+              "latex": {
+                "capability": "not-applicable",
+                "key": "hb_latex_inbox"
+              },
+              "web": {
+                "capability": "rendered",
+                "key": "hb_inbox"
+              },
+              "word": {
+                "capability": "not-applicable",
+                "key": "word_inbox"
+              }
+            }
+          },
+          "variants": [
+            "three-card-responsive",
+            "responsive-card-grid"
+          ]
+        },
+        "HB-SPECIAL-OPERATION": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_operation"
+            },
+            "latex": {
+              "capability": "projection-only",
+              "key": "hb_latex_operation"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_operation"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_operation"
+            }
+          },
+          "asset_roles": {
+            "artwork": {
+              "locale_policies": [
+                "shared",
+                "exact"
+              ],
+              "required": true
+            }
+          },
+          "slots": {
+            "accessibility_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "mode_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": false
+            },
+            "operation_id": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "prerequisite": {
+              "content_kinds": [
+                "rich_text"
+              ],
+              "required": false
+            },
+            "sos_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": false
+            },
+            "steps": {
+              "content_kinds": [
+                "ordered_steps"
+              ],
+              "required": true
+            },
+            "supporting_copy": {
+              "content_kinds": [
+                "line_items"
+              ],
+              "required": false
+            }
+          },
+          "source_kinds": [
+            "operation_panel"
+          ],
+          "style_id": "HB-SPECIAL-OPERATION",
+          "token_roles": [
+            "component.special.operation"
+          ],
+          "variants": [
+            "status-right",
+            "footer-overlay",
+            "footer-panel"
+          ]
+        },
+        "HB-SPECIAL-OVERVIEW": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_overview"
+            },
+            "latex": {
+              "capability": "projection-only",
+              "key": "hb_latex_overview"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_overview"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_overview"
+            }
+          },
+          "asset_roles": {
+            "front_art": {
+              "locale_policies": [
+                "shared"
+              ],
+              "required": true
+            },
+            "right_art": {
+              "locale_policies": [
+                "shared"
+              ],
+              "required": true
+            }
+          },
+          "slots": {
+            "accessibility_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "geometry_ref": {
+              "content_kinds": [
+                "instance_ref"
+              ],
+              "required": true
+            },
+            "views": {
+              "content_kinds": [
+                "ordered_views"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "overview"
+          ],
+          "style_id": "HB-SPECIAL-OVERVIEW",
+          "token_roles": [
+            "component.special.overview"
+          ],
+          "variants": [
+            "annotated-live",
+            "approved-composite"
+          ]
+        },
+        "HB-SPECIAL-REFERENCE-FIGURE": {
+          "adapters": {
+            "idml": {
+              "capability": "projection-only",
+              "key": "idml_reference_figure"
+            },
+            "latex": {
+              "capability": "projection-only",
+              "key": "hb_latex_reference_figure"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_reference_figure"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_reference_figure"
+            }
+          },
+          "asset_roles": {
+            "approved_composite": {
+              "locale_policies": [
+                "exact",
+                "shared"
+              ],
+              "required": false
+            },
+            "source_art": {
+              "locale_policies": [
+                "exact",
+                "shared"
+              ],
+              "required": true
+            }
+          },
+          "slots": {
+            "accessibility_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "adjacent_copy": {
+              "content_kinds": [
+                "rich_text"
+              ],
+              "required": false
+            },
+            "caption_layout": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "caption_mode": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "captions": {
+              "content_kinds": [
+                "ordered_labels"
+              ],
+              "required": false
+            },
+            "reference_id": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "reference_figure"
+          ],
+          "style_id": "HB-SPECIAL-REFERENCE-FIGURE",
+          "token_roles": [
+            "component.special.reference-figure"
+          ],
+          "variants": [
+            "semantic-fallback",
+            "approved-composite"
+          ]
+        },
+        "HB-TABLE-AUTO-RESUME": {
+          "adapters": {
+            "idml": {
+              "capability": "projection-only",
+              "key": "idml_auto_resume"
+            },
+            "latex": {
+              "capability": "projection-only",
+              "key": "hb_latex_auto_resume"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_auto_resume"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_auto_resume"
+            }
+          },
+          "asset_roles": {},
+          "slots": {
+            "conditions": {
+              "content_kinds": [
+                "ordered_columns"
+              ],
+              "required": true
+            },
+            "headers": {
+              "content_kinds": [
+                "ordered_headers"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "table_auto_resume"
+          ],
+          "style_id": "HB-TABLE-AUTO-RESUME",
+          "token_roles": [
+            "component.table.auto-resume"
+          ],
+          "variants": [
+            "two-column-middle-span"
+          ]
+        },
+        "HB-TABLE-KEY-COMBINATIONS": {
+          "adapters": {
+            "idml": {
+              "capability": "projection-only",
+              "key": "idml_key_combinations"
+            },
+            "latex": {
+              "capability": "projection-only",
+              "key": "hb_latex_key_combinations"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_key_combinations"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_key_combinations"
+            }
+          },
+          "asset_roles": {},
+          "slots": {
+            "headers": {
+              "content_kinds": [
+                "ordered_headers"
+              ],
+              "required": true
+            },
+            "rows": {
+              "content_kinds": [
+                "ordered_rows"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "table_key_combinations"
+          ],
+          "style_id": "HB-TABLE-KEY-COMBINATIONS",
+          "token_roles": [
+            "component.table.key-combinations"
+          ],
+          "variants": [
+            "three-column"
+          ]
+        },
+        "HB-TABLE-LCD-ICON": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_lcd_icon"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_lcd_icon"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_lcd_icon"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_lcd_icon"
+            }
+          },
+          "asset_roles": {
+            "icons": {
+              "locale_policies": [
+                "shared",
+                "exact"
+              ],
+              "multiple": true,
+              "required": true
+            }
+          },
+          "slots": {
+            "accessibility_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "rows": {
+              "content_kinds": [
+                "ordered_rows"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "table_lcd_icon",
+            "lcd-icons"
+          ],
+          "style_id": "HB-TABLE-LCD-ICON",
+          "token_roles": [
+            "component.table.lcd-icon"
+          ],
+          "variants": [
+            "icon-catalog",
+            "icon-catalog-unnumbered"
+          ]
+        },
+        "HB-TABLE-LCD-MODE": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_lcd_mode"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_lcd_mode"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_lcd_mode"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_lcd_mode"
+            }
+          },
+          "asset_roles": {
+            "artwork": {
+              "locale_policies": [
+                "shared",
+                "exact"
+              ],
+              "required": true
+            }
+          },
+          "slots": {
+            "accessibility_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "groups": {
+              "content_kinds": [
+                "ordered_groups"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "table_lcd_mode"
+          ],
+          "style_id": "HB-TABLE-LCD-MODE",
+          "token_roles": [
+            "component.table.lcd-mode"
+          ],
+          "variants": [
+            "two-state-three-action"
+          ]
+        },
+        "HB-TABLE-REFERENCE": {
+          "adapters": {
+            "idml": {
+              "capability": "projection-only",
+              "key": "idml_reference_table"
+            },
+            "latex": {
+              "capability": "projection-only",
+              "key": "latex_reference_table"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "web_reference_table"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_reference_table"
+            }
+          },
+          "asset_roles": {},
+          "slots": {
+            "accessibility_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "headers": {
+              "content_kinds": [
+                "ordered_headers"
+              ],
+              "required": true
+            },
+            "rows": {
+              "content_kinds": [
+                "ordered_rows"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "table_reference"
+          ],
+          "style_id": "HB-TABLE-REFERENCE",
+          "token_roles": [
+            "component.table.reference"
+          ],
+          "variants": [
+            "lcd-descriptions",
+            "lcd-legend",
+            "lcd-actions",
+            "lcd-actions-compact",
+            "symbol-meanings",
+            "plain-inventory"
+          ]
+        },
+        "HB-TABLE-SPEC": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_spec_table"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_spec_table"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_spec_table"
+            },
+            "word": {
+              "capability": "rendered",
+              "key": "word_spec_table"
+            }
+          },
+          "asset_roles": {},
+          "slots": {
+            "rows": {
+              "content_kinds": [
+                "structured_rows"
+              ],
+              "required": true
+            },
+            "section_title": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "table_spec",
+            "spec-table"
+          ],
+          "style_id": "HB-TABLE-SPEC",
+          "token_roles": [
+            "component.table.spec"
+          ],
+          "variants": [
+            "vertical"
+          ]
+        },
+        "HB-TABLE-SYMBOL-ICON": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_symbol_icon"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_symbol_icon"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_symbol_icon"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_symbol_icon"
+            }
+          },
+          "asset_roles": {
+            "icons": {
+              "locale_policies": [
+                "shared",
+                "exact"
+              ],
+              "multiple": true,
+              "required": true
+            }
+          },
+          "slots": {
+            "accessibility_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "headers": {
+              "content_kinds": [
+                "ordered_headers"
+              ],
+              "required": true
+            },
+            "panels": {
+              "content_kinds": [
+                "ordered_panels"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "table_symbol_icon",
+            "symbols"
+          ],
+          "style_id": "HB-TABLE-SYMBOL-ICON",
+          "token_roles": [
+            "component.table.symbol-icon"
+          ],
+          "variants": [
+            "two-panel-responsive"
+          ]
+        },
+        "HB-TABLE-SYMBOL-SIGNAL": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_symbol_signal"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_symbol_signal"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_symbol_signal"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_symbol_signal"
+            }
+          },
+          "asset_roles": {},
+          "slots": {
+            "accessibility_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "headers": {
+              "content_kinds": [
+                "ordered_headers"
+              ],
+              "required": true
+            },
+            "rows": {
+              "content_kinds": [
+                "ordered_rows"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "table_symbol_signal"
+          ],
+          "style_id": "HB-TABLE-SYMBOL-SIGNAL",
+          "token_roles": [
+            "component.table.symbol-signal"
+          ],
+          "variants": [
+            "localized-badges"
+          ]
+        },
+        "HB-TABLE-TROUBLESHOOTING": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_troubleshooting"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_troubleshooting"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_troubleshooting"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_troubleshooting"
+            }
+          },
+          "asset_roles": {},
+          "slots": {
+            "headers": {
+              "content_kinds": [
+                "ordered_headers"
+              ],
+              "required": true
+            },
+            "rows": {
+              "content_kinds": [
+                "ordered_rows"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "table_troubleshooting",
+            "troubleshooting"
+          ],
+          "style_id": "HB-TABLE-TROUBLESHOOTING",
+          "token_roles": [
+            "component.table.troubleshooting"
+          ],
+          "variants": [
+            "two-column"
+          ]
+        },
+        "HB-WARRANTY-LEAD": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_warranty_lead"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_warranty_lead"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_warranty_lead"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_warranty_lead"
+            }
+          },
+          "asset_roles": {},
+          "slots": {
+            "accessibility_label": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            },
+            "lead": {
+              "content_kinds": [
+                "rich_text"
+              ],
+              "required": true
+            },
+            "local_note": {
+              "content_kinds": [
+                "rich_text"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "warranty_lead"
+          ],
+          "style_id": "HB-WARRANTY-LEAD",
+          "token_roles": [
+            "component.warranty.lead"
+          ],
+          "variants": [
+            "intro-panel"
+          ]
+        },
+        "HB-WARRANTY-SECTION": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_warranty_section"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_warranty_section"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_warranty_section"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_warranty_section"
+            }
+          },
+          "asset_roles": {},
+          "slots": {
+            "blocks": {
+              "content_kinds": [
+                "ordered_blocks"
+              ],
+              "required": true
+            },
+            "section_index": {
+              "content_kinds": [
+                "block_index"
+              ],
+              "required": true
+            },
+            "title": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "warranty_section"
+          ],
+          "style_id": "HB-WARRANTY-SECTION",
+          "token_roles": [
+            "component.warranty.section"
+          ],
+          "variants": [
+            "rounded-card"
+          ]
+        },
+        "HB-WARRANTY-YEARS": {
+          "adapters": {
+            "idml": {
+              "capability": "rendered",
+              "key": "idml_warranty_years"
+            },
+            "latex": {
+              "capability": "rendered",
+              "key": "hb_latex_warranty_years"
+            },
+            "web": {
+              "capability": "rendered",
+              "key": "hb_warranty_years"
+            },
+            "word": {
+              "capability": "projection-only",
+              "key": "word_warranty_years"
+            }
+          },
+          "asset_roles": {},
+          "slots": {
+            "periods": {
+              "content_kinds": [
+                "ordered_periods"
+              ],
+              "required": true
+            },
+            "title": {
+              "content_kinds": [
+                "inline_text"
+              ],
+              "required": true
+            }
+          },
+          "source_kinds": [
+            "warranty_years"
+          ],
+          "style_id": "HB-WARRANTY-YEARS",
+          "token_roles": [
+            "component.warranty.years"
+          ],
+          "variants": [
+            "numeric-badges"
+          ]
+        }
+      },
+      "registry_id": "hb-component-registry",
+      "schema_version": "component-registry/v1"
+    },
+    "component_registry_sha256": "9275f1facc80873cdbf74f4f3c91c29f87ebc26fd6056eb37e69e13f96639a8f",
+    "composites": [],
+    "declared_languages": [
+      "ja"
+    ],
+    "frozen_source_manifest": {
+      "build_boundary": "No new phase2 target registration. This source-local prepared adapter supplies native component flow to the existing Manual IR and shared Web renderer. It does not use a portable-power-specific PDF geometry recipe.",
+      "component_applicability_review": {
+        "inbox": "HB-SPECIAL-INBOX when present",
+        "mechanical_art": "HB-SPECIAL-REFERENCE-FIGURE with full source boundaries; native surrounding steps",
+        "safety": "native numbered/list copy with source heading; no fabricated symbol row",
+        "technical_tables": "HB-TABLE-SPEC",
+        "warranty": "HB-WARRANTY-SECTION when present"
+      },
+      "excluded_pages": [
+        {
+          "page": 1,
+          "reason": "cover"
+        }
+      ],
+      "geometry_revision": {
+        "approved_baseline_ir": "source/approved-baseline.ir.json",
+        "originals_and_history_upload": false,
+        "plan": "source/layout_plan.json",
+        "scope": "geometry and neutral grouping only; source artwork/text/specs unchanged",
+        "supersedes_version": "git-20261117-0fc6fc10-single-web-r13"
+      },
+      "included_source_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "language_scope": "single",
+      "live_bitable_dependency": false,
+      "material": "38-0001-000637",
+      "normalizations": [
+        "Printed line wraps joined; print page/language markers, cover and language inventory omitted",
+        "Source model, quantities and technical data retained; no source facts transplanted",
+        "Complete localized figure-panel instructions are retained in accessibility text without adding duplicate visible captions."
+      ],
+      "original_source": {
+        "display_filename": "38-0001-000637_Jackery_Extreme_Guard_Carrying_Bag_JA.pdf",
+        "filename": "source/original.pdf",
+        "path": "source/original.pdf",
+        "physical_page_count": 7,
+        "sha256": "0fc6fc10013db5ce3ee6a241c0c0e1ca6541af63eaa6bf1e67cf5c17de4ed54f",
+        "size": 2097958
+      },
+      "pending_source_review": [],
+      "publication_eligible": true,
+      "repo_inputs": [
+        {
+          "path": "docs/renderers/contracts/component_registry.yaml",
+          "sha256": "8c2313fc7382808efd5fd59e57a14adcd41423fb873498dd6033637647bd6795"
+        },
+        {
+          "path": "docs/renderers/contracts/web_app_components.css",
+          "sha256": "24b5364d0ca23552344685c782db270ddec9e727014aa71441f8a3170b311e6d"
+        },
+        {
+          "path": "docs/renderers/contracts/web_app_control_labels.css",
+          "sha256": "21d1efd3ad4a65196518c6a8ea787d68f45dd22be28cb989e4195cd91758ee94"
+        },
+        {
+          "path": "docs/renderers/contracts/web_base_art_components.css",
+          "sha256": "a9d5fad3dcb9a104ac10daef583be0c8c93a1818296c604e855e349a66985a6d"
+        },
+        {
+          "path": "docs/renderers/contracts/web_battery_pack_components.css",
+          "sha256": "a36844c9c4beaa9ea9f93b90ac602d9b62fc44924dff52eb52a0e0dffdf6d7e3"
+        },
+        {
+          "path": "docs/renderers/contracts/web_fcc_components.css",
+          "sha256": "f293ec637ef164e78c793d998d93cfeafe8fae9ef40adf6c1fe36cd0d456e83f"
+        },
+        {
+          "path": "docs/renderers/contracts/web_fcc_statement.css",
+          "sha256": "34cf40b5b37310ec2f44c560a2ab65a2465211221f75f0b746eb83752e7f361c"
+        },
+        {
+          "path": "docs/renderers/contracts/web_inbox_components.css",
+          "sha256": "e9343d659c4a423ac2bdc2b58005ffbf7e3b2e84424d1d37c574c803322532c3"
+        },
+        {
+          "path": "docs/renderers/contracts/web_manual.css",
+          "sha256": "9ee899cc83146bc9cb7cd6228efd48e131c4c9e6f317040921f9871ba6a506fc"
+        },
+        {
+          "path": "docs/renderers/contracts/web_operation_clock.css",
+          "sha256": "8b5229d556bfc4accdcb71f14eb46f88cdab2ff9c31571894e04c18d6a02eabd"
+        },
+        {
+          "path": "docs/renderers/contracts/web_registration_components.css",
+          "sha256": "a112dd88a80191254f946e91947a265680d8a99239f1cb60198e37f2e7acb23c"
+        },
+        {
+          "path": "docs/renderers/contracts/web_safety_components.css",
+          "sha256": "62cf2db468aa672bdd7ef5b8e6264f4905b0d79614c205e2b470a3e5c8807914"
+        },
+        {
+          "path": "docs/renderers/contracts/web_source_panels.css",
+          "sha256": "56dd2c89df20ebea5db2468349c8c6c5ebe97e0987ad2b7367f94029ce918477"
+        },
+        {
+          "path": "docs/renderers/contracts/web_symbols_fcc_components.css",
+          "sha256": "1753be358a168640d2102d6de4ab07d4d8b4605beb31068cdadb7c1050c341a9"
+        },
+        {
+          "path": "tools/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "tools/app_ui_promotion.py",
+          "sha256": "88d63a5a11e8af6a723a1ece09992681b05c8bc7dff795fa0088450d65b1e6ee"
+        },
+        {
+          "path": "tools/asset_pipeline/__init__.py",
+          "sha256": "6019d91fb049384c74ea00f4c0cfcedc602160412806fc7a673ed6771af5d331"
+        },
+        {
+          "path": "tools/asset_pipeline/extract.py",
+          "sha256": "634c1b53fbc38b68b5b26d53138d88ac422700d30ab6fcae507972c3c6df863e"
+        },
+        {
+          "path": "tools/asset_pipeline/leaders.py",
+          "sha256": "cdcafbad09e13c4dbafd582110af1f86a7fc0ea4043212ec6eb86a38fc316c5d"
+        },
+        {
+          "path": "tools/asset_pipeline/models.py",
+          "sha256": "76c0df2a039bb68ce57acefd11da4cda59b402438ac61864b3d3665fa128729a"
+        },
+        {
+          "path": "tools/asset_pipeline/native_svg.py",
+          "sha256": "71ebda0955bdb920e948f85a3173e21f3f5f3b0e1989078ac3a189783c1b9f2b"
+        },
+        {
+          "path": "tools/asset_pipeline/package.py",
+          "sha256": "2adba7bdadc21f0a182699c968cc95a2a82f68a67cea3b79c8ae95ce2a01ea68"
+        },
+        {
+          "path": "tools/asset_pipeline/recipe.py",
+          "sha256": "d82e799cfde6157ff61fa6a7668148851850f4919df4f72541c73afa48abd3d2"
+        },
+        {
+          "path": "tools/asset_registry.py",
+          "sha256": "0b16eb8891f9217ea525b1a08ddddcfdb330582dc7eeca00ed48669e8158f63c"
+        },
+        {
+          "path": "tools/asset_rewrites.py",
+          "sha256": "ecfdc3c3f5c323ae9158a8b3c6cb10ed70f4f0592785cd469fb51646ab044256"
+        },
+        {
+          "path": "tools/asset_usage.py",
+          "sha256": "dc0c5aaf80aa5e08d3036c1b9169aca7b3416f42cbe99b573e15ff83675f284c"
+        },
+        {
+          "path": "tools/build/__init__.py",
+          "sha256": "8d28989be573663b983fb821c2e4be4870ecc48fb2dbdc5d2e75432dec737e87"
+        },
+        {
+          "path": "tools/build/docs_resolve.py",
+          "sha256": "2e4b9f8c9685f72051a3ae5d8dcd1ca85da9cb0a15801c2521db000f8aae7514"
+        },
+        {
+          "path": "tools/bundle_asset_finalize.py",
+          "sha256": "533c137d7a3e9a33fd9bca598a51ecad9e0079eed898f2afc1163d4f21d8f79b"
+        },
+        {
+          "path": "tools/capability_pages.py",
+          "sha256": "d387690a46dd4f7df1eb1982abe4470fb197407c415df5c7a7549bb91e78ea31"
+        },
+        {
+          "path": "tools/check/__init__.py",
+          "sha256": "23098b9d5a5108269a86fdb13540359f25fd67db99c68424c49aa35d78409f96"
+        },
+        {
+          "path": "tools/check/docs_capability.py",
+          "sha256": "edeabcceae8481fc0d6b08ea27d28f258965e9238aa6302ff873def26bb2df4d"
+        },
+        {
+          "path": "tools/component_specs/__init__.py",
+          "sha256": "92949fd4505309fa00c05ab8ce47bb641e6e7ab0a973befcdccb86fdb6b3aa1e"
+        },
+        {
+          "path": "tools/component_specs/adapters.py",
+          "sha256": "d2473634eee20324ac3db18521520ff3af1f03dd6d45c1699bfc35379539db81"
+        },
+        {
+          "path": "tools/component_specs/app.py",
+          "sha256": "3cb2f3ff415ac5d0cb0cc397d6a8713cd7f409fea811f7d4d113e33f4f1bcf2e"
+        },
+        {
+          "path": "tools/component_specs/app_adapters.py",
+          "sha256": "c1ffc7dffd98a0842f4e361c1c1ae626c9a8e09c8218841b850a15288b1b9183"
+        },
+        {
+          "path": "tools/component_specs/auto_resume.py",
+          "sha256": "2f1eab8d34e4c5209104d2204b1caa56d7551077e78ce3d21d900647c28564e4"
+        },
+        {
+          "path": "tools/component_specs/callout.py",
+          "sha256": "dbf8f9203833c299f77921eee55e12e1e7bf470080253cfd27f02fd538aa897e"
+        },
+        {
+          "path": "tools/component_specs/fcc.py",
+          "sha256": "b92a428d1de1265af6e2f1a8c9fcc98f84decb23de24795e457aee031edee3f0"
+        },
+        {
+          "path": "tools/component_specs/fcc_adapters.py",
+          "sha256": "8c18fa511ba4072c8e6a23a9a62ab265fad6ce83a9d3d45a94e8cee07b81756e"
+        },
+        {
+          "path": "tools/component_specs/fcc_declaration.py",
+          "sha256": "c630126d0896ef7c2298cb737bfa90efd331ff58d5ccb71df6ac9b91675f6582"
+        },
+        {
+          "path": "tools/component_specs/fcc_html.py",
+          "sha256": "47b2184fb1727bf0150759ed4ad247288d1360a735272768dc06401f64695e0a"
+        },
+        {
+          "path": "tools/component_specs/inbox.py",
+          "sha256": "c8b43521005bbc627bc34166a762cd884c869b19b0bade048b3c123a8740d2c7"
+        },
+        {
+          "path": "tools/component_specs/inbox_adapters.py",
+          "sha256": "28e70bd56ab4b26d02c1b0ed8920a470142b6b3a1e2ba87bd82d0e9d5d91f752"
+        },
+        {
+          "path": "tools/component_specs/inbox_html.py",
+          "sha256": "22f1dd195f093e856ddddc1b9a320f96516f1a7e6aa098f6a9317574cc7fcc66"
+        },
+        {
+          "path": "tools/component_specs/key_combinations.py",
+          "sha256": "e7371092ec249c98be54ec2c111218db188bc98fd7269fb786fac439d5adcd61"
+        },
+        {
+          "path": "tools/component_specs/lcd_mode.py",
+          "sha256": "77c5a92ec346a1a176868cece9aefb702862aa72cf02c566fe9599666a3718c5"
+        },
+        {
+          "path": "tools/component_specs/lcd_mode_adapters.py",
+          "sha256": "1f7216378bfab118300833859bb169533db081dc5dec57a3d5aec24eb296fdce"
+        },
+        {
+          "path": "tools/component_specs/manual_table_adapters.py",
+          "sha256": "f04a1bf1f0b1db1426ceac767467c90181b3d2978eccc7d5d5c76b3c137603c7"
+        },
+        {
+          "path": "tools/component_specs/manual_tables.py",
+          "sha256": "c81a8950cfd2c1d6a5b8d6859a3d01af7f4964d4cd2201868cdb22a121d2f172"
+        },
+        {
+          "path": "tools/component_specs/model.py",
+          "sha256": "06aa31c190fc1490c99aee7646c03b006c79b4e70d1a9a7c6cc8e9a1b9c357d7"
+        },
+        {
+          "path": "tools/component_specs/operation.py",
+          "sha256": "875bfdcdcc20ac7276bae53bbac1c1782e9ed793cb97057c1f9bbb58471aa840"
+        },
+        {
+          "path": "tools/component_specs/operation_adapters.py",
+          "sha256": "866930f814195ef82766bf7434c7c60507df8c684c9fd298349678757dc3491e"
+        },
+        {
+          "path": "tools/component_specs/overview.py",
+          "sha256": "c46fbc1c7bb15a972281cba8277763962d053e81c611f05529d25d7dfa971423"
+        },
+        {
+          "path": "tools/component_specs/overview_adapters.py",
+          "sha256": "522dc2f54093e9f6ed6490e96773919b8a8ee59fab9cad1de20c478403396eda"
+        },
+        {
+          "path": "tools/component_specs/overview_html.py",
+          "sha256": "b5e8398832a06d8a20bb5496bd278a63da1bfa85ea6d7764dd651cdea4057ba1"
+        },
+        {
+          "path": "tools/component_specs/overview_instance.py",
+          "sha256": "4563cc96d90085c8eab7454553a3b3c41e532b8a937744862ff7c1a3e23e1e7b"
+        },
+        {
+          "path": "tools/component_specs/overview_instance_validation.py",
+          "sha256": "57fe7fd4a307ea737212755edf8caa116d372b86d0bdd188c0efceb6a3f445d3"
+        },
+        {
+          "path": "tools/component_specs/plain_inventory.py",
+          "sha256": "27fde4d3ab4fc41007614b813f0870a6b648f4d1eef807eb7dff44dfd9616330"
+        },
+        {
+          "path": "tools/component_specs/reference_figure.py",
+          "sha256": "cb0086034f0b21eb8473071723c8852afd5abe0639a9694b12f6d9fcb7ca69c2"
+        },
+        {
+          "path": "tools/component_specs/reference_figure_adapters.py",
+          "sha256": "390c42bf2784349fafdc0032da2b218e2f048cd8f358900d26f46ef4a500bafe"
+        },
+        {
+          "path": "tools/component_specs/reference_table.py",
+          "sha256": "48fbda1db0a40d462f3017c252e89c5526ef683eb7e7b8e36067f4bbaa787bad"
+        },
+        {
+          "path": "tools/component_specs/registry.py",
+          "sha256": "7911481d9e07a2a09647dc7761633286d0f094e42a2914253cb460de75b2720f"
+        },
+        {
+          "path": "tools/component_specs/spec_table.py",
+          "sha256": "00396f5deb7e6da730acf8f8844745ccba6871fd0f3ecf91b7d169108d9310c1"
+        },
+        {
+          "path": "tools/component_specs/theme.py",
+          "sha256": "388f7319f1f6dd3afff7dbf5f46124f6c9272c2e388cd40902516fa85bcf5f2a"
+        },
+        {
+          "path": "tools/component_specs/warranty.py",
+          "sha256": "92c31c7f75e0af54abaa546f65a65a018ace19b78ef01f367964b4a381ff9aec"
+        },
+        {
+          "path": "tools/component_specs/warranty_adapters.py",
+          "sha256": "dd690dfd4435af1161bca5fe130b769082a47dc43e52f23668f3ac0275221aed"
+        },
+        {
+          "path": "tools/component_specs/web_source.py",
+          "sha256": "f26e265af59d5ce5c6420bca2056d8c625220e6ac63c360da49abb2d6d35f30e"
+        },
+        {
+          "path": "tools/config_loader.py",
+          "sha256": "49c44c9be556fdada49847da5cdad2da98e652d5323ed176de3a6d3135291594"
+        },
+        {
+          "path": "tools/config_pages.py",
+          "sha256": "1e4c4b9d2d7feac82f355ab786c1af04efd05e35833c7c213a7b5782fdc79d8d"
+        },
+        {
+          "path": "tools/contract_assets.py",
+          "sha256": "e6af74d1ecc02835611ee177d6c40ef3981fce88414430b50940ac9c85c0ef05"
+        },
+        {
+          "path": "tools/csv_pages/__init__.py",
+          "sha256": "48dc3f1024175a9223a78a2309d80bf0eaeb9395dba3fd227d3651d9071b775b"
+        },
+        {
+          "path": "tools/csv_pages/builder.py",
+          "sha256": "13540ecbc08609a4a5ec451dd57b8c100b3229478be388947fcd0336202bc0f3"
+        },
+        {
+          "path": "tools/csv_pages/renderers.py",
+          "sha256": "3090d4bf991202e879d501ab46aefccd13dc414aa970a9f816e53ad03ba0efd8"
+        },
+        {
+          "path": "tools/csv_pages/renderers_common.py",
+          "sha256": "fdffbbd3b3c4eb7538b444a42e570aa7bd1a9e2095398e2bd9b9d9cd16d5bb3e"
+        },
+        {
+          "path": "tools/csv_pages/renderers_lcd_icons.py",
+          "sha256": "779730fb21864101ef04d5d5ecf1216ed2cbd2f01e8a9171478ecbcd433b1666"
+        },
+        {
+          "path": "tools/csv_pages/renderers_spec.py",
+          "sha256": "7173fc43958ab88e00d440bda93107d68003b268ff19fad6dff26033b26a72a9"
+        },
+        {
+          "path": "tools/csv_pages/renderers_spec_parser.py",
+          "sha256": "72b33ff3679c8f56cdb57ada7eb13cf102a67aa07fbe2c050762b2f51016851a"
+        },
+        {
+          "path": "tools/csv_pages/renderers_symbols.py",
+          "sha256": "faaac13321115688aec2acb6ccbca87da79eb99b3d3b51b15f771282ffc5790a"
+        },
+        {
+          "path": "tools/csv_pages/renderers_troubleshooting.py",
+          "sha256": "62a4e7a7688558254dd972aebe1ebc52fbd8436fc0f38005b5023adda59b213e"
+        },
+        {
+          "path": "tools/data/__init__.py",
+          "sha256": "e763445936fcaa227da02e646c5d463f707ddcee8ca67b09353b15083cfc62bc"
+        },
+        {
+          "path": "tools/data/snapshot.py",
+          "sha256": "857c8ffac6690685531958e337546d7130285d741c67e5330935ffc303c8ac93"
+        },
+        {
+          "path": "tools/data/sync_data_models.py",
+          "sha256": "3e354aa82da9ea1b18ea0702c614cd283f34bbcb1cb3a991e801530079f4866e"
+        },
+        {
+          "path": "tools/draft_engine.py",
+          "sha256": "4d9d295b39acf177d1c936444bab10af7f20765d8f2b55522e2a2c54d3a5273e"
+        },
+        {
+          "path": "tools/gen_index_bundle.py",
+          "sha256": "e5087cb0a25dac7367bcc55e731123dceba1227a18837848cb4d88eb2df9704e"
+        },
+        {
+          "path": "tools/gen_index_bundle_assets.py",
+          "sha256": "794058de6dc0c6fd79e59030e1d7ed02923a8fb5c626266f7c422fe0777f9b0c"
+        },
+        {
+          "path": "tools/gen_index_bundle_cli.py",
+          "sha256": "f44a0876ca59bab5e0e7667b569a19dc0c953648ba6fa676adc6c71767c81fd0"
+        },
+        {
+          "path": "tools/gen_index_bundle_entry.py",
+          "sha256": "223accef1a998e5826ecda324ae4efac552436fa639577f318c0271e0448b783"
+        },
+        {
+          "path": "tools/gen_index_bundle_materialize.py",
+          "sha256": "ab87f086fd4357662891652238378e78050e412212019ec7d05639144100255c"
+        },
+        {
+          "path": "tools/gen_index_bundle_models.py",
+          "sha256": "c6f3f49aba098024edeffd4169e5416072d47ce5b49d979c858a2acdac99257c"
+        },
+        {
+          "path": "tools/gen_index_bundle_page_render.py",
+          "sha256": "27e6ccce678185ed28d13e47038e289d275029c0660e53576630dbc7c40a34e9"
+        },
+        {
+          "path": "tools/gen_index_bundle_paths.py",
+          "sha256": "9f29310dd3798746e59bcb1a0c5367d830cff6cfc8db0aac26b0fde074069415"
+        },
+        {
+          "path": "tools/gen_index_bundle_plan.py",
+          "sha256": "ba119326598d3475ed43cf91d8082f0a824e9b59e595e64e96b4a4f3ef17f48b"
+        },
+        {
+          "path": "tools/gen_index_bundle_runtime.py",
+          "sha256": "07db87c0c55fed7f4d79cc62071fa38592991aab8f1203856955301ea6ac97fb"
+        },
+        {
+          "path": "tools/idml/__init__.py",
+          "sha256": "e3fe7274267d3099566a99d42047051ae3f605be78a63d6cc5bf8fb5ed6690e2"
+        },
+        {
+          "path": "tools/idml/asset_contracts.py",
+          "sha256": "d45a72c6547c1eb15d921817939e247c3baf7ef09287897e621670cc1320f921"
+        },
+        {
+          "path": "tools/idml/control_labels.py",
+          "sha256": "434f89d3fae590f224b17736badf625a9d54077228dfab51454fe05a5e110dcd"
+        },
+        {
+          "path": "tools/idml/latex_page_plan.py",
+          "sha256": "7b66db616c8e1a9c054b8a2094352a22b2319f0ce65b81c53f5a70c92726972a"
+        },
+        {
+          "path": "tools/idml/lcd_reference_profile.py",
+          "sha256": "79e9d6c5dcfd27453b66a0bbf457ee53766bda0acd87c42bd68fa0ec1f2a607e"
+        },
+        {
+          "path": "tools/idml/page_roles.py",
+          "sha256": "f9bf2fddd94c46e571a759d7ca89adbe88868facbbc80ff55bc8ad2e06bc39d4"
+        },
+        {
+          "path": "tools/idml/reference_layout_plan.py",
+          "sha256": "f3afb50928f0a11ca4a700318ef117902b51b0d8d059e35564144b8add7c7dc4"
+        },
+        {
+          "path": "tools/lang_registry.py",
+          "sha256": "fe54a9b8c2a15f9d6bb1ba18267607d7b5fabd0becd55e2e0d9b30c754564814"
+        },
+        {
+          "path": "tools/language_aliases.py",
+          "sha256": "306327df772b177a5d2d4c5a4fd02ae285450460f097d402e42353b6f18301da"
+        },
+        {
+          "path": "tools/language_block_trim.py",
+          "sha256": "c2834ea3f4360ccbb5326e0485246b340444eae1dbd79c003eb255be416cc2e7"
+        },
+        {
+          "path": "tools/lcd_table_layout.py",
+          "sha256": "4f8def9ff8f738f8e4ba4e0ea68284a47ce2f900c864622516ee9253c47fe8ac"
+        },
+        {
+          "path": "tools/localized_copy.py",
+          "sha256": "9b7c1f164ab2c0c46fb8b23b0fbe52e7eaf0e57777d6a86885613d7b5d43ef09"
+        },
+        {
+          "path": "tools/manual_copy_source.py",
+          "sha256": "74fd869bec3840b9526df364b7207ac75d58acf179c362010853a9bd556ae63a"
+        },
+        {
+          "path": "tools/manual_ir/__init__.py",
+          "sha256": "b7def9b7164ee8a76f659041d19743de29712ff398e99ebc2db4cd4ecb0feb7b"
+        },
+        {
+          "path": "tools/manual_ir/builder.py",
+          "sha256": "95e63fe04e93e8609bcb7580509e06d3ce3cefbb5b435281583b050d9a12dba0"
+        },
+        {
+          "path": "tools/manual_ir/components.py",
+          "sha256": "de4fed1ee9735cdb763e65fee7125984c6140f92934b9ad351047682d0fe2f25"
+        },
+        {
+          "path": "tools/manual_ir/document.py",
+          "sha256": "699dd73576a4d3c1e05c3597ff96fa54aed9196f0332eb70449cc6e9d63b7e9d"
+        },
+        {
+          "path": "tools/manual_ir/external_languages.py",
+          "sha256": "3c50eea4ca618ce2b89de638d28bda9137874a8ab60197e448139cb2d0a5326e"
+        },
+        {
+          "path": "tools/manual_ir/flow.py",
+          "sha256": "36b9d1c2c3f29d3754fbb8056ccedac1ea171ef8302123eb22f989f7806444b8"
+        },
+        {
+          "path": "tools/manual_ir/hashing.py",
+          "sha256": "ec6b7cfe9219aaf349b194125607364ef99784aa0ef139db84a5f21fdb787fbb"
+        },
+        {
+          "path": "tools/manual_ir/model.py",
+          "sha256": "ab08ed0fede49aeed565c5bdd28bbd904a68cc738e957e3aee92f1656808500f"
+        },
+        {
+          "path": "tools/manual_ir/serialize.py",
+          "sha256": "054372fd4d7c2fc166fa92115118f77fae372fbe9145f5b7b3828fddfa2c0fc4"
+        },
+        {
+          "path": "tools/manual_ir/source.py",
+          "sha256": "e55cdb2ae8ba181437437672703ab1c4f655867ebcf297fc312ed2a30181cd8e"
+        },
+        {
+          "path": "tools/manual_ir/validate.py",
+          "sha256": "51457cecb374d19bb62aae4323c8210adf2ae0fff00f751236ed9ac4da58c289"
+        },
+        {
+          "path": "tools/manual_ir/web_app_controls.py",
+          "sha256": "dd9d61786e58d10a091986195ae2ccc6fe86132329df6dffec36f28c31cdf861"
+        },
+        {
+          "path": "tools/manual_ir/web_app_download.py",
+          "sha256": "444f3639f7cfda287e653609650e19699cf611f0808ca8767020a6b33904a510"
+        },
+        {
+          "path": "tools/manual_ir/web_callouts.py",
+          "sha256": "dd00d890b0f707e7328de8f7e0567bac290358e62876b7080c9d39e476274f42"
+        },
+        {
+          "path": "tools/manual_ir/web_fcc.py",
+          "sha256": "eb787b59f6890d3c421c8f4e1224566a41f6657e84409bad00fc606eddcbdbe8"
+        },
+        {
+          "path": "tools/manual_ir/web_inbox.py",
+          "sha256": "8593147bc0d88e93fd29decf99430b14cf5da6ab46737b1fecc9c797c28b1c84"
+        },
+        {
+          "path": "tools/manual_ir/web_source.py",
+          "sha256": "865c934376f241008a4cc1f9128004ee02645b620b6b6fae464f0978c7d2949a"
+        },
+        {
+          "path": "tools/manual_ir/web_specs.py",
+          "sha256": "d69ea70640e77c65b0dfbcc9628fe505f7104a2a5913abeb84fa2d991e0a7bba"
+        },
+        {
+          "path": "tools/manual_ir/web_symbols.py",
+          "sha256": "91ffb76efd3cb5908f44acd68ec0d02693cc84a078bd239ac59e6e6a946271db"
+        },
+        {
+          "path": "tools/manual_ir/web_tables.py",
+          "sha256": "b99b778d061834eb4b5a37f45e1324a9865dcc7eec041f3129311fa61eca4402"
+        },
+        {
+          "path": "tools/markdown_bundle.py",
+          "sha256": "187fe75dd2e7df9697b9d6b4f9627ab9b5ad78762887b214339cd9c44b9c6d90"
+        },
+        {
+          "path": "tools/operation_artwork_mode.py",
+          "sha256": "5bd04c699a67b1b2afd9370b9efd3ba7ebfa89d538311341cfda1cb9f7237d80"
+        },
+        {
+          "path": "tools/page_contracts.py",
+          "sha256": "492dc936f4a81170fae9010eaa34a2086b41c7c6fb2aea616a82cac8c2b7fedb"
+        },
+        {
+          "path": "tools/page_manifest.py",
+          "sha256": "b4cbd1a6b0bb1a7eda392f81632686287473827bedd026c376c72b011645db92"
+        },
+        {
+          "path": "tools/page_plan/__init__.py",
+          "sha256": "d41d204a53012008d27eaea403aefddf4074be7feab785c4d078a29caf9beffa"
+        },
+        {
+          "path": "tools/page_plan/adapters.py",
+          "sha256": "c73e709286cecefe312f4cb591772db522b7ac6f619dfe1c66787e21b86407a7"
+        },
+        {
+          "path": "tools/page_plan/model.py",
+          "sha256": "cf77892d9cbcd77afb31e639e95ecf7333361d15214d0ff9c96c15080b03487f"
+        },
+        {
+          "path": "tools/page_plan/projection.py",
+          "sha256": "acc8729f3fc12075cbabae64a8be85687f2198fe82e1a17a6458c5bfe0aa2be9"
+        },
+        {
+          "path": "tools/prepared_component_coverage.py",
+          "sha256": "030c360e75a4857c4d141aa02869b4549936163259a202e65699e1e467e305c0"
+        },
+        {
+          "path": "tools/prepared_component_policy.py",
+          "sha256": "d525e6aba05c43a72478a0aa7c6b59264dcca8732c76f51b9a6f9021124338fb"
+        },
+        {
+          "path": "tools/render_contract.py",
+          "sha256": "30e041e768a2b61ecc10be2a0acbe5b86f06b0435a39dcb85dbcff3ae031a40a"
+        },
+        {
+          "path": "tools/render_contract_schema.py",
+          "sha256": "06ea648cade074e2f5375cc061dfdb72ed90ab49477ff5d3965bb2f1f8837996"
+        },
+        {
+          "path": "tools/rst_inline.py",
+          "sha256": "4a7d0244881a8965b002f0767b57f79e7d71397b4080d497fc663cf5dd152eaf"
+        },
+        {
+          "path": "tools/safe_copy.py",
+          "sha256": "f664fa97244615f4ee66b3280350def01b9368983289c0bc3490dfd807f289ad"
+        },
+        {
+          "path": "tools/script_bootstrap.py",
+          "sha256": "364fdb1fb54edb2e077ab5db9a6d22cbb30ea2fa95acd58b6e1f99bb2645bade"
+        },
+        {
+          "path": "tools/signal_words.py",
+          "sha256": "ac128675a7df2ae2be42babe6df4679852f371a7938289a24645d9e3f155b65b"
+        },
+        {
+          "path": "tools/utils/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "tools/utils/csv_fields.py",
+          "sha256": "28b60075372d9eaa1a7772d85729106c9f24bd0daf6850f3035ab091c7fbc82d"
+        },
+        {
+          "path": "tools/utils/korean_josa.py",
+          "sha256": "411394837b70a77d3c89b032f61858d9aaa2fe77e4f824dd8fcdcc32c8900237"
+        },
+        {
+          "path": "tools/utils/log.py",
+          "sha256": "e57ae5f03005967ed95b8683cc6b1622fe1e50cf17824b699c952c9a23d15916"
+        },
+        {
+          "path": "tools/utils/path_utils.py",
+          "sha256": "80d5b8baf6c6cb03fc623c3eb684b6e5e7179d17240eb7d4edea1a44a11cce7a"
+        },
+        {
+          "path": "tools/utils/spec_footnotes.py",
+          "sha256": "58039fbb71b169d80082834355c6ffb806b8a447d0484f7ff6dbdd783ed90997"
+        },
+        {
+          "path": "tools/utils/spec_master.py",
+          "sha256": "bd2683108e211fec7e95f4115c211e718eec171c8558f12a8868935b27c3d783"
+        },
+        {
+          "path": "tools/utils/spec_master_auditing.py",
+          "sha256": "4f130be99357d930a7aaf6b5d65b92e689bb8732afd823dd4075876284f60966"
+        },
+        {
+          "path": "tools/utils/spec_master_lookup.py",
+          "sha256": "0e39e10e93e492804e4db916bdf81526b3d17f5ad9b93cc8038af194fdc3c6fa"
+        },
+        {
+          "path": "tools/utils/spec_master_mapping.py",
+          "sha256": "d7ebc39ea5921cd422565aa6020837e138b19dcdf9b3196fd4631cee8e11e31d"
+        },
+        {
+          "path": "tools/utils/spec_master_repairs.py",
+          "sha256": "65167e86b03a6791b5031be62c68ebb1b8e3e2d69c1f5f519f38833e3e0f8a0a"
+        },
+        {
+          "path": "tools/utils/spec_master_row_helpers.py",
+          "sha256": "f0967465f156bf4f975abb3fc4d7ea2b4c5da9d9404d3273616094196c1d0480"
+        },
+        {
+          "path": "tools/utils/spec_master_shared.py",
+          "sha256": "233164e720ed5d39003fdf3c165a9723d1a43bea91d9bbec8c7754529afea85a"
+        },
+        {
+          "path": "tools/utils/targets.py",
+          "sha256": "a495084aa2ed5fa758c7d26dc6ab9b7fe762868ab6e873cbc243e382dfbdf99f"
+        },
+        {
+          "path": "tools/utils/variable_resolver.py",
+          "sha256": "7042f3c7a8ad2aacb6d87b5028b68d60acefbd3c25a4a1f66223dbcf21c0260d"
+        },
+        {
+          "path": "tools/web/__init__.py",
+          "sha256": "39cba33dc8fe560c2c3a92fc266404b14bc9df2ca50f72fd5898a18491a92d94"
+        },
+        {
+          "path": "tools/web/app_component.py",
+          "sha256": "4665694b4004a41340024483b7df07f3b053ccc53a4a0367280f34a53c1dfec8"
+        },
+        {
+          "path": "tools/web/app_controls.py",
+          "sha256": "d4a02e827bef0400310232920d609b3cfa0b41632ffdf3655bf4c84647b9c4a0"
+        },
+        {
+          "path": "tools/web/app_download.py",
+          "sha256": "18a7749b784f5fe9ddf28b759153998faf23136a2d07fbd02e245f665fc99903"
+        },
+        {
+          "path": "tools/web/auto_resume_component.py",
+          "sha256": "99b7c3d1d112393c963897a24e1432d046aee90c05066c7984b14df741738d9a"
+        },
+        {
+          "path": "tools/web/base_art_operation.py",
+          "sha256": "1b4dd1e734255f8c9ef27ec162d6db55c0e666ed9793cfe249e4695d4154e7c8"
+        },
+        {
+          "path": "tools/web/base_art_reference.py",
+          "sha256": "834fb1633a783b10eaa389f49e0acba4ae3f91bdb6baa25a3fe08de2da18e1c8"
+        },
+        {
+          "path": "tools/web/callout_alignment.py",
+          "sha256": "92047c48facfd5156b556b008c3c0900c24a6bf8318696d498dbf08a0f72362a"
+        },
+        {
+          "path": "tools/web/callout_ir.py",
+          "sha256": "105e1097ce476de238a8df4da53b16f9ba83309c40b07ed3ea895b3d60486f39"
+        },
+        {
+          "path": "tools/web/caption_frame_admission.py",
+          "sha256": "119ededcf812f6a97f637b42edce26db7f54cc3ff6a33b0336d5767e5e06d088"
+        },
+        {
+          "path": "tools/web/component_admission.py",
+          "sha256": "271b50f85f1e887dc3fed6e4e94bcc19593d9e62e1b260b252e27f1bfe193f24"
+        },
+        {
+          "path": "tools/web/component_carriers.py",
+          "sha256": "98042be9f1abda6df1b107a21eb5779d1e6b5a14ff0cc6021f82f64f63b55a6f"
+        },
+        {
+          "path": "tools/web/composite_hashing.py",
+          "sha256": "ba34a9f03d5106eab12037dd0d7d84a6d87a6984943c9eda1ffbd0534c13e3a4"
+        },
+        {
+          "path": "tools/web/composite_manifest.py",
+          "sha256": "50183dc218f7e47b8dfa526c4710112e53438eca6042b5af1fb53a5e2a047d72"
+        },
+        {
+          "path": "tools/web/composite_presentation.py",
+          "sha256": "555781b6c3a1bd9127058e16ddbef36f2f0edb3ec7703948d9063f844e3583a9"
+        },
+        {
+          "path": "tools/web/document_assets.py",
+          "sha256": "28a8ce6981b60ce1e33d2c864077edb0708ccf030a4e7a26f0a52af4d1b18fa1"
+        },
+        {
+          "path": "tools/web/document_ir.py",
+          "sha256": "4fcc1787bd4ec4fee0c75923ab07162f7f5bf75182a3eb1ebec6ea1217e0a22d"
+        },
+        {
+          "path": "tools/web/embedded_components.py",
+          "sha256": "4028e2a4e1704f60e90abb42e902c844d7b032d26dcc4b35bda9637ff57ae540"
+        },
+        {
+          "path": "tools/web/fcc_component.py",
+          "sha256": "f78fc4585595b05e8a2a42aa343a6c6935030efea0f6f130a1ffd297ca67071f"
+        },
+        {
+          "path": "tools/web/fcc_markup.py",
+          "sha256": "16e38dd430c64b34e3dcca3e8217d9df5a7e34c09164074584d8e0a78c5447f0"
+        },
+        {
+          "path": "tools/web/figure_captions.py",
+          "sha256": "d10cee3251ca02bfd19e72146f75c27f45217637da3304c13b4d5e56688b23d3"
+        },
+        {
+          "path": "tools/web/frozen_ai_document.py",
+          "sha256": "f216f3c7732c97b698b29d85ede5ddf1b3e0d3579ce66254326d2f4b411a0326"
+        },
+        {
+          "path": "tools/web/frozen_ai_flow.py",
+          "sha256": "cddd4ceed3cb165aec2f0f79ca6313f9f9335ebdd8e8efaa51aa7ce324b21fe2"
+        },
+        {
+          "path": "tools/web/frozen_ai_media_components.py",
+          "sha256": "67112d8abeff8c78a8d8d013d3daeabead6b02754ec5b068a555b5899ef7264a"
+        },
+        {
+          "path": "tools/web/frozen_ai_source.py",
+          "sha256": "15903a74290bca7f25e299e34ec510edadcdea959e84b3795ac410479682264f"
+        },
+        {
+          "path": "tools/web/frozen_ai_table_components.py",
+          "sha256": "cdd624a806a1d168eb3770439f2dbe7f8634974e5fa537b37dc5b654f3b5d04b"
+        },
+        {
+          "path": "tools/web/frozen_ai_web.py",
+          "sha256": "a4cea92679de3741de0e4b2a0c8751b5e61bfb2a5a1c658b47799e7a4a7910ff"
+        },
+        {
+          "path": "tools/web/frozen_web_component_coverage.py",
+          "sha256": "40f6de3cc40b7ecca381db22b86dc26e5ca7020214501eb16dba035bc25a9db5"
+        },
+        {
+          "path": "tools/web/inbox_component.py",
+          "sha256": "e70ac1440aaff9a65adb4a40c978d7e288ff5fa671b49f5d74f03155f391cfc7"
+        },
+        {
+          "path": "tools/web/key_combinations_component.py",
+          "sha256": "25df58a8cb28db1660df6f023b651ca7137ce62b5d35506aa2d2e323a65082c3"
+        },
+        {
+          "path": "tools/web/language_inventory.py",
+          "sha256": "4148db03c31148e82c2f84166913e010802bcdfb93b4c72fd7fc1d33907e29bb"
+        },
+        {
+          "path": "tools/web/language_release_evidence.py",
+          "sha256": "a24b9f2780a04a741f276844fdfb1f8c90f35192a1e3dafeaa530b8851120bc6"
+        },
+        {
+          "path": "tools/web/lcd_component.py",
+          "sha256": "f20eace9623c8bbadcff4e107545ef5aa578b05783e4c15d87beb63be0fd8e20"
+        },
+        {
+          "path": "tools/web/lcd_mode_component.py",
+          "sha256": "2bc5038191826f757ed537697a66791e71621cc97cafd8677422e5112569e16e"
+        },
+        {
+          "path": "tools/web/manual_table_components.py",
+          "sha256": "746e5e4e5cf2651b4b7acc0764101a1ade509af571c2150c378fc1efaddf2805"
+        },
+        {
+          "path": "tools/web/operation_component.py",
+          "sha256": "8f3183bcf5dc7ded78d3d187e81ed417fc4b5f5ace7815f5e77ca6963cb70ef0"
+        },
+        {
+          "path": "tools/web/overview_component.py",
+          "sha256": "60f6a9ff3562bbf5ef1383cc1c8963f5f7937e2123dd8e07633ff40895bac288"
+        },
+        {
+          "path": "tools/web/prepared_style_audit.py",
+          "sha256": "1600f5efaa5d512ee7434140b6eab7c07dff6a30b6a4cac27b23e763d8c77121"
+        },
+        {
+          "path": "tools/web/presentation.py",
+          "sha256": "da05fc9c4d35646b0a557c0f312e2fd2eeac4a65a07e48180c9cbcc9a0f3283e"
+        },
+        {
+          "path": "tools/web/presentation_contract.py",
+          "sha256": "e48ba04f467b2e2cce01a884b2812f1c2536a0c2e595a3ad5de62aff185f9c51"
+        },
+        {
+          "path": "tools/web/reference_components.py",
+          "sha256": "273b67a7ccb1bf431d5e4e46bf519c5617a30d1c158da60125346ecd6cd8def0"
+        },
+        {
+          "path": "tools/web/reference_figure_component.py",
+          "sha256": "c81accfb2d13d9961c6b28d0b383fde306574f9e760fa42f9c40e1c846c4418b"
+        },
+        {
+          "path": "tools/web/reference_table_component.py",
+          "sha256": "5080dd59b341770d0e45dd490a5dbcd5d6738779e637cd6bf8de0c2a8fae5827"
+        },
+        {
+          "path": "tools/web/shared_symbol_assets.py",
+          "sha256": "ba211428ab26a54f77b13d012e98ec7dc7ff7e464b897074982116b35ba77d2a"
+        },
+        {
+          "path": "tools/web/spec_component.py",
+          "sha256": "c5bd8dae11f74ab71d851facfef0639d46a0288da59c1c4df56ef95855313895"
+        },
+        {
+          "path": "tools/web/stylesheets.py",
+          "sha256": "804d410de026380a89b986c89ec9772a12ad0d7eb1b204ee6b7d3ea43e948fc3"
+        },
+        {
+          "path": "tools/web/symbol_asset_admission.py",
+          "sha256": "8fcc2e4c35e86b2b35945ed4fedf4bb5ce422838c23f3b66a8c1a9c61fb12899"
+        },
+        {
+          "path": "tools/web/symbol_components.py",
+          "sha256": "3c1f11c6d37e9bc567fc5643caa1a27d07c5fd46a6b525d3fe28cdc9e9535668"
+        },
+        {
+          "path": "tools/web/symbol_pairs.py",
+          "sha256": "d4ad4248fa57368629d9ca4645bee10dca3871e258cf617bf31ee304fc26e5b2"
+        },
+        {
+          "path": "tools/web/table_ir.py",
+          "sha256": "a39489f1b0991f4bcdb3e9cf571e05030bdd3a50b8a6b1df0247550cd7ea6076"
+        },
+        {
+          "path": "tools/web/troubleshooting_component.py",
+          "sha256": "7a88f435cfe568b277ff07726a26d1499a4d1ba98c08d3282d5520b84210113a"
+        },
+        {
+          "path": "tools/web/warranty_component.py",
+          "sha256": "eed66266702da8942a02927d2012ccdc7410bd0a5899fe7b71abf06d5a7adb4a"
+        },
+        {
+          "path": "tools/word/__init__.py",
+          "sha256": "3b49c3055d5aca34188eab27d9fb0ce8f57ce8eb32c779ff3fe2c95805b9d9ec"
+        },
+        {
+          "path": "tools/word/bundle_common.py",
+          "sha256": "973fed3d955d1b20a7ec0e36a4e90cc14056cc3c2dc761d8fc89e807098db723"
+        },
+        {
+          "path": "tools/word/bundle_docx_pandoc.py",
+          "sha256": "b6c5227d434d6b7089fc74f40b807bffd23beea6082aeb2c28a2e4958b5e4bb7"
+        },
+        {
+          "path": "tools/word/bundle_html.py",
+          "sha256": "e7dbfa32e562ffec5c539d0bce1f75033554736a363245b75a1b481fdc35dad0"
+        },
+        {
+          "path": "tools/word/bundle_html_images.py",
+          "sha256": "97b10402b6c3d48154f7700dba8f2f8ba9b3c09cbb449d69a71607ebd0cd81df"
+        },
+        {
+          "path": "tools/word/bundle_html_models.py",
+          "sha256": "e97e0eb02f279b4b3e5914813e94499240635c728a6de08b0ec84098298509f1"
+        },
+        {
+          "path": "tools/word/bundle_html_only.py",
+          "sha256": "682e6e1f737653735a770922c55be598e3a07fb198e1d7bc61738c216e8399f7"
+        },
+        {
+          "path": "tools/word/bundle_html_render.py",
+          "sha256": "14ae6c809d06169ccae996f84a9ae6c0db6a86348287349eef6b793323a3406a"
+        },
+        {
+          "path": "tools/word/bundle_html_rewrite.py",
+          "sha256": "578340fdfc9fc6a20c95441b154c77e6d47d8d88fb65a600fead1ba52cc0fa00"
+        },
+        {
+          "path": "tools/word/inbox_component.py",
+          "sha256": "c2e81e58dd10d39952e0d6e0b50cbcc5a748b8c3fba1ad816c6c0e63063ba6d3"
+        }
+      ],
+      "required_components": {
+        "HB-SPECIAL-INBOX": 1,
+        "HB-SPECIAL-REFERENCE-FIGURE": 7,
+        "HB-TABLE-SPEC": 1,
+        "HB-WARRANTY-SECTION": 1
+      },
+      "schema_version": "auto-manual-frozen-web-source/v1",
+      "shared_component_exceptions": [],
+      "source_authority": "User instruction 2026-11-17: continue the remaining 28 single-language manuals as Web manuals, skip already converted and deduplicate color editions. Exact supplied Japanese PDF governs, without translation or technical substitution.",
+      "source_concerns": [
+        "Source heading 6 uses mixed Chinese/Japanese wording; preserved from printed source."
+      ],
+      "source_review": {
+        "normalizations": [
+          "Printed line wraps joined; print page/language markers, cover and language inventory omitted",
+          "Source model, quantities and technical data retained; no source facts transplanted",
+          "Complete localized figure-panel instructions are retained in accessibility text without adding duplicate visible captions."
+        ],
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "status": "agent-checked-against-source-page-renders"
+      },
+      "source_role": "geometry-only source-local revision over the approved immutable JP transcription and ComponentSpecs",
+      "source_storage": "operator-selected-local-only",
+      "target": {
+        "languages": [
+          "ja"
+        ],
+        "model": "JPC-2000A",
+        "region": "JP",
+        "technical_version": "git-20261118-0fc6fc10-single-geometry-r1"
+      },
+      "web_roots": {
+        "ja": "web/ja"
+      }
+    },
+    "frozen_stylesheet_sha256": "5afdc1947b423c52850852eccc5bc0f398c820c45909690ff6e5cc7bb266dfdf",
+    "geometry_revision": {
+      "approved_baseline_ir_sha256": "5f606f0dc44987bd67e649176147a057a27bc016ff3ea59a2a9d05a77efbf96a",
+      "component_specs_byte_preserved": true,
+      "layout_plan_sha256": "c90924089828d5524b4482209c9275fe4a310531ffba14655c2a33cb1ac87e8c",
+      "native_prose_preserved": true
+    },
+    "manual_theme": {
+      "component_roles": {
+        "component.callout": {
+          "component_ids": [
+            "HB-CALLOUT-STRIP"
+          ],
+          "theme_roles": [
+            "surface.brand",
+            "surface.paper",
+            "border.strong",
+            "width.component-band"
+          ]
+        },
+        "component.special.app": {
+          "component_ids": [
+            "HB-SPECIAL-APP"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "surface.muted",
+            "border.strong",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.special.fcc": {
+          "component_ids": [
+            "HB-SPECIAL-FCC"
+          ],
+          "theme_roles": [
+            "surface.fcc",
+            "radius.fcc",
+            "type.fcc.body",
+            "width.component-band"
+          ]
+        },
+        "component.special.inbox": {
+          "component_ids": [
+            "HB-SPECIAL-INBOX"
+          ],
+          "theme_roles": [
+            "surface.brand",
+            "surface.paper",
+            "surface.muted",
+            "border.inbox",
+            "radius.inbox",
+            "type.inbox.label",
+            "width.component-band"
+          ]
+        },
+        "component.special.operation": {
+          "component_ids": [
+            "HB-SPECIAL-OPERATION"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "surface.muted",
+            "border.strong",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.special.overview": {
+          "component_ids": [
+            "HB-SPECIAL-OVERVIEW"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "line.overview.leader",
+            "type.overview.label",
+            "width.component-band"
+          ]
+        },
+        "component.special.reference-figure": {
+          "component_ids": [
+            "HB-SPECIAL-REFERENCE-FIGURE"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "border.strong",
+            "radius.panel",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.table.auto-resume": {
+          "component_ids": [
+            "HB-TABLE-AUTO-RESUME"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "surface.muted",
+            "border.strong",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.table.key-combinations": {
+          "component_ids": [
+            "HB-TABLE-KEY-COMBINATIONS"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "surface.muted",
+            "border.strong",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.table.lcd-icon": {
+          "component_ids": [
+            "HB-TABLE-LCD-ICON"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "surface.muted",
+            "border.strong",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.table.lcd-mode": {
+          "component_ids": [
+            "HB-TABLE-LCD-MODE"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "surface.muted",
+            "border.strong",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.table.reference": {
+          "component_ids": [
+            "HB-TABLE-REFERENCE"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "surface.muted",
+            "border.strong",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.table.spec": {
+          "component_ids": [
+            "HB-TABLE-SPEC"
+          ],
+          "theme_roles": [
+            "surface.brand",
+            "surface.paper",
+            "surface.muted",
+            "border.strong",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.table.symbol-icon": {
+          "component_ids": [
+            "HB-TABLE-SYMBOL-ICON"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "border.strong",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.table.symbol-signal": {
+          "component_ids": [
+            "HB-TABLE-SYMBOL-SIGNAL"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "surface.muted",
+            "border.strong",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.table.troubleshooting": {
+          "component_ids": [
+            "HB-TABLE-TROUBLESHOOTING"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "surface.muted",
+            "border.strong",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.warranty.lead": {
+          "component_ids": [
+            "HB-WARRANTY-LEAD"
+          ],
+          "theme_roles": [
+            "surface.muted",
+            "radius.panel",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.warranty.section": {
+          "component_ids": [
+            "HB-WARRANTY-SECTION"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "border.strong",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        },
+        "component.warranty.years": {
+          "component_ids": [
+            "HB-WARRANTY-YEARS"
+          ],
+          "theme_roles": [
+            "surface.paper",
+            "radius.panel",
+            "type.table.label",
+            "type.table.value",
+            "width.component-band"
+          ]
+        }
+      },
+      "roles": {
+        "border.inbox": {
+          "bindings": {
+            "idml": {
+              "kind": "color",
+              "name": "Color/HB Line K40"
+            },
+            "latex": {
+              "kind": "layout-token",
+              "name": "comp_table_outer_rule"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-line-soft"
+            },
+            "word": {
+              "kind": "html-class",
+              "name": "hb-inbox-word-card"
+            }
+          }
+        },
+        "border.strong": {
+          "bindings": {
+            "idml": {
+              "kind": "layout-token",
+              "name": "comp_table_outer_rule"
+            },
+            "latex": {
+              "kind": "layout-token",
+              "name": "comp_table_outer_rule"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-brand-dark"
+            },
+            "word": {
+              "kind": "property-adapter",
+              "name": "_set_spec_table_borders"
+            }
+          }
+        },
+        "line.overview.leader": {
+          "bindings": {
+            "idml": {
+              "kind": "color",
+              "name": "Color/HB Brand Dark"
+            },
+            "latex": {
+              "kind": "color",
+              "name": "HBTextBlack"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-brand-dark"
+            },
+            "word": {
+              "kind": "style",
+              "name": "BodyText"
+            }
+          }
+        },
+        "radius.fcc": {
+          "bindings": {
+            "idml": {
+              "kind": "layout-token",
+              "name": "comp_fcc_arc"
+            },
+            "latex": {
+              "kind": "layout-token",
+              "name": "comp_fcc_arc"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-fcc-radius"
+            },
+            "word": {
+              "kind": "property-adapter",
+              "name": "transform_word_fcc_html"
+            }
+          }
+        },
+        "radius.inbox": {
+          "bindings": {
+            "idml": {
+              "kind": "object-style",
+              "name": "HB Inbox Card"
+            },
+            "latex": {
+              "kind": "layout-token",
+              "name": "comp_inbox_card_arc"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-inbox-card-radius"
+            },
+            "word": {
+              "kind": "property-adapter",
+              "name": "transform_word_inbox_html"
+            }
+          }
+        },
+        "radius.panel": {
+          "bindings": {
+            "idml": {
+              "kind": "object-style",
+              "name": "HB Rounded Table Outer"
+            },
+            "latex": {
+              "kind": "layout-token",
+              "name": "comp_table_outer_arc"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-panel-radius"
+            },
+            "word": {
+              "kind": "property-adapter",
+              "name": "_set_spec_table_layout"
+            }
+          }
+        },
+        "surface.brand": {
+          "bindings": {
+            "idml": {
+              "kind": "color",
+              "name": "Color/HB Brand Dark"
+            },
+            "latex": {
+              "kind": "color",
+              "name": "HBSharedTableFrameColor"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-brand-dark"
+            },
+            "word": {
+              "kind": "property-adapter",
+              "name": "_set_spec_table_borders"
+            }
+          }
+        },
+        "surface.fcc": {
+          "bindings": {
+            "idml": {
+              "kind": "color",
+              "name": "Color/HB Bg K05"
+            },
+            "latex": {
+              "kind": "color",
+              "name": "BgK05"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-surface"
+            },
+            "word": {
+              "kind": "html-class",
+              "name": "hb-fcc-word-table"
+            }
+          }
+        },
+        "surface.muted": {
+          "bindings": {
+            "idml": {
+              "kind": "paragraph-style",
+              "name": "HB Spec Label"
+            },
+            "latex": {
+              "kind": "color",
+              "name": "HBSharedTableLeftBg"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-surface"
+            },
+            "word": {
+              "kind": "html-class",
+              "name": "manual-spec-label"
+            }
+          }
+        },
+        "surface.paper": {
+          "bindings": {
+            "idml": {
+              "kind": "color",
+              "name": "Color/Paper"
+            },
+            "latex": {
+              "kind": "color",
+              "name": "white"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-paper"
+            },
+            "word": {
+              "kind": "table-style",
+              "name": "tableHeader"
+            }
+          }
+        },
+        "type.fcc.body": {
+          "bindings": {
+            "idml": {
+              "kind": "paragraph-style",
+              "name": "HB FCC Text"
+            },
+            "latex": {
+              "kind": "macro",
+              "name": "HBTypeFccText"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-font-family"
+            },
+            "word": {
+              "kind": "html-class",
+              "name": "hb-fcc-word-table"
+            }
+          }
+        },
+        "type.inbox.label": {
+          "bindings": {
+            "idml": {
+              "kind": "paragraph-style",
+              "name": "HB InBox Label"
+            },
+            "latex": {
+              "kind": "macro",
+              "name": "HBtype_inbox_label_font_size"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-font-family"
+            },
+            "word": {
+              "kind": "html-class",
+              "name": "hb-inbox-word-card"
+            }
+          }
+        },
+        "type.overview.label": {
+          "bindings": {
+            "idml": {
+              "kind": "paragraph-style",
+              "name": "HB Body"
+            },
+            "latex": {
+              "kind": "macro",
+              "name": "HBOverviewPanel"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-font-family"
+            },
+            "word": {
+              "kind": "style",
+              "name": "BodyText"
+            }
+          }
+        },
+        "type.table.label": {
+          "bindings": {
+            "idml": {
+              "kind": "paragraph-style",
+              "name": "HB Spec Label"
+            },
+            "latex": {
+              "kind": "macro",
+              "name": "HBTypeSpecLabel"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-font-family"
+            },
+            "word": {
+              "kind": "html-class",
+              "name": "manual-spec-label"
+            }
+          }
+        },
+        "type.table.value": {
+          "bindings": {
+            "idml": {
+              "kind": "paragraph-style",
+              "name": "HB Spec Value"
+            },
+            "latex": {
+              "kind": "macro",
+              "name": "HBTypeSpecValue"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-font-family"
+            },
+            "word": {
+              "kind": "html-class",
+              "name": "manual-spec-value"
+            }
+          }
+        },
+        "width.component-band": {
+          "bindings": {
+            "idml": {
+              "kind": "property-adapter",
+              "name": "spec_table_body_width"
+            },
+            "latex": {
+              "kind": "macro",
+              "name": "linewidth"
+            },
+            "web": {
+              "kind": "css-custom-property",
+              "name": "--hb-component-band-max"
+            },
+            "word": {
+              "kind": "property-adapter",
+              "name": "_set_spec_table_cell_widths"
+            }
+          }
+        }
+      },
+      "schema_version": "manual-theme/v1",
+      "theme_id": "hb-manual-default"
+    },
+    "manual_theme_sha256": "e8fc88458d239edef85f2cfb0b26b71df2e83859c8e51e9c093e5abc2982b47d",
+    "markdown_filename": "manual_jpc2000a_jp_ja.md",
+    "page_count": 6,
+    "page_declarations": {},
+    "pending_source_review": [],
+    "projection": "whole-document-components/v1",
+    "publication_eligible": true,
+    "publication_status": "operator-approved-content-pending-visual-acceptance",
+    "skipped_raw": 0,
+    "source_adapter": "source-local-curated-pdf-transcription/v1",
+    "source_block_removals": [
+      {
+        "block_ids": [
+          "source_p07:block-0001",
+          "source_p07:block-0002",
+          "source_p07:block-0003",
+          "source_p07:block-0004"
+        ],
+        "id": "JPC2000A-JP-P07-MANUFACTURER-REMOVED",
+        "operator_decision": "2026-12-01 operator: 「2 删」 -- delete the English manufacturer block from the Japanese page (same handling as JS-40A JP/ja r2 「3 删」). Nothing else changes.",
+        "page_id": "source_p07",
+        "page_source_ref": "source/content.json#physical-page-7",
+        "physical_page": 7,
+        "removed_text": [
+          "Manufacturer/Factory: Shenzhen Hello Tech Energy Co.,Ltd.",
+          "Jiaanda Science and technology industrial park,",
+          "the east side of Huafan Road, Tongsheng Community, Dalang Street,",
+          "Longhua District, Shenzhen, Guangdong, China."
+        ],
+        "status": "operator-approved"
+      }
+    ],
+    "source_profile": "curated-prepared-document-not-geometry-import",
+    "source_review": {
+      "normalizations": [
+        "Printed line wraps joined; print page/language markers, cover and language inventory omitted",
+        "Source model, quantities and technical data retained; no source facts transplanted",
+        "Complete localized figure-panel instructions are retained in accessibility text without adding duplicate visible captions."
+      ],
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "status": "agent-checked-against-source-page-renders"
+    },
+    "source_revision": {
+      "inherited_frozen_source_manifest": "metadata.frozen_source_manifest is the r1 source record, kept unchanged; source_block_removals supersede its retention of physical page 7.",
+      "provenance_sha256": "af2fc282bb3d576e0e8c3a929d9dd6f44f486bb0bade1807d5707b0c9fff3572",
+      "published_git_ref": "a3c40586d31176ffd0464013eda41da80b8b4673",
+      "published_version": "git-20261118-0fc6fc10-single-geometry-r1",
+      "stored_bundle": {
+        "commit": "876e6aefa86af3b248ce1430b41c12b05cd7e95b",
+        "path": "docs/publish/sources/web/JPC-2000A/JP/ja/md",
+        "repository": "Bingboom/Hello-Docs"
+      }
+    },
+    "source_stylesheet": {
+      "path": "_static/source_geometry.css",
+      "sha256": "54dd77104b74c8e4aff69fb9f4eeb489717aa18fcc3cf3daa019ff85706cfce4"
+    },
+    "title": "Jackery Extreme Guard Carrying Bag",
+    "web_contract": {
+      "app_download": {
+        "source_patterns": []
+      },
+      "app_inline_controls": {
+        "source_patterns": []
+      },
+      "fcc": {
+        "mark_asset_ref": "mark/fcc",
+        "mark_path": "docs/renderers/latex/assets/fcc_mark.png",
+        "right_column_markers": [
+          {
+            "language": "en",
+            "marker": "If this equipment does cause harmful interference",
+            "source_patterns": [
+              "01_fcc"
+            ]
+          },
+          {
+            "language": "fr",
+            "marker": "Si cet équipement trouble la réception",
+            "source_patterns": [
+              "p22_01_fcc"
+            ]
+          },
+          {
+            "language": "es",
+            "marker": "Si este aparato causa interferencias dañinas",
+            "source_patterns": [
+              "p38_01_fcc"
+            ]
+          },
+          {
+            "language": "pt-BR",
+            "marker": "Se este equipamento causar interferência prejudicial",
+            "source_patterns": [
+              "01_fcc"
+            ]
+          }
+        ],
+        "source_patterns": [
+          "*01_fcc"
+        ]
+      },
+      "figure_coverage": {
+        "requirements": []
+      },
+      "figure_targets": [],
+      "in_the_box": {
+        "semantic_source_patterns": [
+          "box_contents_*"
+        ],
+        "source_patterns": [
+          "*02_whats_in_the_box"
+        ]
+      },
+      "meaning_symbols": {
+        "signal_row_count": 4,
+        "source_patterns": [
+          "symbols_*",
+          "symbols"
+        ]
+      },
+      "operations": {
+        "auto_resume_table": {
+          "body_rows": 4
+        },
+        "key_combination_table": {
+          "minimum_body_rows": 3
+        },
+        "lcd_mode_table": {
+          "body_rows": 6,
+          "image_key": "operation/lcd_mode"
+        },
+        "source_patterns": [
+          "*05_operation_guide_placeholder",
+          "*05_operation_guide_je2000e"
+        ]
+      },
+      "preface": {
+        "source_patterns": [
+          "00_preface*"
+        ],
+        "targets": []
+      },
+      "presentation_layers": {
+        "base": "shared-manual-semantics-v1",
+        "skeleton_profile": null,
+        "target_overlay": null
+      },
+      "product_overview": {
+        "source_patterns": [
+          "*03_product_overview_placeholder"
+        ]
+      },
+      "profiles": {
+        "document": {
+          "description": "Complete paginated manual for DOCX and ordinary Markdown exports."
+        },
+        "web": {
+          "entry_source_pattern": "00_preface*",
+          "excluded_source_patterns": [
+            "cover*",
+            "00_toc*",
+            "99_back_cover*"
+          ]
+        }
+      },
+      "reference_figures": {
+        "figures": [
+          {
+            "asset_scope": "shared",
+            "captions_embedded": true,
+            "capture_following_lines": 3,
+            "control_artwork": "docs/renderers/latex/assets/app_control_panel.png",
+            "id": "app-add-device",
+            "image_key": "app/add_device",
+            "label_roles": [
+              "main-power",
+              "dc-usb",
+              "ac-power"
+            ],
+            "phone_artwork": "docs/renderers/contracts/assets/app/app_add_device_steps.png",
+            "presentation": "shared-art-live-labels",
+            "source_patterns": [
+              "*12_app_setup_placeholder"
+            ]
+          }
+        ],
+        "source_patterns": [
+          "*12_app_setup_placeholder"
+        ]
+      },
+      "schema_version": "web-manual-presentation/v2",
+      "specifications": {
+        "circled_reference_count": 2,
+        "section_count": 4,
+        "source_patterns": [
+          "spec_*"
+        ]
+      },
+      "troubleshooting_table": {
+        "source_patterns": [
+          "troubleshooting_*"
+        ]
+      },
+      "warranty": {
+        "period_years": [
+          "3",
+          "2"
+        ],
+        "section_count": 6,
+        "source_patterns": [
+          "*11_warranty"
+        ]
+      }
+    }
+  },
+  "model": "JPC-2000A",
+  "pages": [
+    {
+      "blocks": [
+        {
+          "asset_refs": [],
+          "block_id": "source_p02:block-0001",
+          "content_sha256": "bb5f0a477d80b6be3a99c36d03bd655402d297628da826551b5748974d7bd90a",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "型番：JPC-2000A"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-2#block-1"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p02:block-0002",
+          "content_sha256": "c02c8915a04c067519f4a1c42b4e28fc474ea4034b7632a4e363de9c3c3538cc",
+          "kind": "flow",
+          "payload": {
+            "anchor": "p02-2",
+            "children": [
+              {
+                "kind": "text",
+                "text": "免責事項"
+              }
+            ],
+            "kind": "heading",
+            "level": 2,
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-2#block-2"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p02:block-0003",
+          "content_sha256": "edaef701a32deeec82185bfafec11b23ebef4b75ec83288820ce45f177db42ea",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "ご使用の前にこの「取扱説明書」をよくお読みのうえ、正しくお使いください。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-2#block-3"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p02:block-0004",
+          "content_sha256": "ef6982de61806150316c2844c67a848e0eb38adbc47eba6f4515cb6c05671476",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "特に「安全上のご注意」は、必ずお読みいただき、安全にお使いください。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-2#block-4"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p02:block-0005",
+          "content_sha256": "f09d0be54ecc51402e4b0b6a2dbbcaeec14d10a277401d29e6f923240fa2aefc",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "お読みになったあとは、すぐに取り出せる場所に大切に保管してください。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-2#block-5"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p02:block-0006",
+          "content_sha256": "c24272886f637583d45ef3fa9de851ed6265d5cbfdafc50e03a1858753be63b8",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "本製品の取扱説明書は随時更新されますので、最新の取扱説明書は公式サイトでご確認ください。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-2#block-6"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p02:block-0007",
+          "content_sha256": "9e4f9ff1a4861c4221079b2c8920acfa9a32300a9b5a488d65df372e30755845",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "購入日から2年間の保証が提供されます。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-2#block-7"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p02:block-0008",
+          "content_sha256": "9637fb11e5bd2cc8428234704094705209975ec1943bbce38b472689c8a358c2",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "次の場合は保証が無効となります：使用後に製品の外観が損なわれた場合、無資格の技術者によって製品が分解または修理された場合、人為的なミスによって製品の性能に不具合が生じた場合、天災、落雷、事故などの不可抗力によって損害が生じた場合。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-2#block-8"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p02:block-0009",
+          "content_sha256": "3e8199d4af60d805c52676eefedbc190b21b64919e6829555ab064cd86efb082",
+          "kind": "flow",
+          "payload": {
+            "anchor": "p02-9",
+            "children": [
+              {
+                "kind": "text",
+                "text": "1.製品概要"
+              }
+            ],
+            "kind": "heading",
+            "level": 2,
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-2#block-9"
+        },
+        {
+          "asset_refs": [
+            "assets/14e3076b38b7_overview.png"
+          ],
+          "block_id": "source_p02:block-0010",
+          "content_sha256": "e5e394091989c916cc5bfd358ace2a3039cd757be58074a61db125bb851efa79",
+          "kind": "flow",
+          "payload": {
+            "carrier_flow": [
+              {
+                "alt": "製品概要の番号付き構造図",
+                "kind": "image",
+                "source": "assets/14e3076b38b7_overview.png"
+              }
+            ],
+            "component_spec": {
+              "assets": [
+                {
+                  "asset_ref": "assets/14e3076b38b7_overview.png",
+                  "locale_policy": "exact",
+                  "role": "source_art"
+                },
+                {
+                  "asset_ref": "assets/14e3076b38b7_overview.png",
+                  "locale_policy": "exact",
+                  "role": "approved_composite"
+                }
+              ],
+              "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+              "language": "ja",
+              "metadata": {
+                "approved_composite": {
+                  "asset_key": "overview",
+                  "content_sha256": "14e3076b38b7f5148642b0c445a4b4568c0ad21281c7f45f39ccf77a9bf51a44",
+                  "locale": "ja",
+                  "source_fragment_sha256": "3ae12312dcf082967f3105678f884dbff98309d47617b26cf5dca7a0aa478e85"
+                },
+                "image_key": "overview",
+                "source_fragment_sha256": "3ae12312dcf082967f3105678f884dbff98309d47617b26cf5dca7a0aa478e85",
+                "source_geometry": {
+                  "bbox_normalized": [
+                    0.075,
+                    0.42,
+                    0.92,
+                    0.82
+                  ],
+                  "physical_page": 2
+                },
+                "source_panel_decision": "complete author-designated figure panel retained; native body outside panel",
+                "web_replace_key": "overview"
+              },
+              "schema_version": "component-spec/v1",
+              "slots": [
+                {
+                  "content": "overview",
+                  "content_kind": "inline_text",
+                  "role": "reference_id"
+                },
+                {
+                  "content": "製品概要の番号付き構造図",
+                  "content_kind": "inline_text",
+                  "role": "accessibility_label"
+                },
+                {
+                  "content": "embedded",
+                  "content_kind": "inline_text",
+                  "role": "caption_mode"
+                },
+                {
+                  "content": "equal",
+                  "content_kind": "inline_text",
+                  "role": "caption_layout"
+                }
+              ],
+              "source_ref": "p02/block-10",
+              "token_roles": [
+                "component.special.reference-figure"
+              ],
+              "variant": "approved-composite"
+            },
+            "kind": "component",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-2#block-10"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p02:block-0011",
+          "content_sha256": "683707e86981e38bda25fa55a395314a5def26ae73afe30585d29016d97eba81",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "text",
+                        "text": "①ヒーティングモジュール"
+                      }
+                    ],
+                    "kind": "paragraph"
+                  }
+                ],
+                "kind": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "text",
+                        "text": "②トップジッパー"
+                      }
+                    ],
+                    "kind": "paragraph"
+                  }
+                ],
+                "kind": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "text",
+                        "text": "③ハンドル"
+                      }
+                    ],
+                    "kind": "paragraph"
+                  }
+                ],
+                "kind": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "text",
+                        "text": "④サイドジッパー"
+                      }
+                    ],
+                    "kind": "paragraph"
+                  }
+                ],
+                "kind": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "text",
+                        "text": "⑤フロントジッパー"
+                      }
+                    ],
+                    "kind": "paragraph"
+                  }
+                ],
+                "kind": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "text",
+                        "text": "⑥サポートバー"
+                      }
+                    ],
+                    "kind": "paragraph"
+                  }
+                ],
+                "kind": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "text",
+                        "text": "⑦ストラップ"
+                      }
+                    ],
+                    "kind": "paragraph"
+                  }
+                ],
+                "kind": "list_item"
+              }
+            ],
+            "kind": "list",
+            "ordered": false,
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-2#block-11"
+        }
+      ],
+      "language": "ja",
+      "page_id": "source_p02",
+      "skipped_raw": 0,
+      "source_path": "source/content.json#physical-page-2",
+      "source_ref": "source/content.json#physical-page-2",
+      "source_sha256": "322822c6a9c21f0097cc8d8a854549a49c68c55db0568a798b949cbc3c2d98b4"
+    },
+    {
+      "blocks": [
+        {
+          "asset_refs": [],
+          "block_id": "source_p03:block-0001",
+          "content_sha256": "775b4892dca003b7f0138c4a33a569067fad5ed40a397b145b917d8c7bb8eb3b",
+          "kind": "flow",
+          "payload": {
+            "anchor": "p03-1",
+            "children": [
+              {
+                "kind": "text",
+                "text": "2.注意事項"
+              }
+            ],
+            "kind": "heading",
+            "level": 2,
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-3#block-1"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p03:block-0002",
+          "content_sha256": "479b704373252579db436d53a389537d2c4a3b118ba72863e995e1f9fa529184",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "text",
+                        "text": "1.低温環境に入る前に、製品の断熱効果とパワーステーションの放電性能を確保するために、パワーステーションがキャリングバッグに入れられ、加熱が開始されていることを確認してください。"
+                      }
+                    ],
+                    "kind": "paragraph"
+                  }
+                ],
+                "kind": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "text",
+                        "text": "2.鋭利なものを製品に近づけないでください。"
+                      }
+                    ],
+                    "kind": "paragraph"
+                  }
+                ],
+                "kind": "list_item"
+              }
+            ],
+            "kind": "list",
+            "ordered": false,
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-3#block-2"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p03:block-0003",
+          "content_sha256": "1c8fe2ef3d185068786d8767375a24f77c086517719cfcc3b28b3991033ffc52",
+          "kind": "flow",
+          "payload": {
+            "carrier_flow": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "text",
+                        "text": "3.技術パラメーター"
+                      }
+                    ],
+                    "kind": "inline_group",
+                    "presentation": {
+                      "html": {
+                        "attributes": {
+                          "class": [
+                            "hb-spec-section-text"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ],
+                "kind": "heading",
+                "level": 2,
+                "presentation": {
+                  "html": {
+                    "attributes": {
+                      "class": [
+                        "hb-spec-section"
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "製品の名称："
+                              }
+                            ],
+                            "header": true,
+                            "kind": "table_cell"
+                          },
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "Jackery Extreme Guard Carrying Bag"
+                              }
+                            ],
+                            "header": false,
+                            "kind": "table_cell"
+                          }
+                        ],
+                        "kind": "table_row"
+                      },
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "型番："
+                              }
+                            ],
+                            "header": true,
+                            "kind": "table_cell"
+                          },
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "JPC-2000A"
+                              }
+                            ],
+                            "header": false,
+                            "kind": "table_cell"
+                          }
+                        ],
+                        "kind": "table_row"
+                      },
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "重量："
+                              }
+                            ],
+                            "header": true,
+                            "kind": "table_cell"
+                          },
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "1.2 kg"
+                              }
+                            ],
+                            "header": false,
+                            "kind": "table_cell"
+                          }
+                        ],
+                        "kind": "table_row"
+                      },
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "サイズ："
+                              }
+                            ],
+                            "header": true,
+                            "kind": "table_cell"
+                          },
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "37×27.5×33.5 cm"
+                              }
+                            ],
+                            "header": false,
+                            "kind": "table_cell"
+                          }
+                        ],
+                        "kind": "table_row"
+                      },
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "生地："
+                              }
+                            ],
+                            "header": true,
+                            "kind": "table_cell"
+                          },
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "900D レザーフィルム素材"
+                              }
+                            ],
+                            "header": false,
+                            "kind": "table_cell"
+                          }
+                        ],
+                        "kind": "table_row"
+                      },
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "ヒーティングモジュールの保管温度："
+                              }
+                            ],
+                            "header": true,
+                            "kind": "table_cell"
+                          },
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "-30°C ~ 85°C"
+                              }
+                            ],
+                            "header": false,
+                            "kind": "table_cell"
+                          }
+                        ],
+                        "kind": "table_row"
+                      },
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "ヒーティングモジュールの動作温度："
+                              }
+                            ],
+                            "header": true,
+                            "kind": "table_cell"
+                          },
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "-20°C ~ 45°C"
+                              }
+                            ],
+                            "header": false,
+                            "kind": "table_cell"
+                          }
+                        ],
+                        "kind": "table_row"
+                      },
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "ヒーティングモジュール入力："
+                              }
+                            ],
+                            "header": true,
+                            "kind": "table_cell"
+                          },
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "20V⎓1.5A"
+                              }
+                            ],
+                            "header": false,
+                            "kind": "table_cell"
+                          }
+                        ],
+                        "kind": "table_row"
+                      },
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "ヒーティングモジュール電力："
+                              }
+                            ],
+                            "header": true,
+                            "kind": "table_cell"
+                          },
+                          {
+                            "children": [
+                              {
+                                "kind": "text",
+                                "text": "30W"
+                              }
+                            ],
+                            "header": false,
+                            "kind": "table_cell"
+                          }
+                        ],
+                        "kind": "table_row"
+                      }
+                    ],
+                    "kind": "table_body"
+                  }
+                ],
+                "kind": "table"
+              }
+            ],
+            "component_spec": {
+              "assets": [],
+              "component_id": "HB-TABLE-SPEC",
+              "language": "ja",
+              "metadata": {},
+              "schema_version": "component-spec/v1",
+              "slots": [
+                {
+                  "content": "3.技術パラメーター",
+                  "content_kind": "inline_text",
+                  "role": "section_title"
+                },
+                {
+                  "content": [
+                    {
+                      "label": "製品の名称：",
+                      "label_rowspan": 1,
+                      "references": [],
+                      "values": [
+                        {
+                          "references": [],
+                          "text": "Jackery Extreme Guard Carrying Bag"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "型番：",
+                      "label_rowspan": 1,
+                      "references": [],
+                      "values": [
+                        {
+                          "references": [],
+                          "text": "JPC-2000A"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "重量：",
+                      "label_rowspan": 1,
+                      "references": [],
+                      "values": [
+                        {
+                          "references": [],
+                          "text": "1.2 kg"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "サイズ：",
+                      "label_rowspan": 1,
+                      "references": [],
+                      "values": [
+                        {
+                          "references": [],
+                          "text": "37×27.5×33.5 cm"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "生地：",
+                      "label_rowspan": 1,
+                      "references": [],
+                      "values": [
+                        {
+                          "references": [],
+                          "text": "900D レザーフィルム素材"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "ヒーティングモジュールの保管温度：",
+                      "label_rowspan": 1,
+                      "references": [],
+                      "values": [
+                        {
+                          "references": [],
+                          "text": "-30°C ~ 85°C"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "ヒーティングモジュールの動作温度：",
+                      "label_rowspan": 1,
+                      "references": [],
+                      "values": [
+                        {
+                          "references": [],
+                          "text": "-20°C ~ 45°C"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "ヒーティングモジュール入力：",
+                      "label_rowspan": 1,
+                      "references": [],
+                      "values": [
+                        {
+                          "references": [],
+                          "text": "20V⎓1.5A"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "ヒーティングモジュール電力：",
+                      "label_rowspan": 1,
+                      "references": [],
+                      "values": [
+                        {
+                          "references": [],
+                          "text": "30W"
+                        }
+                      ]
+                    }
+                  ],
+                  "content_kind": "structured_rows",
+                  "role": "rows"
+                }
+              ],
+              "source_ref": "p03/block-3",
+              "token_roles": [
+                "component.table.spec"
+              ],
+              "variant": "vertical"
+            },
+            "kind": "component",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-3#block-3"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p03:block-0004",
+          "content_sha256": "8be5a767a13d2cbb845ca34cf95a2d4b8817dea12801014ab9cd3419427450d1",
+          "kind": "flow",
+          "payload": {
+            "anchor": "p03-4",
+            "children": [
+              {
+                "kind": "text",
+                "text": "4.パッケージリスト"
+              }
+            ],
+            "kind": "heading",
+            "level": 2,
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-3#block-4"
+        },
+        {
+          "asset_refs": [
+            "assets/810d8a256c46_inbox-bag.png",
+            "assets/263ab1105df5_inbox-module.png",
+            "assets/13dd22583c5f_inbox-guide.png"
+          ],
+          "block_id": "source_p03:block-0005",
+          "content_sha256": "40497df444ffac2886560de4e80d8426e930c1ec983404ed16c3eb8b45201fe7",
+          "kind": "flow",
+          "payload": {
+            "carrier_flow": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "alt": "Jackery Extreme Guard Carrying Bag",
+                                "kind": "image",
+                                "source": "assets/810d8a256c46_inbox-bag.png"
+                              },
+                              {
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "text": "Jackery Extreme Guard Carrying Bag"
+                                  }
+                                ],
+                                "kind": "paragraph"
+                              }
+                            ],
+                            "header": false,
+                            "kind": "table_cell"
+                          },
+                          {
+                            "children": [
+                              {
+                                "alt": "ヒーティングモジュール",
+                                "kind": "image",
+                                "source": "assets/263ab1105df5_inbox-module.png"
+                              },
+                              {
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "text": "ヒーティングモジュール"
+                                  }
+                                ],
+                                "kind": "paragraph"
+                              }
+                            ],
+                            "header": false,
+                            "kind": "table_cell"
+                          },
+                          {
+                            "children": [
+                              {
+                                "alt": "取扱説明書",
+                                "kind": "image",
+                                "source": "assets/13dd22583c5f_inbox-guide.png"
+                              },
+                              {
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "text": "取扱説明書"
+                                  }
+                                ],
+                                "kind": "paragraph"
+                              }
+                            ],
+                            "header": false,
+                            "kind": "table_cell"
+                          }
+                        ],
+                        "kind": "table_row"
+                      }
+                    ],
+                    "kind": "table_body"
+                  }
+                ],
+                "kind": "table"
+              }
+            ],
+            "component_spec": {
+              "assets": [
+                {
+                  "asset_ref": "assets/810d8a256c46_inbox-bag.png",
+                  "locale_policy": "shared",
+                  "role": "card_1_art"
+                },
+                {
+                  "asset_ref": "assets/263ab1105df5_inbox-module.png",
+                  "locale_policy": "shared",
+                  "role": "card_2_art"
+                },
+                {
+                  "asset_ref": "assets/13dd22583c5f_inbox-guide.png",
+                  "locale_policy": "shared",
+                  "role": "card_3_art"
+                }
+              ],
+              "component_id": "HB-SPECIAL-INBOX",
+              "language": "ja",
+              "metadata": {},
+              "schema_version": "component-spec/v1",
+              "slots": [
+                {
+                  "content": "4.パッケージリスト",
+                  "content_kind": "inline_text",
+                  "role": "accessibility_label"
+                },
+                {
+                  "content": [
+                    {
+                      "alt": "Jackery Extreme Guard Carrying Bag",
+                      "image_asset_role": "card_1_art",
+                      "label": "Jackery Extreme Guard Carrying Bag",
+                      "number": 1
+                    },
+                    {
+                      "alt": "ヒーティングモジュール",
+                      "image_asset_role": "card_2_art",
+                      "label": "ヒーティングモジュール",
+                      "number": 2
+                    },
+                    {
+                      "alt": "取扱説明書",
+                      "image_asset_role": "card_3_art",
+                      "label": "取扱説明書",
+                      "number": 3
+                    }
+                  ],
+                  "content_kind": "ordered_cards",
+                  "role": "cards"
+                },
+                {
+                  "content": "",
+                  "content_kind": "inline_text",
+                  "role": "tip_label"
+                },
+                {
+                  "content": "",
+                  "content_kind": "rich_text",
+                  "role": "tip_body"
+                }
+              ],
+              "source_ref": "p03/block-5",
+              "token_roles": [
+                "component.special.inbox"
+              ],
+              "variant": "three-card-responsive"
+            },
+            "kind": "component",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-3#block-5"
+        },
+        {
+          "asset_refs": [
+            "assets/6883f899f43a_symbol_weee.png"
+          ],
+          "block_id": "source_p03:block-0006",
+          "content_sha256": "a3085d4c4ecfd2dffe288983a81c35c91ea09d832e8249e5ead95d6b49178315",
+          "kind": "flow",
+          "payload": {
+            "alt": "WEEEマーク",
+            "kind": "image",
+            "presentation": {
+              "html": {
+                "attributes": {
+                  "class": "hb-symbol-art"
+                }
+              }
+            },
+            "schema_version": "manual-flow/v2",
+            "source": "assets/6883f899f43a_symbol_weee.png"
+          },
+          "source_ref": "source/content.json#physical-page-3#block-6"
+        }
+      ],
+      "language": "ja",
+      "page_id": "source_p03",
+      "skipped_raw": 0,
+      "source_path": "source/content.json#physical-page-3",
+      "source_ref": "source/content.json#physical-page-3",
+      "source_sha256": "bca16dd2a70d2197d1cb98dfffbc409fa74a7c3b61a6405e35ed5c11bced1544"
+    },
+    {
+      "blocks": [
+        {
+          "asset_refs": [],
+          "block_id": "source_p04:block-0001",
+          "content_sha256": "29e30f803058f21fadc3654d32c8d2e8245801408cc090e0e4a6843c250839c7",
+          "kind": "flow",
+          "payload": {
+            "anchor": "p04-1",
+            "children": [
+              {
+                "kind": "text",
+                "text": "5.使用方法"
+              }
+            ],
+            "kind": "heading",
+            "level": 2,
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-4#block-1"
+        },
+        {
+          "asset_refs": [
+            "assets/0a56631ec97a_heating-module-position-ja.png",
+            "assets/90b798da7847_station-in-bag.png"
+          ],
+          "block_id": "source_p04:block-0002",
+          "content_sha256": "32ab18ac7729a74a7bd7022ec6257565ea520de7692bfdf03ccda4d4dbbbbee2",
+          "kind": "flow",
+          "payload": {
+            "anchor": "jpc-initial-steps",
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "text",
+                        "text": "① キャリングバッグのファスナーを開ける。ヒーティングモジュールをキャリングバッグの側面に置き、ヒーティングモジュールとワイヤーを配置します。"
+                      }
+                    ],
+                    "kind": "paragraph"
+                  },
+                  {
+                    "carrier_flow": [
+                      {
+                        "alt": "この部分から加熱することでポータブル電源の使用可能な温度を維持することができます。そのため、この部分がポータブル電源の近くに来るように設置してください。ストラップでヒーティングモジュールを固定する。",
+                        "kind": "image",
+                        "source": "assets/0a56631ec97a_heating-module-position-ja.png"
+                      }
+                    ],
+                    "component_spec": {
+                      "assets": [
+                        {
+                          "asset_ref": "assets/0a56631ec97a_heating-module-position-ja.png",
+                          "locale_policy": "exact",
+                          "role": "source_art"
+                        },
+                        {
+                          "asset_ref": "assets/0a56631ec97a_heating-module-position-ja.png",
+                          "locale_policy": "exact",
+                          "role": "approved_composite"
+                        }
+                      ],
+                      "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+                      "language": "ja",
+                      "metadata": {
+                        "approved_composite": {
+                          "asset_key": "heating-module-position-ja",
+                          "content_sha256": "0a56631ec97abb4b781f97e8f807441f9d12e097e11d248ec3a1e4231a4ad7b1",
+                          "locale": "ja",
+                          "source_fragment_sha256": "8b2339ab08ce7d9eb00d919d52ad8e21aaa926cf89af48c97d4c09ad1ac8832f"
+                        },
+                        "image_key": "heating-module-position-ja",
+                        "source_fragment_sha256": "8b2339ab08ce7d9eb00d919d52ad8e21aaa926cf89af48c97d4c09ad1ac8832f",
+                        "source_geometry": {
+                          "bbox_normalized": [
+                            0.08,
+                            0.18,
+                            0.515,
+                            0.49
+                          ],
+                          "physical_page": 4
+                        },
+                        "source_panel_decision": "complete author-designated figure panel retained; native body outside panel",
+                        "web_replace_key": "heating-module-position-ja"
+                      },
+                      "schema_version": "component-spec/v1",
+                      "slots": [
+                        {
+                          "content": "heating-module-position-ja",
+                          "content_kind": "inline_text",
+                          "role": "reference_id"
+                        },
+                        {
+                          "content": "この部分から加熱することでポータブル電源の使用可能な温度を維持することができます。そのため、この部分がポータブル電源の近くに来るように設置してください。ストラップでヒーティングモジュールを固定する。",
+                          "content_kind": "inline_text",
+                          "role": "accessibility_label"
+                        },
+                        {
+                          "content": "embedded",
+                          "content_kind": "inline_text",
+                          "role": "caption_mode"
+                        },
+                        {
+                          "content": "equal",
+                          "content_kind": "inline_text",
+                          "role": "caption_layout"
+                        }
+                      ],
+                      "source_ref": "p04/block-3",
+                      "token_roles": [
+                        "component.special.reference-figure"
+                      ],
+                      "variant": "approved-composite"
+                    },
+                    "kind": "component"
+                  }
+                ],
+                "kind": "group",
+                "role": "container"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "kind": "text",
+                        "text": "② ポータブル電源をキャリーバッグに入れます。"
+                      }
+                    ],
+                    "kind": "paragraph"
+                  },
+                  {
+                    "carrier_flow": [
+                      {
+                        "alt": "ポータブル電源をキャリーバッグに入れる",
+                        "kind": "image",
+                        "source": "assets/90b798da7847_station-in-bag.png"
+                      }
+                    ],
+                    "component_spec": {
+                      "assets": [
+                        {
+                          "asset_ref": "assets/90b798da7847_station-in-bag.png",
+                          "locale_policy": "exact",
+                          "role": "source_art"
+                        },
+                        {
+                          "asset_ref": "assets/90b798da7847_station-in-bag.png",
+                          "locale_policy": "exact",
+                          "role": "approved_composite"
+                        }
+                      ],
+                      "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+                      "language": "ja",
+                      "metadata": {
+                        "approved_composite": {
+                          "asset_key": "station-in-bag",
+                          "content_sha256": "90b798da78473195842dd6b808a11963ab488985bb67b8602b79429f198dbca3",
+                          "locale": "ja",
+                          "source_fragment_sha256": "4d5fd416b1e04557d04995870652b69925b5166e7f1c79f165e9e733ec0cbae7"
+                        },
+                        "image_key": "station-in-bag",
+                        "source_fragment_sha256": "4d5fd416b1e04557d04995870652b69925b5166e7f1c79f165e9e733ec0cbae7",
+                        "source_geometry": {
+                          "bbox_normalized": [
+                            0.59,
+                            0.18,
+                            0.82,
+                            0.47
+                          ],
+                          "physical_page": 4
+                        },
+                        "source_panel_decision": "complete author-designated figure panel retained; native body outside panel",
+                        "web_replace_key": "station-in-bag"
+                      },
+                      "schema_version": "component-spec/v1",
+                      "slots": [
+                        {
+                          "content": "station-in-bag",
+                          "content_kind": "inline_text",
+                          "role": "reference_id"
+                        },
+                        {
+                          "content": "ポータブル電源をキャリーバッグに入れる",
+                          "content_kind": "inline_text",
+                          "role": "accessibility_label"
+                        },
+                        {
+                          "content": "embedded",
+                          "content_kind": "inline_text",
+                          "role": "caption_mode"
+                        },
+                        {
+                          "content": "equal",
+                          "content_kind": "inline_text",
+                          "role": "caption_layout"
+                        }
+                      ],
+                      "source_ref": "p04/block-5",
+                      "token_roles": [
+                        "component.special.reference-figure"
+                      ],
+                      "variant": "approved-composite"
+                    },
+                    "kind": "component"
+                  }
+                ],
+                "kind": "group",
+                "role": "container"
+              }
+            ],
+            "kind": "group",
+            "role": "container",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-4#block-2"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p04:block-0006",
+          "content_sha256": "36f9995302057ad491ab92c72fe87060d50051751637858818cd3572643abf85",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "③ フロントカバーのファスナーを開け、ポータブル電源の液晶画面が見えるように設置します。ポータブル電源とDC出力の電源を入れ、ヒーティングモジュールのUSB インターフェースをポータブル電源に接続してください。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-4#block-6"
+        },
+        {
+          "asset_refs": [
+            "assets/e3f989837607_connect-usb-ja.png"
+          ],
+          "block_id": "source_p04:block-0007",
+          "content_sha256": "130db4ffc46a3a334673d2b84313f7e011304365ad3a0b093df11cc64a0943aa",
+          "kind": "flow",
+          "payload": {
+            "carrier_flow": [
+              {
+                "alt": "ヒーティングモジュールのUSB接続図。USB-C 30W、USB-C 100W、USB-A 18W、AC、DC/USB、インジケーターライト。",
+                "kind": "image",
+                "source": "assets/e3f989837607_connect-usb-ja.png"
+              }
+            ],
+            "component_spec": {
+              "assets": [
+                {
+                  "asset_ref": "assets/e3f989837607_connect-usb-ja.png",
+                  "locale_policy": "exact",
+                  "role": "source_art"
+                },
+                {
+                  "asset_ref": "assets/e3f989837607_connect-usb-ja.png",
+                  "locale_policy": "exact",
+                  "role": "approved_composite"
+                }
+              ],
+              "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+              "language": "ja",
+              "metadata": {
+                "approved_composite": {
+                  "asset_key": "connect-usb-ja",
+                  "content_sha256": "e3f989837607dc23b062a9b9d6fbed23f053274b35ab947e5a6ac37cc744e6c4",
+                  "locale": "ja",
+                  "source_fragment_sha256": "89e2f61a6fd102690bf8bcd5a587379fd1c324e4e82363fc74558f334872d2f0"
+                },
+                "image_key": "connect-usb-ja",
+                "source_fragment_sha256": "89e2f61a6fd102690bf8bcd5a587379fd1c324e4e82363fc74558f334872d2f0",
+                "source_geometry": {
+                  "bbox_normalized": [
+                    0.13,
+                    0.6,
+                    0.85,
+                    0.93
+                  ],
+                  "physical_page": 4
+                },
+                "source_panel_decision": "complete author-designated figure panel retained; native body outside panel",
+                "web_replace_key": "connect-usb-ja"
+              },
+              "schema_version": "component-spec/v1",
+              "slots": [
+                {
+                  "content": "connect-usb-ja",
+                  "content_kind": "inline_text",
+                  "role": "reference_id"
+                },
+                {
+                  "content": "ヒーティングモジュールのUSB接続図。USB-C 30W、USB-C 100W、USB-A 18W、AC、DC/USB、インジケーターライト。",
+                  "content_kind": "inline_text",
+                  "role": "accessibility_label"
+                },
+                {
+                  "content": "embedded",
+                  "content_kind": "inline_text",
+                  "role": "caption_mode"
+                },
+                {
+                  "content": "equal",
+                  "content_kind": "inline_text",
+                  "role": "caption_layout"
+                }
+              ],
+              "source_ref": "p04/block-7",
+              "token_roles": [
+                "component.special.reference-figure"
+              ],
+              "variant": "approved-composite"
+            },
+            "kind": "component",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-4#block-7"
+        }
+      ],
+      "language": "ja",
+      "page_id": "source_p04",
+      "skipped_raw": 0,
+      "source_path": "source/content.json#physical-page-4",
+      "source_ref": "source/content.json#physical-page-4",
+      "source_sha256": "0664fb1ece30727f7a811c3b9aa7783400ae5997ae07be3e5e8627f5efd6a46e"
+    },
+    {
+      "blocks": [
+        {
+          "asset_refs": [],
+          "block_id": "source_p05:block-0001",
+          "content_sha256": "54397b001fb39f52db19f80d67f1091cd34074844f419a4f4ba927cfea9d3192",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "④ ヒーティングモジュールのスイッチをオンにすると、この時点で、緑と赤のインジケーターライトが点灯し、緑は電源が入ったことを意味し、赤は加熱中であることを表します。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-5#block-1"
+        },
+        {
+          "asset_refs": [
+            "assets/fbd1413feb87_module-switch-ja.png"
+          ],
+          "block_id": "source_p05:block-0002",
+          "content_sha256": "cbd7df4c84f07353d54831dd40213d6db9538bcf3609e88a1f5fc86df5726a6a",
+          "kind": "flow",
+          "payload": {
+            "carrier_flow": [
+              {
+                "alt": "ヒーティングモジュールスイッチ",
+                "kind": "image",
+                "source": "assets/fbd1413feb87_module-switch-ja.png"
+              }
+            ],
+            "component_spec": {
+              "assets": [
+                {
+                  "asset_ref": "assets/fbd1413feb87_module-switch-ja.png",
+                  "locale_policy": "exact",
+                  "role": "source_art"
+                },
+                {
+                  "asset_ref": "assets/fbd1413feb87_module-switch-ja.png",
+                  "locale_policy": "exact",
+                  "role": "approved_composite"
+                }
+              ],
+              "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+              "language": "ja",
+              "metadata": {
+                "approved_composite": {
+                  "asset_key": "module-switch-ja",
+                  "content_sha256": "fbd1413feb87f5a0fff8e3065baab90c119aeb49a98e0daa5f9d0ca82d01491d",
+                  "locale": "ja",
+                  "source_fragment_sha256": "dc880c4e678707b6057bb4398f0fa0e5f01adba9feb8c2a56f0f6a9efe1a8c68"
+                },
+                "image_key": "module-switch-ja",
+                "source_fragment_sha256": "dc880c4e678707b6057bb4398f0fa0e5f01adba9feb8c2a56f0f6a9efe1a8c68",
+                "source_geometry": {
+                  "bbox_normalized": [
+                    0.12,
+                    0.17,
+                    0.4,
+                    0.413
+                  ],
+                  "physical_page": 5
+                },
+                "source_panel_decision": "complete author-designated figure panel retained; native body outside panel",
+                "web_replace_key": "module-switch-ja"
+              },
+              "schema_version": "component-spec/v1",
+              "slots": [
+                {
+                  "content": "module-switch-ja",
+                  "content_kind": "inline_text",
+                  "role": "reference_id"
+                },
+                {
+                  "content": "ヒーティングモジュールスイッチ",
+                  "content_kind": "inline_text",
+                  "role": "accessibility_label"
+                },
+                {
+                  "content": "embedded",
+                  "content_kind": "inline_text",
+                  "role": "caption_mode"
+                },
+                {
+                  "content": "equal",
+                  "content_kind": "inline_text",
+                  "role": "caption_layout"
+                }
+              ],
+              "source_ref": "p05/block-2",
+              "token_roles": [
+                "component.special.reference-figure"
+              ],
+              "variant": "approved-composite"
+            },
+            "kind": "component",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-5#block-2"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p05:block-0003",
+          "content_sha256": "4f3d408db7738275f0bb3b7a099965b7a5d5532dc0c4333ce3c070f8d7237073",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "⑤ フロントジッパーとトップジッパーを開ける。これで寒い環境でも使えるようになります。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-5#block-3"
+        },
+        {
+          "asset_refs": [
+            "assets/80c452955d7b_cold-use.png"
+          ],
+          "block_id": "source_p05:block-0004",
+          "content_sha256": "1be0b16426e99e3f591ee5f9838341bb48860f8b57f22380135ba3fe0ac6744b",
+          "kind": "flow",
+          "payload": {
+            "carrier_flow": [
+              {
+                "alt": "フロントとトップを開いた使用状態",
+                "kind": "image",
+                "source": "assets/80c452955d7b_cold-use.png"
+              }
+            ],
+            "component_spec": {
+              "assets": [
+                {
+                  "asset_ref": "assets/80c452955d7b_cold-use.png",
+                  "locale_policy": "exact",
+                  "role": "source_art"
+                },
+                {
+                  "asset_ref": "assets/80c452955d7b_cold-use.png",
+                  "locale_policy": "exact",
+                  "role": "approved_composite"
+                }
+              ],
+              "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+              "language": "ja",
+              "metadata": {
+                "approved_composite": {
+                  "asset_key": "cold-use",
+                  "content_sha256": "80c452955d7b3ae596bea02a3d7491523f0fd77386c5c49a06a61981f279429c",
+                  "locale": "ja",
+                  "source_fragment_sha256": "bcc88ae1a0e6ed88d54d3e96bf98c173fdb36f3e04f8a2144c428b09c8bce220"
+                },
+                "image_key": "cold-use",
+                "source_fragment_sha256": "bcc88ae1a0e6ed88d54d3e96bf98c173fdb36f3e04f8a2144c428b09c8bce220",
+                "source_geometry": {
+                  "bbox_normalized": [
+                    0.49,
+                    0.14,
+                    0.89,
+                    0.405
+                  ],
+                  "physical_page": 5
+                },
+                "source_panel_decision": "complete author-designated figure panel retained; native body outside panel",
+                "web_replace_key": "cold-use"
+              },
+              "schema_version": "component-spec/v1",
+              "slots": [
+                {
+                  "content": "cold-use",
+                  "content_kind": "inline_text",
+                  "role": "reference_id"
+                },
+                {
+                  "content": "フロントとトップを開いた使用状態",
+                  "content_kind": "inline_text",
+                  "role": "accessibility_label"
+                },
+                {
+                  "content": "none",
+                  "content_kind": "inline_text",
+                  "role": "caption_mode"
+                },
+                {
+                  "content": "equal",
+                  "content_kind": "inline_text",
+                  "role": "caption_layout"
+                }
+              ],
+              "source_ref": "p05/block-4",
+              "token_roles": [
+                "component.special.reference-figure"
+              ],
+              "variant": "approved-composite"
+            },
+            "kind": "component",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-5#block-4"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p05:block-0005",
+          "content_sha256": "31aed4df67988c5c5d289c22774d79bbb790dc84e429ee53656ab24f7cf70ebc",
+          "kind": "flow",
+          "payload": {
+            "anchor": "p05-5",
+            "children": [
+              {
+                "kind": "text",
+                "text": "6.保护バッグの両側を展开し、サポートストリップを使用して下さい"
+              }
+            ],
+            "kind": "heading",
+            "level": 2,
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-5#block-5"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p05:block-0006",
+          "content_sha256": "641b42c58aca101295bb6ade9668b7631d97fa52023b4e44741e2579c2111022",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "ポータブル電源を使用する場合やソーラーパネルを接続する際は、放熱のために両側のファスナーを開け、サポートバーを開き、最後にマジックテープで固定してください。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-5#block-6"
+        },
+        {
+          "asset_refs": [
+            "assets/78735e93ce8f_support-bars-ja.png"
+          ],
+          "block_id": "source_p05:block-0007",
+          "content_sha256": "81e1ed78a6c1ca5cdfd24a5cbcbe360490f4a5d096337002601ba278cf30afe0",
+          "kind": "flow",
+          "payload": {
+            "carrier_flow": [
+              {
+                "alt": "両側を開ける。両側のサポートバーを広げ、マジックテープを貼り付ける。",
+                "kind": "image",
+                "source": "assets/78735e93ce8f_support-bars-ja.png"
+              }
+            ],
+            "component_spec": {
+              "assets": [
+                {
+                  "asset_ref": "assets/78735e93ce8f_support-bars-ja.png",
+                  "locale_policy": "exact",
+                  "role": "source_art"
+                },
+                {
+                  "asset_ref": "assets/78735e93ce8f_support-bars-ja.png",
+                  "locale_policy": "exact",
+                  "role": "approved_composite"
+                }
+              ],
+              "component_id": "HB-SPECIAL-REFERENCE-FIGURE",
+              "language": "ja",
+              "metadata": {
+                "approved_composite": {
+                  "asset_key": "support-bars-ja",
+                  "content_sha256": "78735e93ce8f38bdc1fdb5c86927d6b2fb77ce93d80d790c68853dc554407650",
+                  "locale": "ja",
+                  "source_fragment_sha256": "38102c3132e96cdde3d667a905694f636161c1af13f8a03435ddc90ba635e97c"
+                },
+                "image_key": "support-bars-ja",
+                "source_fragment_sha256": "38102c3132e96cdde3d667a905694f636161c1af13f8a03435ddc90ba635e97c",
+                "source_geometry": {
+                  "bbox_normalized": [
+                    0.08,
+                    0.533,
+                    0.9,
+                    0.943
+                  ],
+                  "physical_page": 5
+                },
+                "source_panel_decision": "complete author-designated figure panel retained; native body outside panel",
+                "web_replace_key": "support-bars-ja"
+              },
+              "schema_version": "component-spec/v1",
+              "slots": [
+                {
+                  "content": "support-bars-ja",
+                  "content_kind": "inline_text",
+                  "role": "reference_id"
+                },
+                {
+                  "content": "両側を開ける。両側のサポートバーを広げ、マジックテープを貼り付ける。",
+                  "content_kind": "inline_text",
+                  "role": "accessibility_label"
+                },
+                {
+                  "content": "embedded",
+                  "content_kind": "inline_text",
+                  "role": "caption_mode"
+                },
+                {
+                  "content": "equal",
+                  "content_kind": "inline_text",
+                  "role": "caption_layout"
+                }
+              ],
+              "source_ref": "p05/block-7",
+              "token_roles": [
+                "component.special.reference-figure"
+              ],
+              "variant": "approved-composite"
+            },
+            "kind": "component",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-5#block-7"
+        }
+      ],
+      "language": "ja",
+      "page_id": "source_p05",
+      "skipped_raw": 0,
+      "source_path": "source/content.json#physical-page-5",
+      "source_ref": "source/content.json#physical-page-5",
+      "source_sha256": "44d8c944c39847e4e83f1dec468a543c02b372aba1f0dfc8bc5e8434d4b2d517"
+    },
+    {
+      "blocks": [
+        {
+          "asset_refs": [],
+          "block_id": "source_p06:block-0001",
+          "content_sha256": "64d491c0900e814fda7e66cb324733c6de2cbc2e731df4f5766f4e2aba4c352c",
+          "kind": "flow",
+          "payload": {
+            "anchor": "p06-1",
+            "children": [
+              {
+                "kind": "text",
+                "text": "7.クリーニングとメンテナンス"
+              }
+            ],
+            "kind": "heading",
+            "level": 2,
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-6#block-1"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p06:block-0002",
+          "content_sha256": "31cfb19dd954b6c38ff9a2ee09a48c1be47821772ccc7fd51752ff51411d0240",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "この製品は手洗いのみ可能です。濡れた布で優しく拭き、直射日光の当たらない風通しの良い場所で保管してください。ドライクリーニング、乾燥機、漂白はできないのでご注意ください。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-6#block-2"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p06:block-0003",
+          "content_sha256": "b1a29bb046bc2708ef313e4ef459e690c86d81747b6ded1b4c7eaa5a84a070f5",
+          "kind": "flow",
+          "payload": {
+            "anchor": "p06-3",
+            "children": [
+              {
+                "kind": "text",
+                "text": "お問い合わせ"
+              }
+            ],
+            "kind": "heading",
+            "level": 2,
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-6#block-3"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p06:block-0004",
+          "content_sha256": "b5e0593450840f07bee1407b2f84729544e180c26fbfaffa3d175cce3efc0a46",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "弊社製品に関するご質問やご意見などがございましたら、jackery.jp@jackery.comまで遠慮なくお問い合わせください。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-6#block-4"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p06:block-0005",
+          "content_sha256": "6c525ef0b57bf1e75b56be7f434d1f4a0880539195f38f916af7e13d896139b4",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "株式会社Jackery Japan"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-6#block-5"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p06:block-0006",
+          "content_sha256": "11e26bfd48d09c50f281e21d2864df0e43e8b8080cd417b9a12b3470ad50e73a",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "©株式会社Jackery Japanは全ての権利を留保します。"
+              }
+            ],
+            "kind": "paragraph",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-6#block-6"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p06:block-0007",
+          "content_sha256": "bfb27d9526462a0b536cd855a4588217d2525394d2ca06e41d60c51dc5afe9e8",
+          "kind": "flow",
+          "payload": {
+            "children": [
+              {
+                "kind": "text",
+                "text": "サービス"
+              }
+            ],
+            "kind": "heading",
+            "level": 3,
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-6#block-7"
+        },
+        {
+          "asset_refs": [],
+          "block_id": "source_p06:block-0008",
+          "content_sha256": "67f68d38edc587ca5eba6af750d9b3883c380d0b344f8a7219d1cad145afb256",
+          "kind": "flow",
+          "payload": {
+            "component_spec": {
+              "assets": [],
+              "component_id": "HB-WARRANTY-SECTION",
+              "language": "ja",
+              "metadata": {},
+              "schema_version": "component-spec/v1",
+              "slots": [
+                {
+                  "content": "サービス",
+                  "content_kind": "inline_text",
+                  "role": "title"
+                },
+                {
+                  "content": 7,
+                  "content_kind": "block_index",
+                  "role": "section_index"
+                },
+                {
+                  "content": [
+                    {
+                      "html": "<p>正規2年間保証</p>",
+                      "kind": "paragraph",
+                      "text": "正規2年間保証"
+                    },
+                    {
+                      "html": "<p>jackery.jp@jackery.com</p>",
+                      "kind": "paragraph",
+                      "text": "jackery.jp@jackery.com"
+                    },
+                    {
+                      "html": "<p>テクニカルサポート</p>",
+                      "kind": "paragraph",
+                      "text": "テクニカルサポート"
+                    }
+                  ],
+                  "content_kind": "ordered_blocks",
+                  "role": "blocks"
+                }
+              ],
+              "source_ref": "p06/block-7",
+              "token_roles": [
+                "component.warranty.section"
+              ],
+              "variant": "rounded-card"
+            },
+            "kind": "component",
+            "schema_version": "manual-flow/v2"
+          },
+          "source_ref": "source/content.json#physical-page-6#block-8"
+        }
+      ],
+      "language": "ja",
+      "page_id": "source_p06",
+      "skipped_raw": 0,
+      "source_path": "source/content.json#physical-page-6",
+      "source_ref": "source/content.json#physical-page-6",
+      "source_sha256": "262ce4a25246f67e8ba994d8073e3add7d7e45d8d8cfa5c327ad4b5067ad641f"
+    }
+  ],
+  "region": "JP",
+  "schema_version": "manual-ir/v2",
+  "snapshot_sha256": null,
+  "source": "prepared-document",
+  "style_contract_sha256": "92906316ba7586310924c9eb3b50b372bd129692d81bc37f9587374de2a993f4"
+}
