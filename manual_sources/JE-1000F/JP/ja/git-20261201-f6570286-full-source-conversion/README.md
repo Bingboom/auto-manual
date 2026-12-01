@@ -2,7 +2,7 @@
 
 Operator decision, 2026-12-01: 「1 重新转换」 after the JP PDF-vs-Web audit. This package converts the JE-1000F Japanese manual afresh from its current single-language PDF. It replaces the reviewed-DOM page on route `JE-1000F/JP/ja/md` (`manual_je1000f_jp.md`, version `git-20260930-d88b32fe-jp-reviewed`, which stays frozen and unchanged). Route, manual file name and legacy metadata (`legacy_default: true`, `legacy_route: JE-1000F/JP/md`, `legacy_aliases: [manual_je1000f_jp]`) are kept identical so existing links keep working.
 
-**Status: `candidate-pending-operator-review`.** The operator reviews the 1280/390 renders first. There is no `source/approval.json` and the IR is not publication-eligible. Publication is a separate operation.
+**Status: `operator-authorized-git-only-release`.** On 2026-12-01 the operator reviewed the 1280/390 renders of the candidate (commit `49016551`) and decided 「1 通过 2 保留 3 保留 授权合入」: visual acceptance passed, the page title 「Jackery ポータブル電源 1000 New（JE-1000F）取扱説明書」 is kept, every printed source error stays verbatim (the 26 rows of `source_manifest.json:source_concerns`), and merge is authorized (MA row recorded by the coordinator). `source/approval.json` binds every reviewed `source/` and `assets/` input, and the IR is publication-eligible. Publication itself is a separate operation.
 
 ## Source authority
 

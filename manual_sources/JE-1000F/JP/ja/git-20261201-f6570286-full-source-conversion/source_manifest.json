@@ -69,8 +69,8 @@
   "shared_reference_edition_for_review": "JE-1000G JP Web (manual_sources/JE-1000G/JP/ja/git-20261103-6cf12013-shared-symbols), same 1000 New Japanese layout; and the replaced JE-1000F JP Web (git-20260930-d88b32fe-jp-reviewed)",
   "live_bitable_dependency": false,
   "phase2_enrolled": false,
-  "publication_status": "candidate-pending-operator-review",
-  "build_boundary": "This Git-only package replaces the reviewed-DOM JE-1000F JP page; build.py does not validate this body. build_content.py binds the transcription to shared ComponentSpecs; rebuild.py replays them through manual-ir/v2 and the shared Web/MyST pipeline with the prepared-document shared-style gate and symbol admission. No live Base, queue, source table, HTML_link or asset registry is read or written. Candidate: no source/approval.json; the IR is not publication-eligible until the operator accepts the renders.",
+  "publication_status": "operator-authorized-git-only-release",
+  "build_boundary": "This Git-only package replaces the reviewed-DOM JE-1000F JP page; build.py does not validate this body. build_content.py binds the transcription to shared ComponentSpecs; rebuild.py replays them through manual-ir/v2 and the shared Web/MyST pipeline with the prepared-document shared-style gate and symbol admission. No live Base, queue, source table, HTML_link or asset registry is read or written. Operator-authorized 2026-12-01 (「1 通过 2 保留 3 保留 授权合入」): source/approval.json binds the reviewed inputs and the IR is publication-eligible.",
   "repo_inputs": [],
   "inputs": [
     {
@@ -80,8 +80,8 @@
     },
     {
       "path": "README.md",
-      "size": 4274,
-      "sha256": "8fc4b2edd5c75b4b7bdebd1b665a41b7150ab78be1c66e91628a450085c0e278"
+      "size": 4709,
+      "sha256": "e4f52739bd6f5ae9ff0c046d8965453db169037ff37d988ff1d88e4e20ebcef5"
     },
     {
       "path": "assets/ac-output.png",
@@ -437,6 +437,11 @@
       "path": "refresh_manifest.py",
       "size": 2860,
       "sha256": "e0f3cfd090e16d7e8606c03a0ce4a2e9e58623beb09b5a603ceb6cca69e97887"
+    },
+    {
+      "path": "source/approval.json",
+      "size": 15358,
+      "sha256": "024fa6441ae8e89f65d813507f4b49b38f74588f08785caa69ccdc6b3553ba93"
     },
     {
       "path": "source/asset_decisions.json",

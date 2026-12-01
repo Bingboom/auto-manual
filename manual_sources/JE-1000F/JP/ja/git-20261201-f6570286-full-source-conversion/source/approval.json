@@ -1,0 +1,442 @@
+{
+  "target": {
+    "model": "JE-1000F",
+    "region": "JP",
+    "languages": [
+      "ja"
+    ],
+    "technical_version": "git-20261201-f6570286-full-source-conversion",
+    "printed_manual_version": "V2"
+  },
+  "source_sha256": "f6570286d5467dfe9e58faefe2e05be88e19bfd236e92731259570440b95daa2",
+  "operator_quote": "1 通过 2 保留 3 保留 授权合入",
+  "authority_date": "2026-12-01",
+  "authority_context": "Relayed by the coordinator session (session_01Y8kaknyyfgd1ZC5Xtwthqx) after the operator reviewed the 1280/390 renders of the candidate at commit 49016551. Earlier decision in the same session on 2026-12-01 after the JP PDF-vs-Web audit: 「1 重新转换」 for JE-1000F JP; the Feishu source pointer was approved for this pattern with the 2026-11-30 US batch.",
+  "decisions": [
+    {
+      "item": "1 visual acceptance of the candidate renders",
+      "choice": "通过",
+      "effect": "publication_status operator-authorized-git-only-release; IR publication_eligible"
+    },
+    {
+      "item": "2 page title 「Jackery ポータブル電源 1000 New（JE-1000F）取扱説明書」 (kept from the replaced page; the cover prints the model in the 型番 line)",
+      "choice": "保留",
+      "effect": "content title, Sphinx project and index heading keep the replaced page's title"
+    },
+    {
+      "item": "3 printed source errors (26 rows of source_manifest.json:source_concerns, e.g. 次のようなような, 大きいな設備, 主電源ボタン/オフ, AC1 silk-screen in the p14 figure, 押すとでライト, 必要場合, Latin x in the size row)",
+      "choice": "保留",
+      "effect": "kept verbatim as printed; listed in source_manifest.json:source_concerns for the source owner"
+    }
+  ],
+  "source_pointer": "JE-1000F-JP-JA.pdf.source-pointer.json (published_docs; table tbljbjaXaTD6V9PO, record reczz28SfbsHcVX8, field 单语言; token bytes verified by the coordinator); the PDF stays uncommitted",
+  "merge_authority": "Operator 「授权合入」 2026-12-01; MA row recorded in code-as-doc/dev/merge_authorizations.md by the coordinator; all applicable checks green, no changes-requested or unresolved review thread.",
+  "reviewed_candidate": {
+    "package": "manual_sources/JE-1000F/JP/ja/git-20261201-f6570286-full-source-conversion",
+    "source_commit": "49016551",
+    "renders": "1280/390 full-page and per-area captures (deviceScaleFactor 2) delivered to the coordinator"
+  },
+  "acceptance_basis": "Operator visual acceptance of the candidate renders; delegated agent line-by-line source verification (575/575 transcription lines in the rendered page: 554 visible text, 21 figure labels as alt text).",
+  "verified_inputs": [
+    {
+      "path": "JE-1000F-JP-JA.pdf.source-pointer.json",
+      "size": 659,
+      "sha256": "81822c6d2511a27aed21dd50a4e7ffb4c012cb877e8a5cfb7b37868151aa1237"
+    },
+    {
+      "path": "README.md",
+      "size": 4709,
+      "sha256": "e4f52739bd6f5ae9ff0c046d8965453db169037ff37d988ff1d88e4e20ebcef5"
+    },
+    {
+      "path": "assets/ac-output.png",
+      "size": 65117,
+      "sha256": "0e1822b247dfd0d078a9ee45271795703b553010840af12bcbabd313528661ab"
+    },
+    {
+      "path": "assets/app-add.png",
+      "size": 55224,
+      "sha256": "d0ae1efe186d1bc895258b640aace539d5e1652b54074d414bd5c3b0c36655cb"
+    },
+    {
+      "path": "assets/app-panel.png",
+      "size": 13292,
+      "sha256": "af5fee721aa9b0f9d1e238b871e947a3967eef1859526d5828e1ef900518b4b7"
+    },
+    {
+      "path": "assets/app-qr.png",
+      "size": 16675,
+      "sha256": "362275bec1067856ec8cbf7b39941269688d1fc116ba85693bb24cfa80315809"
+    },
+    {
+      "path": "assets/app-results.png",
+      "size": 52182,
+      "sha256": "e76d00e5b20015bf3ea24a4ab03349d22594c38e2a45c3525501c5dc6644b963"
+    },
+    {
+      "path": "assets/app-store.png",
+      "size": 7507,
+      "sha256": "bf95fa8004fbc1a96f7d60aabf042d833c5262420376c94991d60b01cc7159d6"
+    },
+    {
+      "path": "assets/button-ac.svg",
+      "size": 1664,
+      "sha256": "74bcd0bb2a825ff4d7831dbdb368f4d13cdf5cf1d741e349f8bc649ee1898839"
+    },
+    {
+      "path": "assets/button-dc-usb.svg",
+      "size": 2936,
+      "sha256": "3355388bad2221362a63dfad0c04fb9c15f521866166144cd3a644bde14e5864"
+    },
+    {
+      "path": "assets/button-light.svg",
+      "size": 2008,
+      "sha256": "9bfcc75dae807c470b6a6647de0112a986804e82abfede0c93cc2b100dcd3268"
+    },
+    {
+      "path": "assets/button-power.svg",
+      "size": 2319,
+      "sha256": "457285c35d6deb52a01bf2e86a430cdbbd1553299a6eac652a372427bfa6c2ed"
+    },
+    {
+      "path": "assets/charging-ac.png",
+      "size": 54354,
+      "sha256": "7f06315cdeca2c46b66ede9a62c3777256ce6e844b83139667155cf1be813672"
+    },
+    {
+      "path": "assets/charging-car.png",
+      "size": 82500,
+      "sha256": "2a0245fef5e1ffe21f86128539fbcd1cffd3deadd064246b96e28619fdd386ca"
+    },
+    {
+      "path": "assets/charging-solar-100air.png",
+      "size": 174856,
+      "sha256": "792d53016438fbe3d6b9b97a35618b081ef35da5800267ece56d23a49cfa116d"
+    },
+    {
+      "path": "assets/charging-solar-200.png",
+      "size": 105049,
+      "sha256": "be2c13793ab8efb341e88a31f374a8f876c7fdf39cd315a7bef73ecae813651e"
+    },
+    {
+      "path": "assets/dc-usb-output.png",
+      "size": 67791,
+      "sha256": "5db54d13f5da270258a672cd63c99dfd52412ea1ae18b8d6ab0f27d986389808"
+    },
+    {
+      "path": "assets/energy-12h.svg",
+      "size": 2087,
+      "sha256": "eba53b3258e98ce23e7552b94e675b9758d837adf09c48ebcd5044f3cbb51eb1"
+    },
+    {
+      "path": "assets/energy-saving.png",
+      "size": 63701,
+      "sha256": "690d53e6d23b350809934d37964dc3c7f2363953956e4ad805acf8e9a4717f59"
+    },
+    {
+      "path": "assets/frequency.png",
+      "size": 38005,
+      "sha256": "6548092073fdcb9f11233b4e7821dff50a067ca82469b59b5ec6b0b1c18ca715"
+    },
+    {
+      "path": "assets/inbox-ac-cable.svg",
+      "size": 7165,
+      "sha256": "cd4bc10996d7b051f41d3e0ee8cbdfe8379b8870eb6aa5df38bda522df61f4bd"
+    },
+    {
+      "path": "assets/inbox-documents.svg",
+      "size": 630116,
+      "sha256": "56fc08a6c7056ee343aac2684164a4e0bebb8693c378734533e939bb0ba47402"
+    },
+    {
+      "path": "assets/inbox-unit.svg",
+      "size": 627610,
+      "sha256": "2dd28c518faee1c01f62c1fc272fde47101cb43af8c13b133d0576d6273bd3d4"
+    },
+    {
+      "path": "assets/lcd-ac-power.svg",
+      "size": 28235,
+      "sha256": "7cd383960a42799d6bcd4f537e4f77ee69a6e0fe8fbc70b7a8cb2cbfd35213a3"
+    },
+    {
+      "path": "assets/lcd-ac-wall-charging.svg",
+      "size": 28411,
+      "sha256": "42a1fac988e8fe1986b7d9f01cec679b1c83b73b79b41307c275027e7eb315ff"
+    },
+    {
+      "path": "assets/lcd-battery-power.svg",
+      "size": 47580,
+      "sha256": "463a1423db307feeb0045dbe94a9844b65ffcde9977db8de1c5993c046469aa4"
+    },
+    {
+      "path": "assets/lcd-battery-saving.svg",
+      "size": 28632,
+      "sha256": "bb303c07618a58406921e437c1e8c8dc95120570e331a5a25862c5506fde8466"
+    },
+    {
+      "path": "assets/lcd-bluetooth.svg",
+      "size": 1626,
+      "sha256": "d91583fcbb705f49a1931c4c4340f77bd090db2939cb097fdd59531c9471103c"
+    },
+    {
+      "path": "assets/lcd-car-charging.svg",
+      "size": 28473,
+      "sha256": "7a720e75d1430cf07f269ab8db29dad0192ce31440f0d804051913c96acd2e47"
+    },
+    {
+      "path": "assets/lcd-charging-plan.svg",
+      "size": 2105,
+      "sha256": "ee3e513df75e5c962001fc8fc83477a6eff9602a019bb4c9aba61325abc596d7"
+    },
+    {
+      "path": "assets/lcd-charging-power-limit.svg",
+      "size": 28456,
+      "sha256": "c87ba48c6fe71374039cfeff6beaedfea341f201bcbc365f8c4366795ba5ab22"
+    },
+    {
+      "path": "assets/lcd-discharge-timer.svg",
+      "size": 28416,
+      "sha256": "88fd2e5b31ea1a49bfd11583fe951379a7c0056ce5d14f9624aa4b1d98da558d"
+    },
+    {
+      "path": "assets/lcd-energy-saving.svg",
+      "size": 29174,
+      "sha256": "43db1b7306e1283590e4bd8992c0b6d207932909d53963ed20fcec9c6992c2d5"
+    },
+    {
+      "path": "assets/lcd-fault-code.svg",
+      "size": 2862,
+      "sha256": "caa74781023649074ad104ead1e56449d19cc3e7f478afce208f2ebd0979f9be"
+    },
+    {
+      "path": "assets/lcd-high-temperature.svg",
+      "size": 17484,
+      "sha256": "fa84a3714248370fd5ae0d392e37be607d9fe948f8d2fd7c884609bdb4073dc4"
+    },
+    {
+      "path": "assets/lcd-input-power.svg",
+      "size": 10532,
+      "sha256": "6ff2944dca1d3f766ee569bbaad813fd04e0e128c63890882c75337278c14f3c"
+    },
+    {
+      "path": "assets/lcd-low-battery.svg",
+      "size": 27752,
+      "sha256": "78125119f55459a2604f9eba335c8aff512add4f620f0965029ad1110f60423c"
+    },
+    {
+      "path": "assets/lcd-low-temperature.svg",
+      "size": 17307,
+      "sha256": "29e4842f2bbd8e2ef8e6349366e676babc70681c93c5595cfc36e3bd5bf8eb76"
+    },
+    {
+      "path": "assets/lcd-map.svg",
+      "size": 210654,
+      "sha256": "2bd62ac6c645f1f054e98a84b015948d31424c2c2f67ef94e85c09bf56ad90f7"
+    },
+    {
+      "path": "assets/lcd-output-power.svg",
+      "size": 13381,
+      "sha256": "e131ca507aa0255619a9e81d946610c8dfdc43b5a11decde4a86be52355801d5"
+    },
+    {
+      "path": "assets/lcd-output-voltage-frequency.svg",
+      "size": 42492,
+      "sha256": "997e2759c6817ed17033e107f1fb6853419f002ca85e913f040c1bb560c2cc23"
+    },
+    {
+      "path": "assets/lcd-quiet-charging.svg",
+      "size": 1689,
+      "sha256": "dc2fb2e4f6c647f41c161918788e02007f90b66a56528dd43cbc12597b73accd"
+    },
+    {
+      "path": "assets/lcd-remaining-battery-percentage.svg",
+      "size": 15867,
+      "sha256": "223ed59f409c3738fed9f1de1bc9ec961227c2f918b9dc5be612d5921ed9e50b"
+    },
+    {
+      "path": "assets/lcd-remaining-charge-time.svg",
+      "size": 4553,
+      "sha256": "736391c9eb538f41f59ec95901e6cf53fdd7173ad66f113442803da3443bbabd"
+    },
+    {
+      "path": "assets/lcd-remaining-discharge-time.svg",
+      "size": 5692,
+      "sha256": "f0d00ad7132ba49d9b59a34dab464271d67299d7d9baefbdec8829c022503f36"
+    },
+    {
+      "path": "assets/lcd-screen.png",
+      "size": 32144,
+      "sha256": "cac39ffb09c1cb583d95a3a2a1df0f612b3326a5456064912207ac7d021bbe49"
+    },
+    {
+      "path": "assets/lcd-self-powered.svg",
+      "size": 2837,
+      "sha256": "4a2467cc1e741ec3c947ebdf9d2ebe776a3248effa54e1919219ed67df1370f1"
+    },
+    {
+      "path": "assets/lcd-solar-charging.svg",
+      "size": 30006,
+      "sha256": "a73f5be85d5d7b12e7025064db34ffe6f55622dd7bb0c49d7172ba55929124a0"
+    },
+    {
+      "path": "assets/lcd-tou.svg",
+      "size": 19305,
+      "sha256": "3e109b30c2752883cb0d8c2f3925d690a49eaa71a102ebc34157b3d505d4fbe6"
+    },
+    {
+      "path": "assets/lcd-ups.svg",
+      "size": 28248,
+      "sha256": "bc1ddb55dc7ed9695b5620f62768432c83ff11ec0c678e0161797a79ed1a7ff2"
+    },
+    {
+      "path": "assets/lcd-wifi.svg",
+      "size": 1459,
+      "sha256": "025d98167b1d82c46378737406d51e7e8914c540d866b95aff23c6c6f95eada2"
+    },
+    {
+      "path": "assets/led-light.png",
+      "size": 51269,
+      "sha256": "089a1b79b78d2bf27036ca0f731eb5bbe6f4fa2488410b37aef7ddbe65647eb3"
+    },
+    {
+      "path": "assets/overview-front.png",
+      "size": 84827,
+      "sha256": "3976ab41d3d87ed6f396a57d7190e38290e9f651eafa08987d76adff324a6399"
+    },
+    {
+      "path": "assets/overview-right.png",
+      "size": 42632,
+      "sha256": "b6ae844646b17689e11a15c889e26c5487b6ec19c990a0accd9f8d0e46603a9f"
+    },
+    {
+      "path": "assets/power-on-off.png",
+      "size": 52942,
+      "sha256": "b230d762ed8bfc01efe6074dbec02beb1f0a7072d52e58d201b07fa8bda20621"
+    },
+    {
+      "path": "assets/recycle-li-ion.svg",
+      "size": 5369,
+      "sha256": "581eda5d80449ff64eae74a6f42886c7a6b70706195db1b07e55132255b17f4c"
+    },
+    {
+      "path": "assets/symbol-01.svg",
+      "size": 4481,
+      "sha256": "0f41fe5ea49fb7a830cab90d2a5473587dd8a0c04db775b42953f58dbea3fb0a"
+    },
+    {
+      "path": "assets/symbol-02.svg",
+      "size": 4961,
+      "sha256": "1d2087064f92538d3b0762607056ac268f1d1c24e8f446c66626ac35c4e43584"
+    },
+    {
+      "path": "assets/symbol-03.svg",
+      "size": 5630,
+      "sha256": "4a82cdd8683e595eb3c9f63ecce457ca53cc5ea6c3f5906ecd7e1d8a4b3be01f"
+    },
+    {
+      "path": "assets/symbol-04.svg",
+      "size": 6300,
+      "sha256": "a58074f90ef83ab647ae94215dc0e3315cb9d113aaa4e104a6b26dc3b241d899"
+    },
+    {
+      "path": "assets/symbol-05.svg",
+      "size": 6538,
+      "sha256": "5ad4fa830a5b4f9bf23af4c09493fc2610f8fda94ea6fcf925288d1cb6491f33"
+    },
+    {
+      "path": "assets/symbol-06.svg",
+      "size": 2569,
+      "sha256": "929b4c29510c6360c244a2000a47b265549270d571e78f91fe4d06e45db9cdaf"
+    },
+    {
+      "path": "assets/symbol-07.svg",
+      "size": 11954,
+      "sha256": "585a0c72abdb9fc1d69d31554d249730f1361dfc49a501423dd0204e0637a387"
+    },
+    {
+      "path": "assets/symbol-08.svg",
+      "size": 13550,
+      "sha256": "4728b4a0ab80e8376ff756d9af98d92c1906d3461e44eb4905899b6212cc003c"
+    },
+    {
+      "path": "assets/symbol-09.svg",
+      "size": 1292,
+      "sha256": "15085233115a91f206f200ae9f6e83fff442666c8db13ba61a76bea84575c7c2"
+    },
+    {
+      "path": "assets/symbol-10.svg",
+      "size": 1452,
+      "sha256": "62ab4ebf16c135818b65e1a9e78f5638ee063a331c43883a9e72af66ee39738d"
+    },
+    {
+      "path": "assets/ups.png",
+      "size": 63914,
+      "sha256": "b3dc2ef3445b6007a959434ef35286340a6fcc597ad618dbd0a40af414b540a6"
+    },
+    {
+      "path": "assets/weee-battery.svg",
+      "size": 2142,
+      "sha256": "340c6f48d7c35bb86df7636788cce647971b6cf9de0105de694fdb2f99794746"
+    },
+    {
+      "path": "assets/weee.svg",
+      "size": 2188,
+      "sha256": "7cb6c6a7ffe59d3b79c587d9980a8ccc4cd8d9394c4bc0cc9b7bccd1817cf17b"
+    },
+    {
+      "path": "build_content.py",
+      "size": 34513,
+      "sha256": "37ff00dd02d3e97ba1d4b3c6426d3695cc651f732482a18666f670bfdade72cc"
+    },
+    {
+      "path": "derive_assets.py",
+      "size": 8678,
+      "sha256": "a700d3cf3b5a8ce6d6bc69ce90645a21ad4f4ebf357ecd0c2b956d05eedd5b4d"
+    },
+    {
+      "path": "rebuild.py",
+      "size": 6925,
+      "sha256": "17b4da2a222e3a8ee7338346c3db4e6598885e8ccecd65bc152de16c33f358b0"
+    },
+    {
+      "path": "refresh_manifest.py",
+      "size": 2860,
+      "sha256": "e0f3cfd090e16d7e8606c03a0ce4a2e9e58623beb09b5a603ceb6cca69e97887"
+    },
+    {
+      "path": "source/asset_decisions.json",
+      "size": 66247,
+      "sha256": "a450c2f4934743d7b9d33e13db21eeca2c7122ca574261ac52a88bb4873f5031"
+    },
+    {
+      "path": "source/asset_recipe.json",
+      "size": 34706,
+      "sha256": "367c2c0489ab15b084d67add6319487de10679835f15edfa63fe0300cc99bccb"
+    },
+    {
+      "path": "source/differences.md",
+      "size": 7001,
+      "sha256": "84fc18ee498c3e63f033c20599020055aabcf7c2537e93d189b0a4de1e71c8f2"
+    },
+    {
+      "path": "source/discovery.md",
+      "size": 4552,
+      "sha256": "c6ada4b9481645b3081f3dbfed33ecd34a7aa7ca801e16b7b6c76a6223f69dde"
+    },
+    {
+      "path": "source/geometry.css",
+      "size": 1785,
+      "sha256": "24441b3accbe8f0a8ca1055f2e99266cfb16e2fa0471a9d7681e36b991465eea"
+    },
+    {
+      "path": "source/ja/content.json",
+      "size": 290561,
+      "sha256": "665ae2c5a0ead296a9ca5eca81e4b79fa11bde0eecc7f027b87ab94884123afc"
+    },
+    {
+      "path": "source/transcription.json",
+      "size": 91965,
+      "sha256": "037ab1a1dbcb8d6da012c374034cd72fc351ef8dec12b99dc9c90ccee555daff"
+    }
+  ]
+}
