@@ -36,7 +36,12 @@
     "record_id": "reczz28SPRx9psLO",
     "child_material_code": "16-0102-000422",
     "read_only": true,
-    "pending": "attachment table/record, field name and file_token for the source pointer"
+    "attachment": {
+      "table_id": "tbljbjaXaTD6V9PO",
+      "record_id": "reczz28SPRx9psLO",
+      "field_name": "单语言",
+      "file_token_in": "16-0102-000422_Jackery_FridgeGuard_EN.pdf.source-pointer.json"
+    }
   },
   "physical_page_map": {
     "cover": 1,
@@ -351,19 +356,20 @@
           }
         }
       ]
-    }
+    },
+    "operator_decision": "2026-12-01 raster binding accepted; see source/operator_acceptance.json item 5"
   },
   "shared_component_exceptions": [],
   "inputs": [
     {
       "path": "16-0102-000422_Jackery_FridgeGuard_EN.pdf.source-pointer.json",
-      "size": 837,
-      "sha256": "c469d77240d35dcc158297752aab82f223f644cf34ad7c24f5fcad789d0dcdeb"
+      "size": 658,
+      "sha256": "ec789de44567d610839b06b4425d098b106a3b3b6c872dc1813eb19cbb5ce95b"
     },
     {
       "path": "README.md",
-      "size": 2808,
-      "sha256": "65c1fa30858422ab09bc144dfbebc404c97db124ad7eb029b4eb3e114536e400"
+      "size": 3113,
+      "sha256": "e6d8b76c02b5436c0635df25e7ce7988a4b686968054d2e93d8cac9ff695e137"
     },
     {
       "path": "assets/ac.png",
@@ -721,6 +727,11 @@
       "sha256": "cc7a13c75c90d814b4f4183fff70b87fe6173b2898a5e25b5d88202895a68eeb"
     },
     {
+      "path": "source/operator_acceptance.json",
+      "size": 1780,
+      "sha256": "cb32e7b2816225b179dcbec81e88cde61ddad7975c349d0633974a01a95a3d05"
+    },
+    {
       "path": "source/reused_components.json",
       "size": 268988,
       "sha256": "c80c1a572dbff02dc4b0d889f747ca2c6d75a62e68616cc0215c9703537a9263"
@@ -735,5 +746,6 @@
       "size": 5576,
       "sha256": "5b00f51bd7c9bf446fe291c8fed25fbd03ea30edde0b8917d7fe52b9b9438165"
     }
-  ]
+  ],
+  "operator_acceptance": "source/operator_acceptance.json (2026-12-01 「1 通过 2 可以 3 保留 4 保留 5 接受 授权合入」: visual acceptance passed, pointer approved, source concerns kept, raster symbol admission accepted, merge authorized)"
 }

@@ -27,6 +27,6 @@ python -m unittest tests.test_je1000esil_us_web
 
 `validate_source.py` requires every body line in the page text (headings and short lines as exact elements), every artwork label in live text, alt text or hash-checked art, and every visible text block to occur in the transcription.
 
-## Pending
+## Operator acceptance (2026-12-01)
 
-The source pointer lacks the attachment's field name and Feishu file token (`PENDING-…` values). Fill them from the read-only attachment metadata, then run `refresh_manifest.py` and `refresh_manifest.py frozen`. Until then `rebuild.py` and symbol admission cannot resolve the source identity; the stored `web/en` does not depend on the pointer bytes.
+「1 通过 2 可以 3 保留 4 保留 5 接受 授权合入」 (`source/operator_acceptance.json`): visual acceptance passed; the source pointer (说明书转网页 `reczz28SPRx9psLO`, field 单语言) is approved and verified (7,578,966 bytes, SHA-256 `0f03a8a3…e91e5`); the source concerns stay as printed; the raster symbol-admission binding is accepted (the raster PDF has no vector glyphs, so each row binds page-5 rectangles and caption pixels with a recorded raster comparison); merge is authorized, with the MA row recorded by the coordinator. `source/approval.json` is unchanged because the stored `web/en` IR embeds it.

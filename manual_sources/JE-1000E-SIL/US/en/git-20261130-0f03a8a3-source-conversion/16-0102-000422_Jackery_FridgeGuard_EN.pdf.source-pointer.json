@@ -7,9 +7,9 @@
   "feishu": {
     "table_id": "tbljbjaXaTD6V9PO",
     "record_id": "reczz28SPRx9psLO",
-    "field_name": "PENDING attachment field (unknown)",
-    "file_token": "PENDING: file token not available"
+    "field_name": "单语言",
+    "file_token": "ALMMbB6DHomm5txKcMOc87sAn1e"
   },
   "local_relpath": "16-0102-000422_Jackery_FridgeGuard_EN.pdf",
-  "notes": "Base WGVwb2HctauRi7sEiKqcIzTRn1c 说明书转网页 record reczz28SPRx9psLO, child 16-0102-000422. The attachment's own table/record, field name and file token were not available to the converting session; replace the PENDING values with the read-only attachment metadata, then run refresh_manifest.py."
+  "notes": "Operator-designated Feishu-verified manual source PDF (说明书转网页 child 16-0102-000422) from published_docs; read-only, size and SHA-256 verified."
 }
