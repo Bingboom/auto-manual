@@ -75,9 +75,10 @@ def main() -> None:
         'other_blocks': 'byte-identical payloads and hashes to the published r2 IR',
     }
     manifest['source_files_not_in_git'] = {
-        'note': 'Neither source PDF is committed. Symbol admission at seal resolves original_source '
-                'through source/original.pdf.source-pointer.json, which needs the Feishu record and '
-                'file token of that private native file; see README.md.',
+        'note': 'Neither source PDF is committed; both resolve through external-source pointers '
+                '(published_docs, approved by the operator 2026-12-01).',
+        'pointers': ['source/original.pdf.source-pointer.json',
+                     'source/single_language.pdf.source-pointer.json'],
         'original_source': manifest['original_source']['sha256'],
         'derived_single_language_source': manifest['derived_single_language_source']['sha256'],
     }

@@ -3576,7 +3576,7 @@
     "pending_source_review": [],
     "projection": "whole-document-components/v1",
     "publication_eligible": true,
-    "publication_status": "operator-approved-content-pending-visual-acceptance",
+    "publication_status": "operator-approved-git-only-release",
     "skipped_raw": 0,
     "source_note_removals": [
       {

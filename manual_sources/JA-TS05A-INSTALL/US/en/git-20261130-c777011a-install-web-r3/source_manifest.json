@@ -194,13 +194,13 @@
     }
   ],
   "publication_eligible": true,
-  "publication_status": "operator-approved-content-pending-visual-acceptance",
+  "publication_status": "operator-approved-git-only-release",
   "pending_source_review": [],
   "inputs": [
     {
       "path": "README.md",
-      "size": 3717,
-      "sha256": "1ff22247bb65b06ad84450edd366f4539c4278796ab4fc2cf8099fe2e1570c11"
+      "size": 3627,
+      "sha256": "2aa3c16e52d1fae1d990f49af95b804ad755b6278bc19315212e4d665c173985"
     },
     {
       "path": "base/_static/source_geometry.css.stored",
@@ -264,13 +264,23 @@
     },
     {
       "path": "refresh_manifest.py",
-      "size": 5233,
-      "sha256": "f2b2fe1899d79e41a1cf64a4b68b97c22c81ad10bd91d26589b43a536e47f4a2"
+      "size": 5263,
+      "sha256": "ab22b20ea8320e14b8886af74e565128523c44251d8c911e7dd56146bda27d21"
     },
     {
       "path": "source/approval.json",
-      "size": 2121,
-      "sha256": "fc0f2d856001bc40ddc8f61a04b40dca984f064cfac4191cd73f1749b517388d"
+      "size": 2187,
+      "sha256": "f480d7533e96633d6edea942aeb43b5a14cf1aa565c2aae6c2ab8b5fad2abffd"
+    },
+    {
+      "path": "source/original.pdf.source-pointer.json",
+      "size": 404,
+      "sha256": "6d9bb01bf3f8403e80c06529a383c3c6dc73a3993a85ab083d86b8b9e29468ee"
+    },
+    {
+      "path": "source/single_language.pdf.source-pointer.json",
+      "size": 404,
+      "sha256": "3a177412034e7b5168ed21e8056b574d603a00c1ae192036a6d7a595fd7e8c6f"
     },
     {
       "path": "web/en/_static/source_geometry.css",
@@ -554,8 +564,8 @@
     },
     {
       "path": "web/en/manual.ir.json",
-      "size": 661950,
-      "sha256": "caed41659ba40461a9602c73c0378646fa34bb6b351fecd1b574d177f6059b61"
+      "size": 661933,
+      "sha256": "b2edac5378a46ab3d518400974ffdf4f0eccc0206ff99472c68f4e9bac764ba2"
     },
     {
       "path": "web/en/manual_jats05ainstall_us_en.md",
@@ -1681,7 +1691,11 @@
     "other_blocks": "byte-identical payloads and hashes to the published r2 IR"
   },
   "source_files_not_in_git": {
-    "note": "Neither source PDF is committed. Symbol admission at seal resolves original_source through source/original.pdf.source-pointer.json, which needs the Feishu record and file token of that private native file; see README.md.",
+    "note": "Neither source PDF is committed; both resolve through external-source pointers (published_docs, approved by the operator 2026-12-01).",
+    "pointers": [
+      "source/original.pdf.source-pointer.json",
+      "source/single_language.pdf.source-pointer.json"
+    ],
     "original_source": "f11037ba531ce334a630227ec4e5554248aa56967d600f1f7cbf1b70ca034e53",
     "derived_single_language_source": "c777011ae93931fbd9e17dc73de997ff78bec768b82d449295d4507bc55cbd84"
   },

@@ -41,7 +41,10 @@
     "feishu_record_id": "reczz28SlRGJgyuo"
   },
   "visual_acceptance": {
-    "status": "pending",
-    "basis": "The operator reviews the 1280/390 renders of the troubleshooting section before the Hello-Docs publish PR. On acceptance set status to \"accepted\" with the date and quote, then rerun derive_release.py and refresh_manifest.py."
+    "status": "accepted",
+    "date": "2026-12-01",
+    "operator_quote": "1 通过 2 可以 3 保留 4 保留 5 接受 授权合入",
+    "scope": "1280/390 renders of the troubleshooting section",
+    "context": "Relayed by the coordinator session; visual acceptance passed and merge authorized (MA row added by the coordinator)."
   }
 }

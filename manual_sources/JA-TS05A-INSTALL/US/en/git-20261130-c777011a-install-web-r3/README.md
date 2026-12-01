@@ -34,12 +34,11 @@ python3 -m sphinx -n -W --keep-going -b html $PKG/web/en /tmp/ts05a-html
 python3 -m unittest tests.test_jats05a_install_us_en_r3
 ```
 
-## Remaining before sealing
+## Sources and sealing
 
-Evidence is sealed later at the real source commit with `seal_frozen_web_evidence` (input-paths.md §2.2). The seal's symbol admission resolves `original_source` (`source/original.pdf`). That is the private native vector authority, SHA-256 `f11037ba531ce334a630227ec4e5554248aa56967d600f1f7cbf1b70ca034e53`, display name `026.pdf`. The file must not enter Git. Before sealing:
+Neither PDF is committed. Both resolve through `published_docs` source pointers on Feishu record `reczz28SlRGJgyuo`, which the operator approved on 2026-12-01:
 
-1. Add `source/original.pdf.source-pointer.json` (`external-source-pointer/v1`) with its Feishu table, record, field and file token, and its size. Optionally add `source/single_language.pdf.source-pointer.json` for `c777011a…`.
-2. Rerun `refresh_manifest.py`, then commit.
-3. Seal at that commit.
+- `source/original.pdf.source-pointer.json`: the private native vector authority. Field 说明书文件, SHA-256 `f11037ba531ce334a630227ec4e5554248aa56967d600f1f7cbf1b70ca034e53`, 229,000,386 bytes. Symbol admission at seal resolves `original_source` through this pointer.
+- `source/single_language.pdf.source-pointer.json`: the English single-language PDF. Field 单语言, SHA-256 `c777011a…`, 13,658,551 bytes.
 
-After visual acceptance, also set `visual_acceptance.status` to `accepted` in `source/approval.json`. Then rerun `derive_release.py` and `refresh_manifest.py`.
+The operator accepted the renders on 2026-12-01 (`source/approval.json`). Seal the evidence at the real source commit with `seal_frozen_web_evidence` (input-paths.md §2.2).

@@ -1,0 +1,13 @@
+{
+  "schema_version": "external-source-pointer/v1",
+  "storage_role": "published_docs",
+  "file_name": "single_language.pdf",
+  "sha256": "c777011ae93931fbd9e17dc73de997ff78bec768b82d449295d4507bc55cbd84",
+  "size_bytes": 13658551,
+  "feishu": {
+    "table_id": "tbljbjaXaTD6V9PO",
+    "record_id": "reczz28SlRGJgyuo",
+    "field_name": "单语言",
+    "file_token": "Usewb6TJUomi6ix3nOjc7WNxncf"
+  }
+}
