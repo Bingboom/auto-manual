@@ -12967,6 +12967,11 @@
       "registered": "2026-11-12",
       "known_drift": {}
     },
+    "manual_sources/JS-40A/JP/ja/git-20261201-1a96bf34-m000464-release-r2": {
+      "approval": "operator chat 2026-12-01 「3 删」 (MA row to be added by coordinator)",
+      "registered": "2026-12-01",
+      "known_drift": {}
+    },
     "manual_sources/JS-40A/US/en/git-20261112-95e0f1c8-m000717": {
       "approval": "2026-11-12 operator explicitly requested continuation of six US Y manuals; JS-40A complete review candidate only, no release authorization",
       "registered": "2026-11-12",

@@ -1,0 +1,44 @@
+{
+  "target": {
+    "model": "JS-40A",
+    "region": "JP",
+    "languages": [
+      "ja"
+    ],
+    "technical_version": "git-20261201-1a96bf34-m000464-release-r2"
+  },
+  "original_source_sha256": "1a96bf348255cc47caf18b3df296ced0ccbc28269b1863c442e9e98d8d631b4c",
+  "source_sha256": "1a96bf348255cc47caf18b3df296ced0ccbc28269b1863c442e9e98d8d631b4c",
+  "operator_quote": "3 删",
+  "authority_date": "2026-12-01",
+  "authority_context": "Said by the operator in the coordinator session on 2026-12-01 after a PDF-vs-Web audit of the published JS-40A JP/ja page against the current Japanese single-language PDF. The package authority stays the multilingual 000464 PDF (source/original.pdf); the Japanese single-language PDF below is recorded as the comparison that motivated the decision.",
+  "decisions": [
+    {
+      "id": "JS40A-JP-P28-MANUFACTURER-REMOVED",
+      "item": "English manufacturer block (hb-text-panel) at the end of the page",
+      "authority_physical_page": 28,
+      "comparison_physical_page": 6,
+      "choice": "3 删",
+      "effect": "Remove the panel 「Manufacturer/Factory: Shenzhen Hello Tech Energy Co.,Ltd.」 with its English factory address. The current Japanese single-language PDF ends its back page with 株式会社Jackery Japan and has no such block. No other copy, layout or artwork changes."
+    }
+  ],
+  "comparison_pdf": {
+    "role": "Current Japanese single-language PDF; not the package authority. Its back page (physical page 6) ends with 株式会社Jackery Japan and carries no English manufacturer block.",
+    "display_name": "【Jackery SolarSaga 40 Mini】说明书-JP.pdf",
+    "material_code": "38-0001-000464",
+    "sha256": "b713db49c5d8a6300177a6eb70d2ee7adbe1fd214bf307cd7c4a1d806dc5aa2d",
+    "size": 1573004,
+    "physical_pages": 6,
+    "feishu_table": "说明书转网页",
+    "feishu_record_id": "reczz28SfbsHf5Dc"
+  },
+  "revision": {
+    "of": "manual_sources/JS-40A/JP/ja/git-20261112-1a96bf34-m000464-release",
+    "of_approval_sha256": "01d6d24206b95356195aff3826c19502d1e4e93dd15303a9e9d377f26345ae34",
+    "of_merge_authorization": "MA-433"
+  },
+  "visual_acceptance": {
+    "status": "pending",
+    "scope": "1280/390 renders of the end of the page (before/after)"
+  }
+}
