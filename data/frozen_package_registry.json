@@ -12905,6 +12905,11 @@
         }
       }
     },
+    "manual_sources/JPC-2000A/JP/ja/git-20261201-0fc6fc10-single-geometry-r2": {
+      "approval": "operator chat 2026-12-01 「2 删」 (MA row to be added by coordinator)",
+      "registered": "2026-12-01",
+      "known_drift": {}
+    },
     "manual_sources/JS-100F/US/en/git-20261113-abc894b6-m000644": {
       "approval": "review candidate; no release authorization",
       "registered": "2026-11-13",

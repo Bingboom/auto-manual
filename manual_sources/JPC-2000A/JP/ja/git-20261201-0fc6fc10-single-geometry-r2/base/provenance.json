@@ -1,0 +1,133 @@
+{
+  "schema_version": "stored-web-bundle-import/v1",
+  "repository": "Bingboom/Hello-Docs",
+  "hello_docs_commit": "876e6aefa86af3b248ce1430b41c12b05cd7e95b",
+  "last_changed_in": "8eac7bd2760e3b55ffe428d13d6fd19b24899efb",
+  "stored_root": "docs/publish/sources/web/JPC-2000A/JP/ja/md",
+  "route": "JPC-2000A/JP/ja/md",
+  "published_version": "git-20261118-0fc6fc10-single-geometry-r1",
+  "published_git_ref": "a3c40586d31176ffd0464013eda41da80b8b4673",
+  "published_git_ref_note": "Local-only source commit, not present in any remote (code-as-doc/reviews/single_language_web_batch_2026-11-18.md).",
+  "files": [
+    {
+      "path": "_static/source_geometry.css",
+      "size": 1573,
+      "sha256": "54dd77104b74c8e4aff69fb9f4eeb489717aa18fcc3cf3daa019ff85706cfce4",
+      "copy": "base/_static/source_geometry.css.stored"
+    },
+    {
+      "path": "_static/web_manual.css",
+      "size": 126890,
+      "sha256": "5afdc1947b423c52850852eccc5bc0f398c820c45909690ff6e5cc7bb266dfdf",
+      "copy": "base/_static/web_manual.css.stored"
+    },
+    {
+      "path": "assets/0a56631ec97a_heating-module-position-ja.png",
+      "size": 68607,
+      "sha256": "0a56631ec97abb4b781f97e8f807441f9d12e097e11d248ec3a1e4231a4ad7b1",
+      "copy": "web/ja/assets/0a56631ec97a_heating-module-position-ja.png"
+    },
+    {
+      "path": "assets/13dd22583c5f_inbox-guide.png",
+      "size": 14331,
+      "sha256": "13dd22583c5f44efe0ce2eb700dfe7b1ea53e60426b70dd79c54aaf42f74f86d",
+      "copy": "web/ja/assets/13dd22583c5f_inbox-guide.png"
+    },
+    {
+      "path": "assets/14e3076b38b7_overview.png",
+      "size": 248665,
+      "sha256": "14e3076b38b7f5148642b0c445a4b4568c0ad21281c7f45f39ccf77a9bf51a44",
+      "copy": "web/ja/assets/14e3076b38b7_overview.png"
+    },
+    {
+      "path": "assets/263ab1105df5_inbox-module.png",
+      "size": 20255,
+      "sha256": "263ab1105df55c343cc1f31d07b6b5111d14d2898f9ac38858d908fe76899351",
+      "copy": "web/ja/assets/263ab1105df5_inbox-module.png"
+    },
+    {
+      "path": "assets/6883f899f43a_symbol_weee.png",
+      "size": 7672,
+      "sha256": "6883f899f43ac0642f43b8f9cf4118a394c1382ee409f4498544f90ba37b56a5",
+      "copy": "web/ja/assets/6883f899f43a_symbol_weee.png"
+    },
+    {
+      "path": "assets/78735e93ce8f_support-bars-ja.png",
+      "size": 88198,
+      "sha256": "78735e93ce8f38bdc1fdb5c86927d6b2fb77ce93d80d790c68853dc554407650",
+      "copy": "web/ja/assets/78735e93ce8f_support-bars-ja.png"
+    },
+    {
+      "path": "assets/80c452955d7b_cold-use.png",
+      "size": 120077,
+      "sha256": "80c452955d7b3ae596bea02a3d7491523f0fd77386c5c49a06a61981f279429c",
+      "copy": "web/ja/assets/80c452955d7b_cold-use.png"
+    },
+    {
+      "path": "assets/810d8a256c46_inbox-bag.png",
+      "size": 19226,
+      "sha256": "810d8a256c46fde2b3b384157285b92f666fe82b249029f1c30735969888cd61",
+      "copy": "web/ja/assets/810d8a256c46_inbox-bag.png"
+    },
+    {
+      "path": "assets/90b798da7847_station-in-bag.png",
+      "size": 109352,
+      "sha256": "90b798da78473195842dd6b808a11963ab488985bb67b8602b79429f198dbca3",
+      "copy": "web/ja/assets/90b798da7847_station-in-bag.png"
+    },
+    {
+      "path": "assets/e3f989837607_connect-usb-ja.png",
+      "size": 75553,
+      "sha256": "e3f989837607dc23b062a9b9d6fbed23f053274b35ab947e5a6ac37cc744e6c4",
+      "copy": "web/ja/assets/e3f989837607_connect-usb-ja.png"
+    },
+    {
+      "path": "assets/fbd1413feb87_module-switch-ja.png",
+      "size": 20098,
+      "sha256": "fbd1413feb87f5a0fff8e3065baab90c119aeb49a98e0daa5f9d0ca82d01491d",
+      "copy": "web/ja/assets/fbd1413feb87_module-switch-ja.png"
+    },
+    {
+      "path": "conf.py",
+      "size": 830,
+      "sha256": "c14bb11d8306315511b4b24b9b1d8ce75d42742bb4b5a30dd208621fc9cad737",
+      "copy": "base/conf.py.stored"
+    },
+    {
+      "path": "evidence/frozen_source_manifest.json",
+      "size": 41609,
+      "sha256": "6dc873283b399dae30b5e547e94d2e7567f8cc1fe4e4553e3bfe9634516a7ba3",
+      "copy": "base/evidence/frozen_source_manifest.json.stored"
+    },
+    {
+      "path": "evidence/language_projection_receipt.json",
+      "size": 11012,
+      "sha256": "735956a18ee1bf8cba16d255c2f52e4428c754758644877146b2d6bb7e97bd17",
+      "copy": "base/evidence/language_projection_receipt.json.stored"
+    },
+    {
+      "path": "index.md",
+      "size": 91,
+      "sha256": "fac6711c80bfbb7a79b197de747c079caf82a2f50753e5efa6c89214a302811b",
+      "copy": "base/index.md.stored"
+    },
+    {
+      "path": "manual.ir.json",
+      "size": 169515,
+      "sha256": "c6956246c62c3472a5e0391344ac071391ec613d254844b83943b36525c412ce",
+      "copy": "base/manual.ir.json.stored"
+    },
+    {
+      "path": "manual_jpc2000a_jp_ja.md",
+      "size": 15170,
+      "sha256": "c4c86ec59ba641a6d968686bcc1b0e3f85801bae3a9b17f5494ec34426bd223f",
+      "copy": "base/manual_jpc2000a_jp_ja.md.stored"
+    },
+    {
+      "path": "publish_meta.json",
+      "size": 696,
+      "sha256": "2d82b752dfdacaa49a891343c6a7ce2bc1812ff845d844b81a060e9a97ed0fc6",
+      "copy": "base/publish_meta.json.stored"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+#furo-main-content #jpc-initial-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 40rem;
+  gap: 1.25rem;
+  align-items: start;
+  margin: 1rem auto 1.5rem;
+}
+#furo-main-content #jpc-initial-steps > div { min-width: 0; }
+#furo-main-content #jpc-initial-steps figure.hb-reference-figure {
+  width: 100%;
+  max-width: 18.75rem;
+  margin: 1rem auto 0;
+  min-width: 0;
+}
+@media (max-width: 760px) {
+  #furo-main-content #jpc-initial-steps { grid-template-columns: minmax(0, 1fr); }
+}
+#furo-main-content figure.hb-reference-figure[data-reference-id="connect-usb-ja"] {
+  width: 100%;
+  max-width: 32rem;
+  margin: 1rem auto 1.4rem;
+  min-width: 0;
+}
+#furo-main-content figure.hb-reference-figure[data-reference-id="module-switch-ja"] {
+  width: 100%;
+  max-width: 13rem;
+  margin: 1rem auto 1.4rem;
+  min-width: 0;
+}
+#furo-main-content figure.hb-reference-figure[data-reference-id="cold-use"],
+#furo-main-content figure.hb-reference-figure[data-reference-id="support-bars-ja"] {
+  width: 100%;
+  max-width: 36rem;
+  margin: 1rem auto 1.4rem;
+  min-width: 0;
+}
+
+@media (max-width: 520px) {
+  #furo-main-content figure.hb-reference-figure[data-reference-id="connect-usb-ja"],
+  #furo-main-content figure.hb-reference-figure[data-reference-id="support-bars-ja"] { overflow-x: auto; }
+  #furo-main-content figure.hb-reference-figure[data-reference-id="connect-usb-ja"] > .hb-composite-stage { min-width: 32rem; }
+  #furo-main-content figure.hb-reference-figure[data-reference-id="support-bars-ja"] > .hb-composite-stage { min-width: 36rem; }
+}
